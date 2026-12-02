@@ -9,8 +9,14 @@ import re
 SITE = 'https://www.scotlandepc.com'
 PHONE = '07483 881889'
 TEL = 'tel:+447483881889'
-UPDATED = '18 November 2026'
-UPDATED_ISO = '2026-11-18'
+# Each page's "Updated" date and dateModified are filled in by build.write(): a page keeps its last date
+# until its content changes. CHECKED is when the guidance pages were last checked against official sources.
+UPDATED = '@@UPDATED@@'
+UPDATED_ISO = '@@UPDATED_ISO@@'
+CHECKED = '18 November 2026'
+# Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
+# Add each URL once it exists; they are published in the Organization structured data as sameAs.
+SAME_AS = []
 V = '8'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
@@ -102,16 +108,21 @@ def org_ld():
         'parentOrganization': {'@type': 'Organization', 'name': 'Scottish Energy Services', 'url': 'https://www.scottishenergyservices.co.uk/'},
         'knowsAbout': ['Domestic Energy Performance Certificates', 'Scottish EPC Register', 'RdSAP', 'Legionella risk assessment',
                        'Repairing Standard', 'EPC reform in Scotland 2028'],
-    }
+    } | ({'sameAs': SAME_AS} if SAME_AS else {})
 
 
-def head(path, title, desc, ld_nodes=(), og_title=None):
+def head(path, title, desc, ld_nodes=(), og_title=None, noindex=False):
     url = SITE + '/' + (path + '/' if path else '')
     graph = [org_ld(), {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'Scotland EPC',
                         'publisher': {'@id': SITE + '/#organization'}, 'inLanguage': 'en-GB'}] + list(ld_nodes)
     ld = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     t, d = html.escape(title, quote=True), html.escape(desc, quote=True)
     ogt = html.escape(og_title or title, quote=True)
+    if noindex:
+        robots = '<meta name="robots" content="noindex, follow">'
+    else:
+        robots = (f'<link rel="canonical" href="{url}">\n'
+                  '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">')
     return f'''<!doctype html>
 <html lang="en-GB" class="no-js">
 <head>
@@ -119,8 +130,7 @@ def head(path, title, desc, ld_nodes=(), og_title=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t}</title>
 <meta name="description" content="{d}">
-<link rel="canonical" href="{url}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+{robots}
 <meta name="theme-color" content="#13252b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Scotland EPC">
@@ -150,6 +160,8 @@ def head(path, title, desc, ld_nodes=(), og_title=None):
 
 NAV = [('domestic-epc', 'Domestic EPC'), ('legionella-risk-assessment', 'Legionella'), ('prices', 'Prices')]
 GUIDES = [('epc-changes-2028', 'EPC changes in 2028', 'New ratings and five-year validity'),
+          ('find-an-epc', 'Find an EPC', 'Check a property on the register'),
+          ('improve-epc-rating', 'Improve your EPC rating', 'What makes the biggest difference'),
           ('landlords', 'Landlord compliance checklist', 'What a Scottish let needs'),
           ('faq', 'Questions and answers', 'Prices, timings and access'),
           ('about', 'About us', 'Part of Scottish Energy Services')]
@@ -196,7 +208,7 @@ def footer():
         <address>272 Bath Street<br>Glasgow G2 4JR<br><a href="{TEL}">{PHONE}</a></address>
       </div>
       <div><h2>Services</h2><ul><li><a href="/domestic-epc/">Domestic EPCs</a></li><li><a href="/legionella-risk-assessment/">Legionella risk assessments</a></li><li><a href="/prices/">Prices</a></li><li><a href="/contact/">Get a price</a></li></ul></div>
-      <div><h2>Guides</h2><ul><li><a href="/epc-changes-2028/">EPC changes in 2028</a></li><li><a href="/landlords/">Landlord compliance checklist</a></li><li><a href="/faq/">Questions and answers</a></li><li><a href="/about/">About us</a></li></ul></div>
+      <div><h2>Guides</h2><ul><li><a href="/epc-changes-2028/">EPC changes in 2028</a></li><li><a href="/find-an-epc/">Find an EPC</a></li><li><a href="/improve-epc-rating/">Improve your EPC rating</a></li><li><a href="/landlords/">Landlord compliance checklist</a></li><li><a href="/faq/">Questions and answers</a></li><li><a href="/about/">About us</a></li></ul></div>
       <div><h2>Areas</h2><ul><li><a href="/epc-glasgow/">Glasgow</a></li><li><a href="/epc-edinburgh/">Edinburgh</a></li><li><a href="/epc-paisley/">Paisley</a></li><li><a href="/epc-east-kilbride/">East Kilbride</a></li><li><a href="/epc-livingston/">Livingston</a></li><li><a href="/areas/">All areas we cover</a></li></ul></div>
     </div>
     <div class="footer-sister">
@@ -295,7 +307,7 @@ def article(prose, aside_top='', toc=True):
 
 def written_by():
     return (f'<p class="sources">Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government '
-            f'and HSE guidance on {UPDATED}. This page is general guidance, not legal advice.</p>')
+            f'and HSE guidance on {CHECKED}. This page is general guidance, not legal advice.</p>')
 
 
 # ---------------------------------------------------------------- FAQ

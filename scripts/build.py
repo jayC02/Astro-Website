@@ -8,9 +8,10 @@ The scripts/ folder is excluded from deployment by .vercelignore.
 """
 import json
 import re
+from datetime import date
 from pathlib import Path
 
-from parts import (PHONE, TEL, SITE, UPDATED_ISO, TICK, MARK, ico, ticks, head, header, footer, cta_band, page_head, article,
+from parts import (PHONE, TEL, SITE, UPDATED, UPDATED_ISO, TICK, MARK, ico, ticks, head, header, footer, cta_band, page_head, article,
                    crumbs_ld, faq_list, faq_ld, faqs_from_html, bands_card, band_table, thermo, calc, calc_fields, calc_total,
                    explorer, dates_list, report_mock, coverage_map, written_by, quote_box, strip_tags, assessor_photo)
 
@@ -19,13 +20,37 @@ CONTENT = Path(__file__).resolve().parent / 'content'
 PAGES = []
 
 
-def write(path, title, desc, body, current='', ld=(), og_title=None, sitemap=True):
+TODAY = date.today().isoformat()
+
+
+def _old_dates():
+    """Last-modified dates from the current sitemap, so unchanged pages keep their date."""
+    sm = ROOT / 'sitemap.xml'
+    if not sm.exists():
+        return {}
+    return dict(re.findall(r'<loc>(.*?)</loc><lastmod>(.*?)</lastmod>', sm.read_text(encoding='utf-8')))
+
+
+OLD_DATES = _old_dates()
+
+
+def _dated(doc, iso):
+    d = date.fromisoformat(iso)
+    return doc.replace(UPDATED_ISO, iso).replace(UPDATED, f'{d.day} {d:%B %Y}')
+
+
+def write(path, title, desc, body, current='', ld=(), og_title=None, sitemap=True, noindex=False):
     out = ROOT / '404.html' if path == '404' else ROOT / (path + '/index.html' if path else 'index.html')
     out.parent.mkdir(parents=True, exist_ok=True)
-    doc = head('' if path == '404' else path, title, desc, ld, og_title) + header(current) + '<main id="main">' + body + '</main>\n' + footer()
-    out.write_text(doc, encoding='utf-8', newline='\n')
-    if sitemap and path != '404':
-        PAGES.append(path)
+    doc = head('' if path == '404' else path, title, desc, ld, og_title, noindex or path == '404') + header(current) + '<main id="main">' + body + '</main>\n' + footer()
+    # A page keeps its previous date unless what it says has changed.
+    url = SITE + '/' + (path + '/' if path else '')
+    old_iso = OLD_DATES.get(url)
+    old = out.read_text(encoding='utf-8').replace(chr(13) + chr(10), chr(10)) if out.exists() else ''  # Git may check out CRLF
+    iso = old_iso if old_iso and _dated(doc, old_iso) == old else TODAY
+    out.write_text(_dated(doc, iso), encoding='utf-8', newline='\n')
+    if sitemap and not noindex and path != '404':
+        PAGES.append((path, iso))
 
 
 def webpage(path, name, desc):
@@ -33,6 +58,19 @@ def webpage(path, name, desc):
     return {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': name, 'description': desc,
             'isPartOf': {'@id': SITE + '/#website'}, 'inLanguage': 'en-GB', 'dateModified': UPDATED_ISO,
             'about': {'@id': SITE + '/#organization'}}
+
+
+EPC_OFFERS = [('Flat EPC', 70), ('Maisonette EPC', 75), ('Bungalow EPC', 80), ('House EPC', 85)]
+LEG_OFFERS = [('Legionella risk assessment', 65), ('EPC and legionella risk assessment at one visit', 120)]
+
+
+def service_ld(path, name, desc, offers):
+    """A Service with its starting prices (excluding VAT), so search engines and AI tools can quote them."""
+    return {'@type': 'Service', '@id': SITE + '/' + path + '/#service', 'name': name, 'serviceType': name, 'description': desc,
+            'provider': {'@id': SITE + '/#organization'}, 'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'},
+            'offers': [{'@type': 'Offer', 'name': n, 'url': SITE + '/prices/', 'priceCurrency': 'GBP',
+                        'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': v, 'priceCurrency': 'GBP', 'valueAddedTaxIncluded': False}}
+                       for n, v in offers]}
 
 
 # =========================================================== Home
@@ -369,7 +407,8 @@ def domestic():
     crumbs = [('Domestic EPC', '/domestic-epc/')]
     body = page_head(crumbs, 'Domestic EPCs in Scotland', 'An Energy Performance Certificate shows how efficient a home is and what would improve it. Here is what it covers, when Scottish law requires one, and what happens when we visit.', 'bands') + article(prose) + cta_band()
     write('domestic-epc', 'Domestic EPC Scotland | From £70 + VAT | Scotland EPC', desc, body, 'domestic-epc',
-          ld=[webpage('domestic-epc', 'Domestic EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(EPC_FAQ, 'domestic-epc')])
+          ld=[webpage('domestic-epc', 'Domestic EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(EPC_FAQ, 'domestic-epc'),
+              service_ld('domestic-epc', 'Domestic Energy Performance Certificate', desc, EPC_OFFERS)])
 
 
 # =========================================================== Legionella
@@ -429,7 +468,8 @@ def legionella():
     crumbs = [('Legionella risk assessment', '/legionella-risk-assessment/')]
     body = page_head(crumbs, 'Legionella risk assessments for Scottish landlords', 'Every private let in Scotland needs its water system assessed for legionella before the first tenancy, and reviewed at least every two years. We do it in one short visit and send you a clear written assessment.', 'drop', icon_cls='ph-icon-water') + article(prose) + cta_band()
     write('legionella-risk-assessment', 'Legionella Risk Assessment Scotland | From £65 + VAT | Scotland EPC', desc, body, 'legionella-risk-assessment',
-          ld=[webpage('legionella-risk-assessment', 'Legionella risk assessments for Scottish landlords', desc), crumbs_ld(crumbs), faq_ld(LEG_FAQ, 'legionella-risk-assessment')])
+          ld=[webpage('legionella-risk-assessment', 'Legionella risk assessments for Scottish landlords', desc), crumbs_ld(crumbs), faq_ld(LEG_FAQ, 'legionella-risk-assessment'),
+              service_ld('legionella-risk-assessment', 'Legionella risk assessment', desc, LEG_OFFERS)])
 
 
 # =========================================================== Prices
@@ -480,7 +520,9 @@ def prices():
 </section>
 ''' + cta_band()
     write('prices', 'EPC Prices Scotland | Flats from £70 + VAT | Scotland EPC', desc, body, 'prices',
-          ld=[webpage('prices', 'Prices', desc), crumbs_ld(crumbs), faq_ld(PRICE_FAQ, 'prices')])
+          ld=[webpage('prices', 'Prices', desc), crumbs_ld(crumbs), faq_ld(PRICE_FAQ, 'prices'),
+             {'@type': 'OfferCatalog', '@id': SITE + '/prices/#catalog', 'name': 'Scotland EPC prices, excluding VAT',
+              'itemListElement': [{'@id': SITE + '/domestic-epc/#service'}, {'@id': SITE + '/legionella-risk-assessment/#service'}]}])
 
 
 # =========================================================== Contact
@@ -624,7 +666,8 @@ def changes():
 <h3>If you own an older home</h3>
 <p>Fabric improvements such as loft insulation, cavity wall insulation, draught-proofing and better glazing will matter most under the Heat Retention Rating. Your current EPC recommendations report is a good starting list.</p>
 <div class="sources"><h2 data-notoc>Sources</h2><ol>
-<li><a href="https://www.gov.scot/publications/energy-performance-certificate-epc-reform-updates/">Scottish Government: Energy Performance Certificate reform updates</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-certificate-reform-updates/">Scottish Government: Energy Performance Certificate reform updates</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/">Scottish Government: Energy Performance Certificates guide, EPCs are changing</a></li>
 <li><a href="https://www.parliament.scot/chamber-and-committees/committees/committee-reports/ete/2026/10/7/etes072026r4">Scottish Parliament Economy, Tourism and Energy Committee report on the Energy Performance of Buildings (Scotland) Amendment Regulations 2026</a></li>
 <li><a href="https://www.gov.scot/publications/consultation-draft-energy-efficiency-domestic-private-rented-property-scotland-regulations/pages/2/">Scottish Government: consultation on draft minimum energy efficiency regulations for the private rented sector</a></li>
 </ol></div>
@@ -634,6 +677,115 @@ def changes():
     body = page_head(crumbs, 'EPC changes in Scotland from 2028', 'Scotland is replacing the EPC with a new certificate that has three headline ratings and lasts five years. The start date has moved to 30 April 2028. Here is what changes, what stays the same, and what to do now.', 'calendar') + article(prose) + cta_band()
     write('epc-changes-2028', 'EPC Changes Scotland 2028: New Ratings & 5-Year Validity | Scotland EPC', desc, body,
           ld=[webpage('epc-changes-2028', 'EPC changes in Scotland from 2028', desc), crumbs_ld(crumbs)])
+
+
+# =========================================================== Find an EPC
+FIND_FAQ = [
+    ('Where do I find the EPC for a property in Scotland?', 'On the Scottish EPC Register at scottishepcregister.org.uk. Search by the full postcode and choose the address, or enter the 16-digit Report Reference Number from the top right of the certificate.'),
+    ('Can I use the England and Wales register to find a Scottish EPC?', 'No. The GOV.UK "find an energy certificate" service covers England, Wales and Northern Ireland. Scottish EPCs are lodged on the separate Scottish EPC Register.'),
+    ('How do I know if an EPC is still valid?', 'Look at the date of assessment or the date of certificate. A current Scottish EPC is valid for up to 10 years from then. If it is older than that, you need a new one before you sell or let.'),
+    ('What if I cannot find an EPC for my home?', 'The home may never have had one, it may be lodged under a slightly different address, or it may not appear in address searches. Try searching by the Report Reference Number if you have an old copy. If there is no valid EPC, you need a new one before marketing the home.'),
+    ('Do I need a new EPC if mine is still valid?', 'Not by law. A valid EPC can be reused for a sale or new let. A new survey is worth it if you have added insulation, a new boiler, a heat pump or an extension since, because the old certificate will not show the improvement.'),
+]
+
+
+def find_epc():
+    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>Scottish EPCs are held on the <a href="https://www.scottishepcregister.org.uk/">Scottish EPC Register</a>. Search by the property's full postcode and pick the address, or enter the 16-digit Report Reference Number printed at the top right of the certificate. A current EPC is valid for up to 10 years from the date of assessment. If there is no valid EPC, you need a new one before you advertise the home for sale or let.</p></div>
+<h2>Search the Scottish EPC Register</h2>
+<ol class="vsteps">
+<li><h3>Go to the register</h3><p>Open the <a href="https://www.scottishepcregister.org.uk/">Scottish EPC Register</a>. It holds EPCs for homes and other buildings in Scotland lodged by accredited assessors.</p></li>
+<li><h3>Search by postcode</h3><p>Enter the full postcode, for example G12 8QQ, and choose the address from the list.</p></li>
+<li><h3>Or search by reference number</h3><p>If you have an old copy of the certificate, the Report Reference Number (RRN) is the 16-digit number at the top right. Searching by RRN takes you straight to that certificate.</p></li>
+<li><h3>Open the certificate</h3><p>The certificate shows the energy efficiency band and score, the environmental impact rating, the date of assessment, and the recommendations report.</p></li>
+</ol>
+<div class="callout info">{ico('info')}<p><strong>Not the GOV.UK register.</strong> The GOV.UK "find an energy certificate" service covers England, Wales and Northern Ireland. Scottish homes are not on it, so a search there will come back empty even when a valid Scottish EPC exists.</p></div>
+<h2>Is the EPC still valid?</h2>
+<p>A current Scottish EPC is valid for up to 10 years from the date of assessment. Work out the expiry date from the date on the certificate:</p>
+<ul>
+<li><strong>Still within 10 years:</strong> you can use it for a sale or a new let, even if it was produced for a previous owner.</li>
+<li><strong>Older than 10 years:</strong> you need a new EPC before you advertise the property.</li>
+<li><strong>From 30 April 2028:</strong> new EPCs will be a new style, valid for five years. Existing EPCs can still be used for a sale or let until 30 April 2029. See our <a href="/epc-changes-2028/">guide to the 2028 changes</a>.</li>
+</ul>
+<h2>When it is worth getting a new one anyway</h2>
+<p>An EPC records the home as it was on the day of the survey. If any of these have changed since, a new EPC will usually show a better rating than the old one:</p>
+{ticks(['Loft insulation topped up, or cavity walls filled.', 'A new boiler, heating controls or a heat pump.', 'New double or secondary glazing.', 'Solar panels or a new hot water cylinder.', 'An extension, loft conversion or rooms brought into use.'])}
+<p>A better rating helps a listing stand out, and landlords will need to think about the proposed minimum standard for private lets. Keep the paperwork for the work: without it the assessor has to use default assumptions for the age of the home.</p>
+<h2>If you cannot find one</h2>
+<p>If a postcode search finds nothing for your address, check the spelling of the address and try nearby numbers or flat positions, because tenement flats in particular are recorded in different ways, such as 2/1 or Flat 3. If you still cannot find it, the home may never have had an EPC, or the certificate may not appear in address searches. Either way, you need a valid EPC before you sell or let.</p>
+<h2>What the certificate tells you</h2>
+<p>The headline is the energy efficiency rating, from A to G, with a score out of 100. It is based on the modelled cost of heating, hot water and lighting for a typical household, not on the bills of the people living there. The certificate also shows a potential rating if the recommended improvements were made, and the recommendations report lists those improvements. Our <a href="/domestic-epc/">domestic EPC page</a> explains each part, and our guide to <a href="/improve-epc-rating/">improving your EPC rating</a> covers what makes the biggest difference.</p>
+<h2>Questions</h2>
+{faq_list(FIND_FAQ)}
+<div class="sources"><h2 data-notoc>Sources</h2><ol>
+<li><a href="https://www.mygov.scot/energy-performance-certificates/how-to-get-and-display-epc">mygov.scot: how to get and display an EPC</a></li>
+<li><a href="https://www.mygov.scot/energy-performance-certificates/when-you-need-epc">mygov.scot: when you need an EPC</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/">Scottish Government: Energy Performance Certificates guide, EPCs are changing</a></li>
+</ol></div>
+{written_by()}'''
+    desc = 'How to find the EPC for a home in Scotland on the Scottish EPC Register, by postcode or report reference number, check it is still valid, and what to do if there is none.'
+    crumbs = [('Find an EPC', '/find-an-epc/')]
+    body = page_head(crumbs, 'How to find an EPC for a property in Scotland', 'Every Scottish EPC is lodged on the Scottish EPC Register. Here is how to find one, check it is still valid, and what to do if there is none.', 'doc') + article(prose) + cta_band()
+    write('find-an-epc', 'Find an EPC in Scotland: Check a Property\'s Rating | Scotland EPC', desc, body,
+          ld=[webpage('find-an-epc', 'How to find an EPC for a property in Scotland', desc), crumbs_ld(crumbs), faq_ld(FIND_FAQ, 'find-an-epc')])
+
+
+# =========================================================== Improve your rating
+IMPROVE_FAQ = [
+    ('What is the quickest way to improve an EPC rating?', 'In most Scottish homes the biggest gains come from loft insulation, filling empty cavity walls, and replacing an old boiler or electric storage heaters with an efficient system and good controls. Low-energy lighting and draught-proofing help a little. Your recommendations report lists the measures that suit your home.'),
+    ('Does a new boiler improve an EPC rating?', 'Usually, if the old boiler was a non-condensing model or the controls were basic. Adding a programmer, room thermostat and thermostatic radiator valves can also lift the score.'),
+    ('Do solar panels improve an EPC rating?', 'Yes. Solar PV lowers the modelled cost of running the home, which raises the current cost-based rating. Keep the installation certificate so the assessor can record the system size.'),
+    ('Can a sandstone tenement flat reach band C?', 'Some can, but it is harder because the walls are solid stone and many tenements are in conservation areas. Efficient heating with good controls, an insulated hot water cylinder, draught-proofing and secondary glazing are the usual routes.'),
+    ('Do I need a new EPC after the work?', 'The old EPC stays valid, but it will not show the improvement. Book a new EPC once the work is finished, and keep the invoices and certificates for the assessor.'),
+]
+
+
+def improve():
+    rows = [
+        ('Loft insulation', 'Often large if there is little or none', 'Topping up to around 270mm is cheap and quick. Rooms in the roof need a different approach.'),
+        ('Cavity wall insulation', 'Often large', 'Only for cavity walls, which many homes built from the 1930s onward have. Not for solid stone walls.'),
+        ('Solid wall insulation', 'Large, but costly', 'Internal or external insulation for stone and solid brick walls. Often restricted on listed buildings and in conservation areas.'),
+        ('Boiler and heating controls', 'Medium to large', 'Replacing an old non-condensing boiler, and adding a programmer, room thermostat and radiator valves.'),
+        ('Heat pump', 'Varies', 'Cuts emissions sharply. The effect on today\'s cost-based rating depends on what it replaces and how well the home is insulated.'),
+        ('Solar PV', 'Medium', 'Lowers the modelled running cost. Keep the installation certificate.'),
+        ('Hot water cylinder', 'Small to medium', 'A factory-insulated cylinder, or a jacket on an old one, plus a cylinder thermostat.'),
+        ('Double or secondary glazing', 'Small to medium', 'Replacing single glazing. Secondary glazing suits listed buildings and tenements.'),
+        ('Draught-proofing and lighting', 'Small', 'Low-energy bulbs throughout and sealing draughts around doors, windows and floors.'),
+    ]
+    table = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a, b, c in rows)
+    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>The measures that move a Scottish EPC most are usually loft insulation, cavity wall insulation, and an efficient boiler or heat pump with proper controls. Solar panels, an insulated hot water cylinder and better glazing add more. Start with your EPC's recommendations report, keep the paperwork for every improvement, and book a new EPC once the work is done so the rating reflects it.</p></div>
+<h2>How the rating is worked out</h2>
+<p>A domestic EPC is calculated with the Government's standard method for existing homes. The assessor records the size of the home, how the walls, roof, floor and windows are built and insulated, the heating and hot water system, the controls and the lighting. The software then models the cost of heating and lighting the home for a typical household, and turns that into a score from 1 to 100 and a band from A to G. It does not use your actual bills.</p>
+<p>Two things follow from that. First, anything that lowers the modelled running cost raises the score. Second, the assessor can only record what they can see or what you can prove, which is why paperwork matters.</p>
+<h2>What makes the biggest difference</h2>
+<div class="table-wrap"><table><caption class="sr-only">Common EPC improvements and their typical effect</caption><thead><tr><th scope="col">Improvement</th><th scope="col">Typical effect on the rating</th><th scope="col">Notes for Scottish homes</th></tr></thead><tbody>{table}</tbody></table></div>
+<p>The effect of each measure depends on the starting point. Topping up a loft that already has 200mm of insulation does little, while insulating an empty loft can move a home a whole band. Your recommendations report shows the measures the software expects to matter for your home, in order.</p>
+<h2>Older Scottish homes</h2>
+<h3>Sandstone and granite tenements</h3>
+<p>Solid stone walls cannot take cavity insulation, and external insulation is rarely possible on a tenement. Flats in the middle of a block lose less heat than top or ground floor flats, because the flats around them are heated. The usual routes are an efficient heating system with good controls, an insulated hot water cylinder, draught-proofing and secondary glazing. Top floor flats can often add loft insulation.</p>
+<h3>Listed buildings and conservation areas</h3>
+<p>Changes to windows and walls usually need consent. Secondary glazing, draught-proofing, loft insulation and heating upgrades are normally the practical options. Check with the council's planning service before you start.</p>
+<h3>Homes with electric heating</h3>
+<p>Older electric storage heaters are expensive to run in the EPC model and pull ratings down. Modern high heat retention storage heaters, or a heat pump, can make a large difference.</p>
+<h2>Evidence the assessor can use</h2>
+<p>Without evidence, the assessor has to use default values for the age of the home, which can understate the rating. Have these ready on the day:</p>
+{ticks(['Cavity wall or external wall insulation guarantees.', 'Receipts or photos showing loft insulation depth, if the loft cannot be reached.', 'The installation date for windows, and whether they are double or triple glazed.', 'Boiler model, or the commissioning certificate for a new boiler or heat pump.', 'Solar panel installation certificates showing the system size.', 'Building warrant or completion paperwork for extensions and loft conversions.'])}
+<h2>The 2028 changes and the rental standard</h2>
+<p>From 30 April 2028, new-style EPCs will show a Heat Retention Rating, based only on the building fabric, alongside ratings for the heating system and energy cost. Insulation and glazing will count most towards heat retention, so fabric improvements you make now will still count under the new system. The Scottish Government has also proposed a minimum Heat Retention standard for private lets, but the timetable has not been confirmed. Our <a href="/epc-changes-2028/">2028 guide</a> has the details.</p>
+<h2>Help with the cost</h2>
+<p><a href="https://www.homeenergyscotland.org/">Home Energy Scotland</a> gives free, impartial advice funded by the Scottish Government, and runs grant and interest-free loan schemes for insulation, heating and renewables. What is available depends on whether you own or let the home and on your circumstances, so check with them before you commit to the work.</p>
+<h2>Questions</h2>
+{faq_list(IMPROVE_FAQ)}
+<div class="sources"><h2 data-notoc>Sources</h2><ol>
+<li><a href="https://www.mygov.scot/energy-performance-certificates/how-to-get-and-display-epc">mygov.scot: how to get and display an EPC</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/">Scottish Government: Energy Performance Certificates guide, EPCs are changing</a></li>
+<li><a href="https://www.homeenergyscotland.org/">Home Energy Scotland: advice, grants and loans</a></li>
+</ol></div>
+{written_by()}'''
+    desc = 'How to improve the EPC rating of a home in Scotland: which upgrades make the biggest difference, what works in tenements and listed buildings, and the evidence to show the assessor.'
+    crumbs = [('Improve your EPC rating', '/improve-epc-rating/')]
+    body = page_head(crumbs, 'How to improve your EPC rating in Scotland', 'Which upgrades move a Scottish EPC the most, what works in tenements and older homes, and how to make sure the assessor records every improvement.', 'bands') + article(prose) + cta_band()
+    write('improve-epc-rating', 'How to Improve Your EPC Rating in Scotland | Scotland EPC', desc, body,
+          ld=[webpage('improve-epc-rating', 'How to improve your EPC rating in Scotland', desc), crumbs_ld(crumbs), faq_ld(IMPROVE_FAQ, 'improve-epc-rating')])
 
 
 # =========================================================== FAQ
@@ -728,7 +880,9 @@ REGIONS = [
 LOCAL = [('epc-glasgow', 'EPC Glasgow', 'Tenements, West End and Southside'), ('epc-edinburgh', 'EPC Edinburgh', 'New Town, Leith and the suburbs'),
          ('epc-bearsden', 'EPC Bearsden', 'Villas, bungalows and Milngavie'), ('epc-bishopbriggs', 'EPC Bishopbriggs', 'And Kirkintilloch'),
          ('epc-east-kilbride', 'EPC East Kilbride', 'New town homes of every era'), ('epc-livingston', 'EPC Livingston', 'And West Lothian'),
-         ('epc-paisley', 'EPC Paisley', 'Renfrew and Johnstone'), ('legionella-risk-assessment-glasgow', 'Legionella Glasgow', 'Rented flats and houses'),
+         ('epc-paisley', 'EPC Paisley', 'Renfrew and Johnstone'), ('epc-hamilton', 'EPC Hamilton', 'And the rest of Lanarkshire'),
+         ('epc-stirling', 'EPC Stirling', 'Bridge of Allan, Dunblane and Falkirk'), ('epc-dundee', 'EPC Dundee', 'Broughty Ferry and Angus'),
+         ('epc-aberdeen', 'EPC Aberdeen', 'Granite city and Aberdeenshire'), ('legionella-risk-assessment-glasgow', 'Legionella Glasgow', 'Rented flats and houses'),
          ('legionella-risk-assessment-edinburgh', 'Legionella Edinburgh', 'Lets, HMOs and short-term lets')]
 
 
@@ -831,7 +985,7 @@ def quote_sent():
 <p>If it is urgent, call <a href="{TEL}">{PHONE}</a>.</p>
 <p>While you wait, read about <a href="/epc-changes-2028/">the EPC changes coming in 2028</a> or our <a href="/landlords/">landlord checklist</a>.</p>
 </div></section>'''
-    write('quote-sent', 'Request Sent | Scotland EPC', 'Your quote request has been sent to Scotland EPC.', body, sitemap=False)
+    write('quote-sent', 'Request Sent | Scotland EPC', 'Your quote request has been sent to Scotland EPC.', body, sitemap=False, noindex=True)
 
 
 def not_found():
@@ -843,11 +997,13 @@ def not_found():
 
 
 def sitemap():
-    urls = ''.join(f'<url><loc>{SITE}/{p + "/" if p else ""}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n' for p in PAGES)
+    urls = ''.join(f'<url><loc>{SITE}/{p + "/" if p else ""}</loc><lastmod>{d}</lastmod></url>\n' for p, d in PAGES)
     (ROOT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':
-    home(); domestic(); legionella(); prices(); contact(); landlords(); changes(); faq_page(); about(); areas(); cities()
+    home(); domestic(); legionella(); prices(); contact(); landlords(); changes(); find_epc(); improve(); faq_page(); about(); areas(); cities()
     privacy(); quote_sent(); not_found(); sitemap()
+    import llms_full
+    llms_full.main(SITE)
     print(f'Built {len(PAGES) + 2} pages')

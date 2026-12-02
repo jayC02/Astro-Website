@@ -19,6 +19,8 @@ Key facts:
 
 ## Guides
 - [EPC Changes in Scotland 2028: New Ratings & 5-Year Validity](https://www.scotlandepc.com/epc-changes-2028/): Scotland's new-style EPCs start on 30 April 2028: three headline ratings (Heat Retention, Heating System, Energy Cost), five-year validity and a one-year transition. What changes and what landlords and sellers should do now.
+- [How to Find an EPC for a Property in Scotland](https://www.scotlandepc.com/find-an-epc/): How to search the Scottish EPC Register by postcode or 16-digit Report Reference Number, check an EPC is still valid (up to 10 years), why the GOV.UK register does not cover Scotland, and what to do if there is no EPC.
+- [How to Improve Your EPC Rating in Scotland](https://www.scotlandepc.com/improve-epc-rating/): Which upgrades move a Scottish EPC most (loft and cavity insulation, boilers and controls, heat pumps, solar PV, glazing), what works in tenements, granite and listed homes, the evidence to show the assessor, and Home Energy Scotland funding.
 - [Landlord Compliance Checklist Scotland: EPC, Legionella, EICR, Gas](https://www.scotlandepc.com/landlords/): A checklist of the safety and paperwork every private let in Scotland needs: landlord registration, EPC, legionella risk assessment, gas safety, EICR and PAT, smoke, heat and CO alarms, deposits and tenancy terms.
 - [EPC & Legionella Questions Answered](https://www.scotlandepc.com/faq/): Answers about domestic EPCs and legionella risk assessments in Scotland: prices, how long an EPC lasts, the 2028 changes, landlord rules, access, timings and what happens on the visit.
 
@@ -31,6 +33,10 @@ Key facts:
 - [EPC East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/): Domestic EPCs in East Kilbride from £70 + VAT. New town houses, flats and newer estates. EPC and legionella together for £120.
 - [EPC Paisley](https://www.scotlandepc.com/epc-paisley/): Domestic EPCs in Paisley, Renfrew and Johnstone from £70 for flats and £85 for houses, plus VAT. Tenements, villas and newer homes. Legionella risk assessments for landlords.
 - [EPC Livingston](https://www.scotlandepc.com/epc-livingston/): Domestic EPCs in Livingston and West Lothian from £70 + VAT, including Bathgate and Linlithgow. New town houses, flats and newer estates.
+- [EPC Hamilton and Lanarkshire](https://www.scotlandepc.com/epc-hamilton/): Domestic EPCs and legionella risk assessments in Hamilton, Motherwell, Wishaw, Coatbridge, Airdrie and across Lanarkshire.
+- [EPC Stirling](https://www.scotlandepc.com/epc-stirling/): Domestic EPCs and legionella risk assessments in Stirling, Bridge of Allan, Dunblane, Falkirk and the Forth Valley.
+- [EPC Dundee](https://www.scotlandepc.com/epc-dundee/): Domestic EPCs and legionella risk assessments in Dundee, Broughty Ferry and Angus, including student and HMO lets.
+- [EPC Aberdeen](https://www.scotlandepc.com/epc-aberdeen/): Domestic EPCs and legionella risk assessments in Aberdeen and Aberdeenshire, from granite tenements to new builds.
 - [Legionella Risk Assessment Glasgow](https://www.scotlandepc.com/legionella-risk-assessment-glasgow/): Legionella risk assessments for Glasgow landlords, letting agents and short-term let hosts. From £65 per property, or £120 with an EPC, plus VAT. Written assessment with temperatures and actions.
 - [Legionella Risk Assessment Edinburgh](https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/): Legionella risk assessments for Edinburgh landlords, HMOs and short-term let hosts. From £65 per property, or £120 with an EPC, plus VAT. Written assessment with temperatures and actions.
 

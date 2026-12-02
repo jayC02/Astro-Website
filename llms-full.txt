@@ -19,6 +19,8 @@ Key facts:
 
 ## Guides
 - [EPC Changes in Scotland 2028: New Ratings & 5-Year Validity](https://www.scotlandepc.com/epc-changes-2028/): Scotland's new-style EPCs start on 30 April 2028: three headline ratings (Heat Retention, Heating System, Energy Cost), five-year validity and a one-year transition. What changes and what landlords and sellers should do now.
+- [How to Find an EPC for a Property in Scotland](https://www.scotlandepc.com/find-an-epc/): How to search the Scottish EPC Register by postcode or 16-digit Report Reference Number, check an EPC is still valid (up to 10 years), why the GOV.UK register does not cover Scotland, and what to do if there is no EPC.
+- [How to Improve Your EPC Rating in Scotland](https://www.scotlandepc.com/improve-epc-rating/): Which upgrades move a Scottish EPC most (loft and cavity insulation, boilers and controls, heat pumps, solar PV, glazing), what works in tenements, granite and listed homes, the evidence to show the assessor, and Home Energy Scotland funding.
 - [Landlord Compliance Checklist Scotland: EPC, Legionella, EICR, Gas](https://www.scotlandepc.com/landlords/): A checklist of the safety and paperwork every private let in Scotland needs: landlord registration, EPC, legionella risk assessment, gas safety, EICR and PAT, smoke, heat and CO alarms, deposits and tenancy terms.
 - [EPC & Legionella Questions Answered](https://www.scotlandepc.com/faq/): Answers about domestic EPCs and legionella risk assessments in Scotland: prices, how long an EPC lasts, the 2028 changes, landlord rules, access, timings and what happens on the visit.
 
@@ -31,6 +33,10 @@ Key facts:
 - [EPC East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/): Domestic EPCs in East Kilbride from £70 + VAT. New town houses, flats and newer estates. EPC and legionella together for £120.
 - [EPC Paisley](https://www.scotlandepc.com/epc-paisley/): Domestic EPCs in Paisley, Renfrew and Johnstone from £70 for flats and £85 for houses, plus VAT. Tenements, villas and newer homes. Legionella risk assessments for landlords.
 - [EPC Livingston](https://www.scotlandepc.com/epc-livingston/): Domestic EPCs in Livingston and West Lothian from £70 + VAT, including Bathgate and Linlithgow. New town houses, flats and newer estates.
+- [EPC Hamilton and Lanarkshire](https://www.scotlandepc.com/epc-hamilton/): Domestic EPCs and legionella risk assessments in Hamilton, Motherwell, Wishaw, Coatbridge, Airdrie and across Lanarkshire.
+- [EPC Stirling](https://www.scotlandepc.com/epc-stirling/): Domestic EPCs and legionella risk assessments in Stirling, Bridge of Allan, Dunblane, Falkirk and the Forth Valley.
+- [EPC Dundee](https://www.scotlandepc.com/epc-dundee/): Domestic EPCs and legionella risk assessments in Dundee, Broughty Ferry and Angus, including student and HMO lets.
+- [EPC Aberdeen](https://www.scotlandepc.com/epc-aberdeen/): Domestic EPCs and legionella risk assessments in Aberdeen and Aberdeenshire, from granite tenements to new builds.
 - [Legionella Risk Assessment Glasgow](https://www.scotlandepc.com/legionella-risk-assessment-glasgow/): Legionella risk assessments for Glasgow landlords, letting agents and short-term let hosts. From £65 per property, or £120 with an EPC, plus VAT. Written assessment with temperatures and actions.
 - [Legionella Risk Assessment Edinburgh](https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/): Legionella risk assessments for Edinburgh landlords, HMOs and short-term let hosts. From £65 per property, or £120 with an EPC, plus VAT. Written assessment with temperatures and actions.
 
@@ -38,1981 +44,2150 @@ Key facts:
 - [About Scotland EPC](https://www.scotlandepc.com/about/): Scotland EPC provides domestic EPCs and legionella risk assessments across Scotland. Run by the team at Scottish Energy Services, 272 Bath Street, Glasgow.
 - [Get a Price for an EPC or Legionella Risk Assessment](https://www.scotlandepc.com/contact/): Get an instant price and book a domestic EPC or legionella risk assessment anywhere in Scotland. We reply the same working day where we can. Call 07483 881889.
 
-
-
-
 ---
 
 # EPC & Legionella Risk Assessments Across Scotland | Scotland EPC
 URL: https://www.scotlandepc.com/
 
-## EPCs and legionella risk assessments, anywhere in Scotland
+# EPCs and legionella risk assessments across Scotland
 
-For landlords, letting agents, sellers and homeowners. One visit can cover both, and your EPC is normally lodged within 24 hours.
+For landlords, letting agents, sellers and homeowners. An accredited assessor visits, one appointment can cover both, and your EPC is normally lodged within 24 hours.
 
-Flat EPC from: £70 | 
- 
-House EPC from: £85 | 
- 
-Legionella from: £65 | 
- 
-Both, one visit: £120 | 
+Flat EPC: from £70
 
-All prices plus VAT.
- 
- Get a price
- Call 07483 881889
+House EPC: from £85
 
-- Lodged on the Scottish EPC Register
- 
-- Accredited domestic energy assessors
- 
-- Part of Scottish Energy Services
+Legionella: from £65
 
- Your EPC visitSurveying
+Both, one visit: £120
 
-- Loft and roof insulation
-- Walls and construction
-- Windows and glazing
-- Boiler and heating controls
-- Hot water cylinder
-- Lighting and renewables
+All prices plus VAT. Lodged on the Scottish EPC Register.
 
- Energy Performance CertificateScotland
- A B C D E F G 
- Lodged on the Scottish EPC Registernormally within 24 hours of the visit
+**Your EPC assessor**
+Accredited domestic energy assessor. Book your EPC and legionella assessment in one visit.
 
- GlasgowEdinburghAberdeenDundeeInvernessStirlingPerthPaisleyEast KilbrideHamiltonMotherwellLivingstonFalkirkDunfermlineKirkcaldyAyrKilmarnockDumfriesFort WilliamObanElginSt AndrewsBearsdenCoatbridgeAirdrieRenfrewGreenockGalashielsGlasgowEdinburghAberdeenDundeeInvernessStirlingPerthPaisleyEast KilbrideHamiltonMotherwellLivingstonFalkirkDunfermlineKirkcaldyAyrKilmarnockDumfriesFort WilliamObanElginSt AndrewsBearsdenCoatbridgeAirdrieRenfrewGreenockGalashiels
+Select a point on the house to see what we check there.
 
- 24 hrs to lodge your EPC on the register, normally, after the visit10 yrs a current Scottish EPC stays valid2 yrs maximum between legionella risk assessment reviews1 visit for both checks, so your tenant only lets us in once
+### Loft insulation
 
-Every home in Scotland that is sold or let needs an EPC. It rates the home from A to G, shows what it costs to run, and lists the changes that would make it warmer and cheaper to heat.
+We measure the depth of loft insulation, or note a room in the roof. Topping a loft up to 270mm is one of the cheapest ways to move up a band.
 
-### What each band means
+### Walls
 
-Select a band to see the kind of home that usually sits there. Your own rating comes from the survey: the assessor records the construction, insulation, heating and hot water, then the rating is calculated and lodged on the Scottish EPC Register.
- About domestic EPCs
+Wall type and thickness tell us whether walls are solid stone, cavity or timber frame, and whether they have been insulated. Glasgow and Edinburgh sandstone often has no insulation at all.
 
-A
+### Windows
 
-#### Band A, 92–100 points
+We record the glazing type and roughly when it was fitted, and how much of each wall is glass.
 
-Very efficient. Usually new homes with heat pumps, solar panels and high levels of insulation.
-B
+### Boiler
 
-#### Band B, 81–91 points
+The make and model let us look up the boiler's tested efficiency. An older non-condensing boiler can cost a home a whole band.
 
-Typical of homes built since about 2010, with insulated walls, good glazing and efficient heating.
-C
+### Heating controls
 
-#### Band C, 69–80 points
+Room thermostat, programmer and radiator valves all count. Missing controls are a quick win in the recommendations.
 
-Good. Often an older home that has been well insulated and has a modern boiler and controls.
-D
+### Hot water cylinder
 
-#### Band D, 55–68 points
+If there is a cylinder, we check its insulation jacket or foam and whether it has a thermostat.
 
-The most common band for homes in Scotland, including many tenement flats and post-war houses.
-E
+### Lighting
 
-#### Band E, 39–54 points
+We count fixed light fittings and how many are low-energy. LEDs throughout are worth having.
 
-Usually some missing insulation, an older boiler or electric storage heating.
-F
+### Solar panels
 
-#### Band F, 21–38 points
+Solar PV, solar water heating and heat pumps are recorded with their size. Renewables lift both the rating and the potential.
 
-Often electric heating with little insulation, or solid walls with single glazing.
-G
+### Meter cupboard
 
-#### Band G, 1–20 points
+In Scotland the EPC must be fixed somewhere in the property, often in the meter cupboard or beside the boiler. We remind you where it should go.
 
-Very inefficient and expensive to heat. Usually several major improvements are possible.
+### Cold water tank
 
-### Two checks every Scottish let needs
+Loft tanks should have a tight lid, be insulated and stay below 20°C. We look for debris, rust and signs the water sits still.
+
+### Hot water cylinder
+
+Stored hot water should reach 60°C. We check the thermostat setting and record the temperature at the nearest tap.
+
+### Combi or system boiler
+
+With a combi there is no stored hot water, which lowers the risk. We record the system type and how hot water reaches each outlet.
+
+### Shower
+
+Showers create the fine spray that carries legionella. We check the head and hose for scale and whether the shower is used.
+
+### Kitchen tap
+
+We run hot and cold taps and measure the temperature. Hot should reach 50°C within a minute and cold should be below 20°C within two minutes.
+
+### Little-used basin
+
+Taps in spare rooms or empty flats let water stagnate. We note them so they can be flushed weekly when the property is empty.
+
+### Dead leg
+
+Pipework that leads to an outlet that was taken out holds still water. Redundant pipes and dead legs should be removed.
+
+### Outside tap
+
+Outside taps and hoses can hold warm stagnant water in summer. We note them and give simple flushing advice.
+
+**24 hrs**to lodge your EPC on the register, normally, after the visit
+
+**10 yrs**a current Scottish EPC stays valid
+
+**2 yrs**maximum between legionella risk assessment reviews
+
+**£120**for both checks at one visit, plus VAT
+
+## Two checks every Scottish let needs
 
 An EPC before the property is advertised, and a legionella risk assessment before the tenant moves in. We do both, separately or together.
 
-#### Domestic EPC
+### Domestic EPC
 
 An Energy Performance Certificate rates a home from A to G and lists the improvements that would raise it. You need one before a home is marketed for sale or let, and it currently lasts 10 years.
 
 - Survey by an accredited domestic energy assessor
- 
 - Lodged on the Scottish EPC Register, so buyers, tenants and agents can find it
- 
 - Recommendations report with typical costs and savings
- 
 - Advice on where to fix it in the property, as Scottish rules require
- 
- from £70 flats, from £85 houses, plus VATAbout domestic EPCs
 
-#### Legionella risk assessment
+from £70flats, from £85 houses, plus VAT[About domestic EPCs](https://www.scotlandepc.com/domestic-epc/)
+
+### Legionella risk assessment
 
 Scottish landlords must have the hot and cold water system assessed before a property is first let, then reviewed at least every two years.
 
 - Temperatures measured at the taps, cylinder and tank
- 
 - Tank, shower, dead legs and little-used outlets checked
- 
 - Written assessment with a clear, short action list
- 
 - Plain-English guidance you can hand to tenants
- 
- from £65 per property, plus VATAbout legionella assessments
 
-#### Both in one visit for £120 + VAT
+from £65per property, plus VAT[About legionella assessments](https://www.scotlandepc.com/legionella-risk-assessment/)
 
-An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once.
- Book both
+### Both in one visit for £120 + VAT
 
-### See what we check in your home
+An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once. [Book both](https://www.scotlandepc.com/contact/)
 
-The same visit seen two ways. Switch between the EPC survey and the legionella assessment, or let it walk you through each point.
+## Every EPC ends with a band from A to G
 
-- 
-We measure the depth of loft insulation, or note a room in the roof. Topping a loft up to 270mm is one of the cheapest ways to move up a band.
-- 
-Wall type and thickness tell us whether walls are solid stone, cavity or timber frame, and whether they have been insulated. Glasgow and Edinburgh sandstone often has no insulation at all.
-- 
-We record the glazing type and roughly when it was fitted, and how much of each wall is glass.
-- 
-The make and model let us look up the boiler's tested efficiency. An older non-condensing boiler can cost a home a whole band.
-- 
-Room thermostat, programmer and radiator valves all count. Missing controls are a quick win in the recommendations.
-- 
-If there is a cylinder, we check its insulation jacket or foam and whether it has a thermostat.
-- 
-We count fixed light fittings and how many are low-energy. LEDs throughout are worth having.
-- 
-Solar PV, solar water heating and heat pumps are recorded with their size. Renewables lift both the rating and the potential.
-- 
-In Scotland the EPC must be fixed somewhere in the property, often in the meter cupboard or beside the boiler. We remind you where it should go.
-- 
-Loft tanks should have a tight lid, be insulated and stay below 20°C. We look for debris, rust and signs the water sits still.
-- 
-Stored hot water should reach 60°C. We check the thermostat setting and record the temperature at the nearest tap.
-- 
-With a combi there is no stored hot water, which lowers the risk. We record the system type and how hot water reaches each outlet.
-- 
-Showers create the fine spray that carries legionella. We check the head and hose for scale and whether the shower is used.
-- 
-We run hot and cold taps and measure the temperature. Hot should reach 50°C within a minute and cold should be below 20°C within two minutes.
-- 
-Taps in spare rooms or empty flats let water stagnate. We note them so they can be flushed weekly when the property is empty.
-- 
-Pipework that leads to an outlet that was taken out holds still water. Redundant pipes and dead legs should be removed.
-- 
-Outside taps and hoses can hold warm stagnant water in summer. We note them and give simple flushing advice.
+Every home in Scotland that is sold or let needs an EPC. It rates the home, shows what it costs to run, and lists the changes that would make it warmer and cheaper to heat.
 
-### What you get
+Most efficientLeast efficient
 
-Clear paperwork you can send straight to your agent, your tenant or a buyer.
+Your own rating comes from the survey: the assessor records the construction, insulation, heating and hot water, then the rating is calculated and lodged on the Scottish EPC Register.
 
-- Your EPC , lodged on the Scottish EPC Register and emailed as a PDF, normally within 24 hours of the visit.
- 
-- The recommendations report , listing the improvements that would raise the rating and roughly what each costs.
- 
-- Your legionella risk assessment , if booked, with the temperatures we recorded and a short list of actions.
- 
- Get a price
+### Energy efficiency rating
 
-Legionella risk assessment
+Select a band to see the kind of home that usually sits there.
 
-Cold14°C 
-Hot at tap53°C 
-Cylinder61°C 
+## Who we work for
 
-Recommendations report
-Increase loft insulation+3 
-Heating controls+2 
-Low-energy lighting+1 
+What you need, and when, depends on why you are getting it. Choose the one that fits.
 
- Energy Performance CertificateExample
- 
-Example flat, Glasgow
- A B C D E F G 6273
- 
-WallsSandstone, as built 
-Main heatingGas boiler, radiators 
-WindowsDouble glazing 
- Lodged on the Scottish EPC RegisterValid 10 years
-
-### Why water temperature matters
-
-Legionella bacteria live naturally in water. They become a risk when water sits at the wrong temperature and is then breathed in as fine spray, usually from a shower. Keeping hot water hot and cold water cold is the main control in a home.
-
-- Hot water stored at 60°C or above
- 
-- Hot water at least 50°C at the tap within a minute
- 
-- Cold water below 20°C within two minutes
- 
- What a legionella risk assessment covers
-
-Temperature bands from HSE guidance on legionella in hot and cold water systems.
-
-### Who we work for
-
-#### Landlords
+### For landlords
 
 An EPC before you advertise and a legionella assessment before the tenancy starts, booked together and sent to you in one email.
 
-#### Letting agents
+Every private let must meet the Repairing Standard, which includes the legionella duty, and in Scotland the EPC has to be fixed somewhere in the property.
 
-We arrange access with your office or the tenant and send paperwork straight to you. Ask about booking several properties at once.
+EPC needed: Yes, before advertising
 
-#### Sellers
+Legionella assessment: Yes, before the first let
+
+Renewal: EPC 10 years, legionella 2
+
+Both, one visit: £120 + VAT
+
+### For letting agents
+
+We arrange access with your office or the tenant and send paperwork straight to you.
+
+Booking several properties? List the addresses in the notes on the quote form, or call, and we will plan the visits in a sensible order.
+
+Access: With you or the tenant
+
+Paperwork: Emailed to your office
+
+EPC lodged: Normally within 24 hours
+
+Several properties: Booked in one go
+
+### For sellers
 
 Most sales in Scotland need a Home Report, which includes the EPC. If your sale does not, or you only need the EPC, we can help.
 
-#### Homeowners
+The EPC rating must appear in any advert for the sale, including online listings.
+
+EPC needed: Yes, before marketing
+
+Home Report: Usually includes the EPC
+
+Rating in adverts: Required
+
+Price: From £70 + VAT
+
+### For homeowners
 
 Find out your rating before you improve, apply for funding or plan for the changes to EPCs in 2028.
 
-### Check your price
+Your recommendations report lists the improvements that would raise the rating, with an idea of cost and how much each could help.
 
-Choose the service and property type. All prices exclude VAT, and we confirm yours before booking.
+Recommendations: Included
 
-### All of Scotland
+Bring: Insulation paperwork
 
-We are based in Glasgow city centre and cover the whole country, from the Central Belt to the Highlands, the north east, the Borders and the islands.
+From 2028: Three ratings, 5 years
 
-Mainland Scotland, the islands and Orkney, plotted by latitude and longitude. Lines show travel from our Glasgow office.
+Price: From £70 + VAT
 
-See the areas we cover
+## The rules in numbers
 
-### EPCs are changing in 2028
+Scotland sets its own EPC rules, and its Repairing Standard spells out the legionella duty for private landlords. These are the figures worth remembering.
 
-From 30 April 2028 Scotland moves to a new style of EPC with three headline ratings instead of one, and new certificates will last five years instead of ten.
- 
-An EPC you get now stays valid for its full 10 years for most purposes, and can still be used to sell or let during a one-year transition. If you are letting or selling in the next 18 months, there is no reason to wait.
- Read the 2028 guide
+[See the landlord checklist](https://www.scotlandepc.com/landlords/)
 
-- 
-TodayIn force
+**10 years**
 
-#### Current EPCs
+### EPC validity
 
-RdSAP survey, one A to G energy efficiency rating, valid for 10 years. Needed before you market a home for sale or let.
-- 
-31 October 2026In force
+How long a current Scottish EPC lasts. New-style EPCs from 30 April 2028 will last five.
 
-#### Register fee rise
+**£500**
 
-The fee for lodging an EPC on the Scottish EPC Register went up to fund the new digital register and methodology.
-- 
-30 April 2028Confirmed
+### Penalty charge
 
-#### New-style EPCs only
+What a council can issue if a home is marketed for sale or let without a valid EPC.
 
-Three headline ratings: Heat Retention, Heating System and Energy Cost. New EPCs are valid for five years and come with a property report.
-- 
-30 April 2028 to 30 April 2029Confirmed
+**2 years**
 
-#### One-year transition
+### Legionella review
 
-An old-style EPC under 10 years old can still be used to sell or let. If the property is sold or let again in that year, a new-style EPC is needed.
-- 
-From 30 April 2029Confirmed
+The longest gap allowed between legionella risk assessment reviews under the Repairing Standard guidance.
 
-#### Old EPCs retired
+**60°C**
 
-Only new-style EPCs can be used for a sale or a new let.
-- 
-ProposedProposed
+### Stored hot water
 
-#### Minimum standard for private lets
+The cylinder temperature that kills legionella. Hot taps should reach 50°C within a minute.
 
-Draft plans would require private rented homes to reach Heat Retention Rating band C, first at a change of tenancy and later for all lets. The timetable has not been confirmed.
+**2028**
 
-### From enquiry to certificate
+### New-style EPCs
 
-- 
+From 30 April 2028, three headline ratings instead of one: heat retention, heating system and energy cost.
 
-#### Get a price
+## Why water temperature matters
+
+Legionella bacteria live naturally in water. They become a risk when water sits at the wrong temperature and is then breathed in as fine spray, usually from a shower.
+
+Keeping hot water hot and cold water cold is the main control in a home. Drag the dial, or pick a typical reading.
+
+- **60°C**Hot water stored in the cylinder
+- **50°C**Hot water at the tap within a minute
+- **20°C**Cold water below this within two minutes
+
+## What you get
+
+Clear paperwork you can send straight to your agent, your tenant or a buyer.
+
+**Your EPC, lodged on the register**On the Scottish EPC Register and emailed as a PDF, normally within 24 hours of the visit.
+
+**The recommendations report**The improvements that would raise the rating, and roughly what each costs.
+
+**Your legionella risk assessment**If booked: the temperatures we recorded, an overall risk level and a short list of actions.
+
+**Guidance for your tenants**A plain-English sheet about keeping the water system safe between assessments.
+
+**Answers when you need them**A call or email if you have questions about the rating or the actions.
+
+## Meet your EPC assessor
+
+An accredited domestic energy assessor visits your property, lodges your EPC on the Scottish EPC Register and emails you the certificate and recommendations.
+
+If you book a legionella risk assessment too, both checks can be done in one visit.
+
+- Accredited domestic energy assessor
+- Glasgow based, Scotland wide
+
+## From enquiry to certificate
+
+Most visits take under an hour, and the paperwork follows the next day.
+
+-
+
+Step 1
+
+### Get a price
 
 Use the form or call. Tell us the property type and postcode and we confirm the price.
- 
-- 
+-
 
-#### Book a time
+Step 2
+
+### Book a time
 
 We agree a time with you, your agent or your tenant and confirm it by email.
- 
-- 
+-
 
-#### The visit
+Step 3
 
-The assessor surveys the home, takes photos and measurements, and checks the water system if you booked legionella too. Most visits take under an hour.
- 
-- 
+### The visit
 
-#### Your paperwork
+The assessor surveys the home, takes photos and measurements, and checks the water system if you booked legionella too.
+-
+
+Step 4
+
+### Your paperwork
 
 Your EPC is lodged on the register and emailed to you, normally within 24 hours. The legionella assessment follows by email.
 
-### Questions we get asked
+## EPCs are changing in 2028
 
-How much does an EPC cost?
+From 30 April 2028 Scotland moves to a new style of EPC with three headline ratings instead of one, and new certificates will last five years instead of ten.
+
+An EPC you get now stays valid for its full 10 years for most purposes, and can still be used to sell or let during a one-year transition. If you are letting or selling in the next 18 months, there is no reason to wait.
+
+-
+
+TodayIn force
+
+### Current EPCs
+
+RdSAP survey, one A to G energy efficiency rating, valid for 10 years. Needed before you market a home for sale or let.
+-
+
+31 October 2026In force
+
+### Register fee rise
+
+The fee for lodging an EPC on the Scottish EPC Register went up to fund the new digital register and methodology.
+-
+
+30 April 2028Confirmed
+
+### New-style EPCs only
+
+Three headline ratings: Heat Retention, Heating System and Energy Cost. New EPCs are valid for five years and come with a property report.
+-
+
+30 April 2028 to 30 April 2029Confirmed
+
+### One-year transition
+
+An old-style EPC under 10 years old can still be used to sell or let. If the property is sold or let again in that year, a new-style EPC is needed.
+-
+
+From 30 April 2029Confirmed
+
+### Old EPCs retired
+
+Only new-style EPCs can be used for a sale or a new let.
+-
+
+Not yet setProposed
+
+### Minimum standard for private lets
+
+Draft plans would require private rented homes to reach Heat Retention Rating band C, first at a change of tenancy and later for all lets. The timetable has not been confirmed.
+
+Mainland Scotland, Orkney and the Western Isles, plotted by latitude and longitude. Lines show travel from our Glasgow office. We also cover Shetland.
+
+## Based in Glasgow, working across Scotland
+
+From the Central Belt to the Highlands, the north east, the Borders and the islands. Tell us the postcode and we confirm the price and a date.
+
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Edinburgh](https://www.scotlandepc.com/epc-edinburgh/)
+- [Paisley](https://www.scotlandepc.com/epc-paisley/)
+- [East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/)
+- [Livingston](https://www.scotlandepc.com/epc-livingston/)
+- [Bearsden](https://www.scotlandepc.com/epc-bearsden/)
+- [Bishopbriggs](https://www.scotlandepc.com/epc-bishopbriggs/)
+- [Aberdeen](https://www.scotlandepc.com/areas/#aberdeen-and-the-north-east)
+- [Dundee](https://www.scotlandepc.com/areas/#tayside)
+- [Inverness](https://www.scotlandepc.com/areas/#highlands-and-islands)
+
+## Common questions
+
+**How much does an EPC cost?**
+
 Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices are plus VAT, and we confirm yours before booking.
- 
-Do you cover my area?
+
+**Do you cover my area?**
+
 We cover the whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. Tell us the postcode and we will confirm the price and a date.
- 
-How long does an EPC last in Scotland?
+
+**How long does an EPC last in Scotland?**
+
 A current Scottish EPC is valid for 10 years. From 30 April 2028 new-style EPCs will be valid for five years. Existing EPCs can still be used during a one-year transition to 30 April 2029, with some limits.
- 
-Do I need an EPC to rent out a property in Scotland?
+
+**Do I need an EPC to rent out a property in Scotland?**
+
 Yes. You need a valid EPC before the property is advertised, the rating must appear in adverts, and you must give a copy to the tenant. In Scotland the EPC must also be fixed somewhere in the property, such as the meter cupboard or beside the boiler. Councils can issue a £500 penalty for a home without one.
- 
-Do Scottish landlords need a legionella risk assessment?
+
+**Do Scottish landlords need a legionella risk assessment?**
+
 Yes. The Scottish Government's Repairing Standard guidance says landlords must have the water system assessed for legionella before a property is first let, and review the assessment at intervals of no more than two years.
- 
-Is there such a thing as a legionella certificate?
+
+**Is there such a thing as a legionella certificate?**
+
 No. The law asks for a risk assessment, not a certificate or a water test. You get a written assessment that records what was checked, the temperatures found and any actions needed. Water sampling is not normally needed in a home.
 
-More questions and answers
+[See all questions and answers](https://www.scotlandepc.com/faq/)
 
-### Part of Scottish Energy Services
+## Part of Scottish Energy Services
 
-Scotland EPC is run by the team at Scottish Energy Services in Glasgow, who also produce SAP and SBEM calculations and commercial EPCs. If the same property needs a fire risk assessment, our sister company Fire Risk Scotland can arrange it.
- Scottish Energy ServicesFire Risk Scotland
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Scotland EPC is run by the team at [Scottish Energy Services](https://www.scottishenergyservices.co.uk/) in Glasgow, who also produce SAP and SBEM calculations and commercial EPCs. If the same property needs a fire risk assessment, our sister company [Fire Risk Scotland](https://fireriskscotland.com/) can arrange it. [Visit Scottish Energy Services](https://www.scottishenergyservices.co.uk/)
 
 ---
 
-# Domestic EPC Scotland | From £70 | Lodged Within 24 Hours | Scotland EPC
+# Domestic EPC Scotland | From £70 + VAT | Scotland EPC
 URL: https://www.scotlandepc.com/domestic-epc/
 
-- Home
-- Domestic EPC
-
-## Domestic EPCs in Scotland
+# Domestic EPCs in Scotland
 
 An Energy Performance Certificate shows how efficient a home is and what would improve it. Here is what it covers, when Scottish law requires one, and what happens when we visit.
-Updated 18 November 2026
 
-### What an EPC shows
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## In short
+
+You need a valid EPC before you advertise a home for sale or let in Scotland. It rates the home from A to G, currently lasts 10 years, and must be fixed somewhere in the property. Ours start from £70 + VAT and are normally lodged within 24 hours of the visit.
+
+## What an EPC shows
 
 A domestic EPC rates a home's energy efficiency on a scale from A, the most efficient, to G, the least. The band comes from a score between 1 and 100, worked out from the size of the home, how it is built and insulated, how it is heated and how hot water is provided. The certificate also gives an environmental impact rating based on carbon dioxide emissions, estimated energy costs and a potential rating if the recommended improvements were made.
-EPC energy efficiency bands and SAP points
-Band | SAP points | What it usually means | 
-A | 92–100 | Very efficient. Usually new homes with heat pumps or solar. | 
-B | 81–91 | Typical of homes built since about 2010. | 
-C | 69–80 | Good. A well-insulated older home with an efficient boiler. | 
-D | 55–68 | The most common band for Scottish homes. | 
-E | 39–54 | Poor insulation or older heating. | 
-F | 21–38 | Often electric heating with little insulation. | 
-G | 1–20 | Very inefficient and expensive to heat. | 
+
+Band | SAP points | What it usually means |
+A | 92–100 | Very efficient. Usually new homes with heat pumps, solar panels and high levels of insulation. |
+B | 81–91 | Typical of homes built since about 2010, with insulated walls, good glazing and efficient heating. |
+C | 69–80 | Good. Often an older home that has been well insulated and has a modern boiler and controls. |
+D | 55–68 | The most common band for homes in Scotland, including many tenement flats and post-war houses. |
+E | 39–54 | Usually some missing insulation, an older boiler or electric storage heating. |
+F | 21–38 | Often electric heating with little insulation, or solid walls with single glazing. |
+G | 1–20 | Very inefficient and expensive to heat. Usually several major improvements are possible. |
 
 Every Scottish EPC comes with a recommendations report. It lists improvements such as loft or wall insulation, a new boiler or heating controls, with an indication of cost and how much each could move the rating. You are not obliged to carry any of them out.
 
-### When you need an EPC in Scotland
+## When you need an EPC in Scotland
 
-- Letting a home. You need a valid EPC before the property is advertised, and you must make it available to anyone interested in renting it.
- 
-- Selling a home. Most sales need a Home Report, which includes the EPC. If a sale is exempt from the Home Report, you still need an EPC before marketing.
- 
-- New homes and conversions. A new building needs an EPC when it is completed.
+### Letting a home
+
+You need a valid EPC before the property is advertised, and you must make it available to anyone interested in renting it.
+
+### Selling a home
+
+Most sales need a Home Report, which includes the EPC. If a sale is exempt from the Home Report, you still need an EPC before marketing.
+
+### New homes and conversions
+
+A new building needs an EPC when it is completed.
 
 Three rules catch people out in Scotland:
 
 - The EPC rating must appear in any advert for the sale or let, including online listings.
- 
 - The EPC must be fixed somewhere in the property. The meter cupboard or beside the boiler is the usual place.
- 
 - Your council can issue a penalty charge of £500 if a home is marketed without a valid EPC.
 
 You can check whether a home already has a valid EPC by searching the address on the Scottish EPC Register. If yours is less than 10 years old and nothing major has changed, you may not need a new one, although a new survey can show improvements the old one missed.
 
-### How long an EPC lasts
+## How long an EPC lasts
 
-A current Scottish EPC is valid for 10 years. From 30 April 2028 the Scottish Government is introducing new-style EPCs with three headline ratings, valid for five years. There is a one-year transition for existing certificates. Our guide to the 2028 changes sets out the dates.
+**10 years**for a current Scottish EPC
 
-### What happens on the survey
+**5 years**for new-style EPCs from 30 April 2028
 
-An accredited domestic energy assessor visits and records the details the rating is calculated from. We need to see every room, the boiler and heating controls, the hot water cylinder if there is one, and the loft if it can be reached safely. Most visits take under an hour.
+**1 year**transition for existing EPCs, to 30 April 2029
 
-- 
+From 30 April 2028 the Scottish Government is introducing new-style EPCs with three headline ratings, valid for five years. Our [guide to the 2028 changes](https://www.scotlandepc.com/epc-changes-2028/) sets out the dates.
+
+## What happens on the survey
+
+An accredited domestic energy assessor visits and records the details the rating is calculated from. We need to see every room, the boiler and heating controls, the hot water cylinder if there is one, and the loft if it can be reached safely. Most visits take under an hour. Tap through the points we look at:
+
+Select a point on the house to see what we check there.
+
+### Loft insulation
+
 We measure the depth of loft insulation, or note a room in the roof. Topping a loft up to 270mm is one of the cheapest ways to move up a band.
-- 
+
+### Walls
+
 Wall type and thickness tell us whether walls are solid stone, cavity or timber frame, and whether they have been insulated. Glasgow and Edinburgh sandstone often has no insulation at all.
-- 
+
+### Windows
+
 We record the glazing type and roughly when it was fitted, and how much of each wall is glass.
-- 
+
+### Boiler
+
 The make and model let us look up the boiler's tested efficiency. An older non-condensing boiler can cost a home a whole band.
-- 
+
+### Heating controls
+
 Room thermostat, programmer and radiator valves all count. Missing controls are a quick win in the recommendations.
-- 
+
+### Hot water cylinder
+
 If there is a cylinder, we check its insulation jacket or foam and whether it has a thermostat.
-- 
+
+### Lighting
+
 We count fixed light fittings and how many are low-energy. LEDs throughout are worth having.
-- 
+
+### Solar panels
+
 Solar PV, solar water heating and heat pumps are recorded with their size. Renewables lift both the rating and the potential.
-- 
+
+### Meter cupboard
+
 In Scotland the EPC must be fixed somewhere in the property, often in the meter cupboard or beside the boiler. We remind you where it should go.
-- 
+
+### Cold water tank
+
 Loft tanks should have a tight lid, be insulated and stay below 20°C. We look for debris, rust and signs the water sits still.
-- 
+
+### Hot water cylinder
+
 Stored hot water should reach 60°C. We check the thermostat setting and record the temperature at the nearest tap.
-- 
+
+### Combi or system boiler
+
 With a combi there is no stored hot water, which lowers the risk. We record the system type and how hot water reaches each outlet.
-- 
+
+### Shower
+
 Showers create the fine spray that carries legionella. We check the head and hose for scale and whether the shower is used.
-- 
+
+### Kitchen tap
+
 We run hot and cold taps and measure the temperature. Hot should reach 50°C within a minute and cold should be below 20°C within two minutes.
-- 
+
+### Little-used basin
+
 Taps in spare rooms or empty flats let water stagnate. We note them so they can be flushed weekly when the property is empty.
-- 
+
+### Dead leg
+
 Pipework that leads to an outlet that was taken out holds still water. Redundant pipes and dead legs should be removed.
-- 
+
+### Outside tap
+
 Outside taps and hoses can hold warm stagnant water in summer. We note them and give simple flushing advice.
 
-#### Things that help on the day
+### Things that help on the day
 
 - Access to the loft hatch and the boiler cupboard.
- 
 - Paperwork for anything we cannot see: cavity wall insulation guarantees, receipts or certificates for loft or wall insulation, window installation dates, solar panel or heat pump certificates.
- 
 - A note of any extensions or rooms in the roof, with roughly when they were built.
 
-Evidence matters. Without it the assessor has to use default assumptions for the age of the home, which can understate the rating.
+**Evidence matters.** Without it the assessor has to use default assumptions for the age of the home, which can understate the rating.
 
-### After the visit
+## After the visit
 
 We produce the EPC and lodge it on the Scottish EPC Register, normally within 24 hours of the visit. You get the certificate and recommendations report by email, ready to send to your agent or add to your listing.
 
-### Improving your rating
+## Improving your rating
 
 The quickest wins in a Scottish home are usually loft insulation, filling empty cavity walls, upgrading an old boiler, adding heating controls and low-energy lighting. Older sandstone tenements are harder to improve because the walls are solid and many sit in conservation areas. Your recommendations report lists the changes that apply to your home.
 
-### EPC prices
+## EPC prices
 
-Starting prices, excluding VAT
-Property | EPC from | EPC and legionella | 
+Property | EPC | EPC and legionella |
+Flat | from £70 | £120 |
+Maisonette | from £75 | £120 |
+Bungalow | from £80 | £120 |
+House | from £85 | £120 |
 
-Flat | £70 | £120 | 
+All prices are plus VAT. We cover the whole of Scotland and confirm your price before booking. See [all prices](https://www.scotlandepc.com/prices/).
 
-Maisonette | £75 | £120 | 
+## Domestic EPC questions
 
-Bungalow | £80 | £120 | 
+**Who can produce an EPC in Scotland?**
 
-House | £85 | £120 | 
-
-All prices are plus VAT. We cover the whole of Scotland and confirm your price before booking. See all prices.
-
-### Domestic EPC questions
-
-Who can produce an EPC in Scotland?
 Only an assessor who belongs to an approved organisation can produce and lodge a Scottish EPC. Every EPC we issue is produced by an accredited domestic energy assessor and lodged on the Scottish EPC Register.
 
-Do I need a new EPC for each new tenant?
+**Do I need a new EPC for each new tenant?**
+
 No. One valid EPC covers every new let during its 10-year life. You need a new one when it expires before you market the property again.
 
-Can tenants be in the property during the survey?
+**Can tenants be in the property during the survey?**
+
 Yes. Let them know we will need to see every room and the boiler, and lift the loft hatch if there is one.
 
-Does a listed building need an EPC?
+**Does a listed building need an EPC?**
+
 Yes. Unlike in England and Wales, listed and historic buildings in Scotland have no general exemption, so they need an EPC when sold or let like any other home. Many improvements that raise the rating need consent in listed buildings and conservation areas, so check with your council before making changes.
 
 Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- What an EPC shows
-- When you need an EPC in Scotland
-- How long an EPC lasts
-- What happens on the survey
-- After the visit
-- Improving your rating
-- EPC prices
-- Domestic EPC questions
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
-
 ---
 
-# Legionella Risk Assessment for Landlords in Scotland | From £65 | Scotland EPC
+# Legionella Risk Assessment Scotland | From £65 + VAT | Scotland EPC
 URL: https://www.scotlandepc.com/legionella-risk-assessment/
 
-- Home
-- Legionella risk assessment
-
-## Legionella risk assessments for Scottish landlords
+# Legionella risk assessments for Scottish landlords
 
 Every private let in Scotland needs its water system assessed for legionella before the first tenancy, and reviewed at least every two years. We do it in one short visit and send you a clear written assessment.
-Updated 18 November 2026
 
-### What the law requires in Scotland
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## In short
+
+Every private let in Scotland needs its water system assessed for legionella before the first tenancy, then reviewed at least every two years. There is no "legionella certificate": what you need is a written risk assessment. Ours start from £65 + VAT, or £120 with an EPC at the same visit.
+
+## What the law requires in Scotland
 
 Landlords have a duty under health and safety law to assess and control the risk of tenants being exposed to legionella. In Scotland this is spelled out in the Scottish Government's statutory guidance on the Repairing Standard, which private landlords must have regard to. It says:
 
 - all water systems must be assessed for legionella risk before the property is first let;
- 
 - the risk assessment should be reviewed at intervals of no more than two years, and a new one carried out if anything significant has changed;
- 
 - to help control the risk, landlords should flush the system before letting if this has not been done in the previous two years, make sure cold water tanks have a tight-fitting lid, set stored hot water to at least 60°C, and remove redundant pipework and dead ends.
 
 The same guidance applies to short-term lets, which must also meet the Repairing Standard. The Health and Safety Executive (HSE) enforces the underlying duty.
 
-There is no such thing as a legionella certificate. The law asks for a risk assessment. Water sampling or laboratory testing is not normally needed in a home, and a test on its own does not show the risk is being managed.
+**There is no such thing as a legionella certificate.** The law asks for a risk assessment. Water sampling or laboratory testing is not normally needed in a home, and a test on its own does not show the risk is being managed.
 
-### Can I do it myself?
+## Can I do it myself?
 
 You can, if you are competent to do so. HSE guidance accepts that many landlords of simple domestic systems assess the risk themselves. Many landlords and letting agents prefer an independent assessment because it is quick, it measures temperatures properly, and it gives them a record they can show a tenant, an agent or the First-tier Tribunal if the Repairing Standard is ever questioned.
 
-### What we check
+## What we check
 
-Switch to the water view below and tap through the points we look at on a typical visit.
+Tap through the points we look at on a typical visit. Switch to the EPC view to see what the energy survey covers at the same appointment.
 
-- 
+Select a point on the house to see what we check there.
+
+### Loft insulation
+
 We measure the depth of loft insulation, or note a room in the roof. Topping a loft up to 270mm is one of the cheapest ways to move up a band.
-- 
+
+### Walls
+
 Wall type and thickness tell us whether walls are solid stone, cavity or timber frame, and whether they have been insulated. Glasgow and Edinburgh sandstone often has no insulation at all.
-- 
+
+### Windows
+
 We record the glazing type and roughly when it was fitted, and how much of each wall is glass.
-- 
+
+### Boiler
+
 The make and model let us look up the boiler's tested efficiency. An older non-condensing boiler can cost a home a whole band.
-- 
+
+### Heating controls
+
 Room thermostat, programmer and radiator valves all count. Missing controls are a quick win in the recommendations.
-- 
+
+### Hot water cylinder
+
 If there is a cylinder, we check its insulation jacket or foam and whether it has a thermostat.
-- 
+
+### Lighting
+
 We count fixed light fittings and how many are low-energy. LEDs throughout are worth having.
-- 
+
+### Solar panels
+
 Solar PV, solar water heating and heat pumps are recorded with their size. Renewables lift both the rating and the potential.
-- 
+
+### Meter cupboard
+
 In Scotland the EPC must be fixed somewhere in the property, often in the meter cupboard or beside the boiler. We remind you where it should go.
-- 
+
+### Cold water tank
+
 Loft tanks should have a tight lid, be insulated and stay below 20°C. We look for debris, rust and signs the water sits still.
-- 
+
+### Hot water cylinder
+
 Stored hot water should reach 60°C. We check the thermostat setting and record the temperature at the nearest tap.
-- 
+
+### Combi or system boiler
+
 With a combi there is no stored hot water, which lowers the risk. We record the system type and how hot water reaches each outlet.
-- 
+
+### Shower
+
 Showers create the fine spray that carries legionella. We check the head and hose for scale and whether the shower is used.
-- 
+
+### Kitchen tap
+
 We run hot and cold taps and measure the temperature. Hot should reach 50°C within a minute and cold should be below 20°C within two minutes.
-- 
+
+### Little-used basin
+
 Taps in spare rooms or empty flats let water stagnate. We note them so they can be flushed weekly when the property is empty.
-- 
+
+### Dead leg
+
 Pipework that leads to an outlet that was taken out holds still water. Redundant pipes and dead legs should be removed.
-- 
+
+### Outside tap
+
 Outside taps and hoses can hold warm stagnant water in summer. We note them and give simple flushing advice.
 
 On every visit we:
 
 - identify the type of hot and cold water system, from a simple combi boiler to a cylinder fed by a loft tank;
- 
 - measure water temperatures at the taps, the cylinder and any cold water tank;
- 
 - inspect tanks for lids, insulation, debris and rust;
- 
 - look for dead legs, redundant pipework and outlets that are rarely used;
- 
 - check showers, mixer valves and outside taps;
- 
 - note anything about the tenants or the use of the property that raises the risk, such as long empty periods.
 
-### The temperatures that matter
+## The temperatures that matter
 
-Temperature is the main control in a home. Legionella bacteria multiply in water between 20°C and 45°C, are dormant below 20°C and do not survive above 60°C. Try the slider to see what each reading means.
+Temperature is the main control in a home. Legionella bacteria multiply in water between 20°C and 45°C, are dormant below 20°C and do not survive above 60°C. Drag the dial to see what each reading means.
 
-Temperature bands from HSE guidance on legionella in hot and cold water systems.
+## What you get
 
-### What you get
+**A written legionella risk assessment**For the property, with the date and the assessor's name.
 
-- A written legionella risk assessment for the property, with the date and the assessor's name.
- 
-- The temperatures we recorded and where.
- 
-- An overall risk level and a short list of actions, if any are needed, in order of priority.
- 
-- A plain-English sheet for your tenants about keeping the water system safe.
- 
-- A reminder of when the assessment should be reviewed.
+**The temperatures we recorded**And where we recorded them.
+
+**An overall risk level and actions**A short list of actions, if any are needed, in order of priority.
+
+**A sheet for your tenants**Plain-English guidance on keeping the water system safe.
+
+**A review date**A reminder of when the assessment should be reviewed.
 
 Most homes with a combi boiler and no stored water come out as low risk with few or no actions. Homes with loft tanks, hot water cylinders, long pipe runs or periods standing empty are where we most often find something to fix.
 
-### Keeping the risk low between assessments
+## Keeping the risk low between assessments
 
-- Run taps and showers that are not used often for a couple of minutes once a week, especially in empty properties.
- 
-- Flush the system before a new tenant moves in if the property has stood empty.
- 
-- Clean and descale shower heads regularly.
- 
-- Keep the cylinder thermostat at 60°C and ask tenants not to turn it down.
- 
-- Have redundant pipework removed when other plumbing work is being done.
+### Run little-used outlets
 
-### Price
+Run taps and showers that are not used often for a couple of minutes once a week, especially in empty properties.
 
-A legionella risk assessment starts from £65 + VAT per property, or £120 + VAT with an EPC at the same visit. Larger shared systems, such as in HMOs or blocks with communal tanks, are quoted individually. Get a price.
+### Flush before a new tenant
 
-### Legionella questions
+Flush the system before a new tenant moves in if the property has stood empty.
 
-How often does a legionella risk assessment need to be done in Scotland?
+### Descale shower heads
+
+Clean and descale shower heads regularly.
+
+### Keep the cylinder at 60°C
+
+Keep the cylinder thermostat at 60°C and ask tenants not to turn it down.
+
+### Remove dead legs
+
+Have redundant pipework removed when other plumbing work is being done.
+
+## Price
+
+**£65**per property, plus VAT
+
+**£120**with an EPC at the same visit, plus VAT
+
+**Quoted**HMOs and blocks with shared tanks
+
+Larger shared systems, such as in HMOs or blocks with communal tanks, are quoted individually. [Get a price](https://www.scotlandepc.com/contact/).
+
+## Legionella questions
+
+**How often does a legionella risk assessment need to be done in Scotland?**
+
 Before a property is first let, then reviewed at intervals of no more than two years under the Repairing Standard guidance. Review it sooner if the water system changes, for example a new boiler or cylinder, or if the property has stood empty.
 
-Is a property with a combi boiler still covered?
+**Is a property with a combi boiler still covered?**
+
 Yes. A combi boiler with no stored water is usually low risk, but the duty to assess still applies. The assessment confirms the system type, checks temperatures and looks at showers and little-used outlets.
 
-Do HMOs need a legionella risk assessment?
+**Do HMOs need a legionella risk assessment?**
+
 Yes. HMOs often have larger or shared systems with storage tanks, so the assessment takes longer. Tell us about the property and we will quote.
 
-What is Legionnaires' disease?
+**What is Legionnaires' disease?**
+
 A potentially fatal form of pneumonia caused by breathing in tiny water droplets containing legionella bacteria. People over 45, smokers and those with weakened immune systems are at higher risk. It is not caught by drinking water.
 
 Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- What the law requires in Scotland
-- Can I do it myself?
-- What we check
-- The temperatures that matter
-- What you get
-- Keeping the risk low between assessments
-- Price
-- Legionella questions
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
-
 ---
 
-# EPC Prices Glasgow & Edinburgh | Flats £70, Houses £85 | Scotland EPC
+# EPC Prices Scotland | Flats from £70 + VAT | Scotland EPC
 URL: https://www.scotlandepc.com/prices/
 
-- Home
-- Prices
-
-## Prices
+# Prices
 
 Clear starting prices by property type, wherever you are in Scotland. All prices exclude VAT, and we confirm yours before booking.
 
-### Price list
+## Price list
 
- Starting prices, excluding VAT
-Service | Price | 
- 
-Flat EPC | from £70 | 
- 
-Maisonette EPC | from £75 | 
- 
-Bungalow EPC | from £80 | 
- 
-House EPC | from £85 | 
- 
-Legionella risk assessment | from £65 | 
- 
-EPC and legionella, one visit | £120 | 
+Service | Price, plus VAT |
+Flat EPC | from £70 |
+Maisonette EPC | from £75 |
+Bungalow EPC | from £80 |
+House EPC | from £85 |
+Legionella risk assessment | from £65 |
+EPC and legionella, one visit | £120 |
 
 VAT is added to all prices. We cover the whole of Scotland. Tell us the postcode and we confirm the final price before booking, so there are no surprises on the day.
 
-### What every price includes
+## What every price includes
 
 - The visit by an accredited assessor, at a time that suits you or your tenant
- 
 - EPC lodged on the Scottish EPC Register, normally within 24 hours
- 
 - EPC certificate and recommendations report by email
- 
 - Written legionella risk assessment with temperatures, findings and actions, if booked
- 
 - A call or email if you have questions about the results
 
-### Check your price
+## Several properties?
 
-### Several properties?
+Letting agents and landlords with more than one property can book several visits in one go. Call 07483 881889 or list the addresses in the notes on the [quote form](https://www.scotlandepc.com/contact/) and we will confirm prices and a route that keeps disruption to a minimum. Call 07483 881889
 
-Letting agents and landlords with more than one property can book several visits in one go. Call 07483 881889 or list the addresses in the notes on the quote form and we will confirm prices and a route that keeps disruption to a minimum.
+## Price questions
 
-### Price questions
+**Is there a cheaper EPC for a studio flat?**
 
-Is there a cheaper EPC for a studio flat?
 No. Flat EPCs start from £70 + VAT. The survey still has to cover the heating, hot water, walls, windows and lighting, however small the home.
 
-What counts as a house?
+**What counts as a house?**
+
 Any terraced, semi-detached or detached house over more than one floor. Single-storey homes are priced as bungalows, and flats with their own front door over two floors as maisonettes.
 
-Is a large house more expensive?
+**Is a large house more expensive?**
+
 The house price covers typical family homes. If a home is unusually large or complicated, we confirm the price with you before booking.
 
-Why is the bundle cheaper?
+**Why is the bundle cheaper?**
+
 Both checks happen at the same visit, so your tenant only gives access once and we pass the saving on.
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
 
 ---
 
-# EPC Changes in Scotland 2028: New Ratings & 5-Year Validity | Scotland EPC
+# Get a Price | EPC & Legionella Quote | Scotland EPC
+URL: https://www.scotlandepc.com/contact/
+
+# Get a price
+
+Choose the service, property type and postcode to see your price, then add your details and we will confirm a time. Prefer to talk? Call 07483 881889.
+
+## Thanks, your request is in
+
+We will be in touch shortly to confirm the price and a time for the visit.
+
+A copy has been sent to .
+
+If it is urgent, call 07483 881889.
+
+## What happens next
+
+### We confirm the price
+
+We check the details and confirm the price, normally the same working day.
+
+### We agree a time
+
+With you, your agent or your tenant.
+
+### The assessor visits
+
+Most visits take under an hour.
+
+### Your paperwork arrives
+
+Your EPC is lodged and emailed, normally within 24 hours, with the legionella assessment if booked.
+
+## Call or visit
+
+07483 881889
+
+Scotland EPC
+272 Bath Street
+Glasgow G2 4JR
+
+Part of [Scottish Energy Services](https://www.scottishenergyservices.co.uk/).
+
+---
+
+# Landlord Compliance Checklist Scotland | Scotland EPC
+URL: https://www.scotlandepc.com/landlords/
+
+# Landlord compliance checklist for Scotland
+
+The certificates and checks a private let in Scotland needs before a tenant moves in, and how often each one is renewed. Tick them off as you go.
+
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+**0 of 10 done**
+
+-
+- [We do this, from £70 + VAT](https://www.scotlandepc.com/domestic-epc/)
+- [We do this, from £65 + VAT](https://www.scotlandepc.com/legionella-risk-assessment/)
+-
+-
+-
+-
+-
+-
+- [Fire Risk Scotland can help](https://fireriskscotland.com/)
+
+Your ticks are only kept on this page and are not saved or sent anywhere.
+
+## The Repairing Standard
+
+Every privately let home in Scotland must meet the Repairing Standard at the start of a tenancy and throughout it. The Scottish Government's statutory guidance, updated from 1 March 2024, sets out what landlords should do for each part of it, including water safety, electrical safety, heating and alarms. Tenants can apply to the First-tier Tribunal if they think a home falls short.
+
+## Book the EPC and legionella together
+
+### Both in one visit for £120 + VAT
+
+The two checks on this list that need a visit before you advertise. Your tenant or agent only gives access once.[Book both](https://www.scotlandepc.com/contact/)
+
+## Renewal dates at a glance
+
+Check | How often |
+EPC | Every 10 years, or five years for new-style EPCs from 30 April 2028 |
+Legionella risk assessment | Reviewed at least every two years, and when the water system changes |
+Gas safety record | Every 12 months |
+EICR | At least every five years |
+Landlord registration | Every three years |
+
+## Sources
+
+- [Scottish Government: Repairing Standard statutory guidance for private landlords](https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/)
+- [mygov.scot: repair standards as a private landlord](https://www.mygov.scot/landlord-repairs)
+- [HSE: legionella and landlords' responsibilities](https://www.hse.gov.uk/legionnaires/legionella-landlords-responsibilities.htm)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
+
+---
+
+# EPC Changes Scotland 2028: New Ratings & 5-Year Validity | Scotland EPC
 URL: https://www.scotlandepc.com/epc-changes-2028/
 
-- Home
-- EPC changes 2028
-
-## EPC changes in Scotland from 2028
+# EPC changes in Scotland from 2028
 
 Scotland is replacing the EPC with a new certificate that has three headline ratings and lasts five years. The start date has moved to 30 April 2028. Here is what changes, what stays the same, and what to do now.
-Updated 18 November 2026
 
-### The short version
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## The short version
 
 - Today's EPCs, with one A to G rating and 10-year validity, carry on until 30 April 2028.
- 
 - From 30 April 2028, new EPCs will have three headline ratings: Heat Retention, Heating System and Energy Cost.
- 
 - New-style EPCs will be valid for five years, not ten, and come with a property report instead of a recommendations report.
- 
 - An old-style EPC can still be used to sell or let during a one-year transition to 30 April 2029.
- 
 - A minimum standard for private lets, based on the new Heat Retention Rating, has been proposed but not yet confirmed.
 
-### Key dates
+## Key dates
 
-- 
+-
+
 TodayIn force
 
-#### Current EPCs
+### Current EPCs
 
 RdSAP survey, one A to G energy efficiency rating, valid for 10 years. Needed before you market a home for sale or let.
-- 
+-
+
 31 October 2026In force
 
-#### Register fee rise
+### Register fee rise
 
 The fee for lodging an EPC on the Scottish EPC Register went up to fund the new digital register and methodology.
-- 
+-
+
 30 April 2028Confirmed
 
-#### New-style EPCs only
+### New-style EPCs only
 
 Three headline ratings: Heat Retention, Heating System and Energy Cost. New EPCs are valid for five years and come with a property report.
-- 
+-
+
 30 April 2028 to 30 April 2029Confirmed
 
-#### One-year transition
+### One-year transition
 
 An old-style EPC under 10 years old can still be used to sell or let. If the property is sold or let again in that year, a new-style EPC is needed.
-- 
+-
+
 From 30 April 2029Confirmed
 
-#### Old EPCs retired
+### Old EPCs retired
 
 Only new-style EPCs can be used for a sale or a new let.
-- 
-ProposedProposed
+-
 
-#### Minimum standard for private lets
+Not yet setProposed
+
+### Minimum standard for private lets
 
 Draft plans would require private rented homes to reach Heat Retention Rating band C, first at a change of tenancy and later for all lets. The timetable has not been confirmed.
 
-### Why the date moved
+## Why the date moved
 
 The reform was due on 31 October 2026. In August 2026 the Scottish Government laid amending regulations moving the start to 30 April 2028. The new EPCs depend on the UK Government's Home Energy Model, which replaces the current SAP and RdSAP calculation method, and on a new digital EPC Register. Both were delayed across the UK, so Scotland aligned its timetable. The policy itself has not changed.
 
-### The three new ratings
+## The three new ratings
 
-#### Heat Retention Rating
+### Heat Retention Rating
 
 How well the building holds on to heat, from A to G, based on the fabric: walls, roof, floor, windows and draughts. It ignores the heating system.
 
-#### Heating System Rating
+### Heating System Rating
 
 How good the main heating system is, taking account of its efficiency, emissions and running costs.
 
-#### Energy Cost Rating
+### Energy Cost Rating
 
 The modelled cost of running the home, closest to today's headline rating, which is also cost based.
 
 The new certificate will also show carbon dioxide emissions. Splitting the rating means a well-insulated home with old heating, or a poorly insulated home with a heat pump, will no longer be hidden behind one blended number.
 
-### Five-year validity
+## Five-year validity
 
-New-style EPCs will be valid for five years. If you let a property, plan for a new EPC roughly twice as often as now. Old-style EPCs issued before 30 April 2028 keep their 10-year validity, but after 30 April 2029 only a new-style EPC can be used for a sale or a new let.
+**10 years**old-style EPCs issued before 30 April 2028
 
-### The transition, step by step
+**5 years**new-style EPCs
 
-- Before 30 April 2028. Nothing changes. Assessors issue current-style EPCs, valid for 10 years.
- 
-- From 30 April 2028. Any new EPC must be new style. You can still use a valid old-style EPC for a sale or let.
- 
-- 30 April 2028 to 30 April 2029. If a property marketed on an old-style EPC is sold or let again within this year, a new-style EPC and property report will be needed.
- 
-- From 30 April 2029. Only new-style EPCs can be used for sales and new lets.
+**2×**roughly how often landlords will renew
 
-### The proposed standard for private lets
+If you let a property, plan for a new EPC roughly twice as often as now. Old-style EPCs issued before 30 April 2028 keep their 10-year validity, but after 30 April 2029 only a new-style EPC can be used for a sale or a new let.
+
+## The transition, step by step
+
+### Before 30 April 2028
+
+Nothing changes. Assessors issue current-style EPCs, valid for 10 years.
+
+### From 30 April 2028
+
+Any new EPC must be new style. You can still use a valid old-style EPC for a sale or let.
+
+### 30 April 2028 to 30 April 2029
+
+If a property marketed on an old-style EPC is sold or let again within this year, a new-style EPC and property report will be needed.
+
+### From 30 April 2029
+
+Only new-style EPCs can be used for sales and new lets.
+
+## The proposed standard for private lets
 
 The Scottish Government has consulted on draft regulations that would require private rented homes to reach Heat Retention Rating band C. The consultation proposed applying it first to new tenancies from 2028 and to all private lets by 2033, with a cost cap and exemptions. Because the rating cannot be produced until new-style EPCs exist, the timetable is likely to move with the EPC reform and has not been confirmed.
 
 The Scottish Government has said it intends Heat Retention band C to be broadly equivalent to today's EPC band C, but it measures something different. A home that is C today because of a cheap-to-run heating system could fall short on heat retention, and the reverse.
 
-### What to do now
+## What to do now
 
-#### If you are letting in the next 18 months
+### If you are letting in the next 18 months
 
 Get a current-style EPC as normal. It stays valid for 10 years and can be used through the transition. Read the recommendations report: insulation work you do now will count towards Heat Retention later.
 
-#### If you are selling
+### If you are selling
 
 Your Home Report will include an EPC as now. Buyers will increasingly look at insulation, so evidence of loft, wall and window upgrades is worth keeping.
 
-#### If you own an older home
+### If you own an older home
 
 Fabric improvements such as loft insulation, cavity wall insulation, draught-proofing and better glazing will matter most under the Heat Retention Rating. Your current EPC recommendations report is a good starting list.
 
-### Sources
+## Sources
 
-- Scottish Government: Energy Performance Certificate reform updates
- 
-- Scottish Parliament Economy, Tourism and Energy Committee report on the Energy Performance of Buildings (Scotland) Amendment Regulations 2026
- 
-- Scottish Government: consultation on draft minimum energy efficiency regulations for the private rented sector
+- [Scottish Government: Energy Performance Certificate reform updates](https://www.gov.scot/publications/energy-performance-certificate-reform-updates/)
+- [Scottish Government: Energy Performance Certificates guide, EPCs are changing](https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/)
+- [Scottish Parliament Economy, Tourism and Energy Committee report on the Energy Performance of Buildings (Scotland) Amendment Regulations 2026](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/ete/2026/10/7/etes072026r4)
+- [Scottish Government: consultation on draft minimum energy efficiency regulations for the private rented sector](https://www.gov.scot/publications/consultation-draft-energy-efficiency-domestic-private-rented-property-scotland-regulations/pages/2/)
 
 Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
-### Prices
+---
 
-Starting prices, excluding VAT
+# Find an EPC in Scotland: Check a Property's Rating | Scotland EPC
+URL: https://www.scotlandepc.com/find-an-epc/
 
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
+# How to find an EPC for a property in Scotland
 
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
+Every Scottish EPC is lodged on the Scottish EPC Register. Here is how to find one, check it is still valid, and what to do if there is none.
 
-### On this page
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
 
-- The short version
-- Key dates
-- Why the date moved
-- The three new ratings
-- Five-year validity
-- The transition, step by step
-- The proposed standard for private lets
-- What to do now
-- Sources
+## In short
 
-### Get a price for your property
+Scottish EPCs are held on the [Scottish EPC Register](https://www.scottishepcregister.org.uk/). Search by the property's full postcode and pick the address, or enter the 16-digit Report Reference Number printed at the top right of the certificate. A current EPC is valid for up to 10 years from the date of assessment. If there is no valid EPC, you need a new one before you advertise the home for sale or let.
 
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
+## Search the Scottish EPC Register
 
+### Go to the register
+
+Open the [Scottish EPC Register](https://www.scottishepcregister.org.uk/). It holds EPCs for homes and other buildings in Scotland lodged by accredited assessors.
+
+### Search by postcode
+
+Enter the full postcode, for example G12 8QQ, and choose the address from the list.
+
+### Or search by reference number
+
+If you have an old copy of the certificate, the Report Reference Number (RRN) is the 16-digit number at the top right. Searching by RRN takes you straight to that certificate.
+
+### Open the certificate
+
+The certificate shows the energy efficiency band and score, the environmental impact rating, the date of assessment, and the recommendations report.
+
+**Not the GOV.UK register.** The GOV.UK "find an energy certificate" service covers England, Wales and Northern Ireland. Scottish homes are not on it, so a search there will come back empty even when a valid Scottish EPC exists.
+
+## Is the EPC still valid?
+
+A current Scottish EPC is valid for up to 10 years from the date of assessment. Work out the expiry date from the date on the certificate:
+
+- **Still within 10 years:** you can use it for a sale or a new let, even if it was produced for a previous owner.
+- **Older than 10 years:** you need a new EPC before you advertise the property.
+- **From 30 April 2028:** new EPCs will be a new style, valid for five years. Existing EPCs can still be used for a sale or let until 30 April 2029. See our [guide to the 2028 changes](https://www.scotlandepc.com/epc-changes-2028/).
+
+## When it is worth getting a new one anyway
+
+An EPC records the home as it was on the day of the survey. If any of these have changed since, a new EPC will usually show a better rating than the old one:
+
+- Loft insulation topped up, or cavity walls filled.
+- A new boiler, heating controls or a heat pump.
+- New double or secondary glazing.
+- Solar panels or a new hot water cylinder.
+- An extension, loft conversion or rooms brought into use.
+
+A better rating helps a listing stand out, and landlords will need to think about the proposed minimum standard for private lets. Keep the paperwork for the work: without it the assessor has to use default assumptions for the age of the home.
+
+## If you cannot find one
+
+If a postcode search finds nothing for your address, check the spelling of the address and try nearby numbers or flat positions, because tenement flats in particular are recorded in different ways, such as 2/1 or Flat 3. If you still cannot find it, the home may never have had an EPC, or the certificate may not appear in address searches. Either way, you need a valid EPC before you sell or let.
+
+## What the certificate tells you
+
+The headline is the energy efficiency rating, from A to G, with a score out of 100. It is based on the modelled cost of heating, hot water and lighting for a typical household, not on the bills of the people living there. The certificate also shows a potential rating if the recommended improvements were made, and the recommendations report lists those improvements. Our [domestic EPC page](https://www.scotlandepc.com/domestic-epc/) explains each part, and our guide to [improving your EPC rating](https://www.scotlandepc.com/improve-epc-rating/) covers what makes the biggest difference.
+
+## Questions
+
+**Where do I find the EPC for a property in Scotland?**
+
+On the Scottish EPC Register at scottishepcregister.org.uk. Search by the full postcode and choose the address, or enter the 16-digit Report Reference Number from the top right of the certificate.
+
+**Can I use the England and Wales register to find a Scottish EPC?**
+
+No. The GOV.UK "find an energy certificate" service covers England, Wales and Northern Ireland. Scottish EPCs are lodged on the separate Scottish EPC Register.
+
+**How do I know if an EPC is still valid?**
+
+Look at the date of assessment or the date of certificate. A current Scottish EPC is valid for up to 10 years from then. If it is older than that, you need a new one before you sell or let.
+
+**What if I cannot find an EPC for my home?**
+
+The home may never have had one, it may be lodged under a slightly different address, or it may not appear in address searches. Try searching by the Report Reference Number if you have an old copy. If there is no valid EPC, you need a new one before marketing the home.
+
+**Do I need a new EPC if mine is still valid?**
+
+Not by law. A valid EPC can be reused for a sale or new let. A new survey is worth it if you have added insulation, a new boiler, a heat pump or an extension since, because the old certificate will not show the improvement.
+
+## Sources
+
+- [mygov.scot: how to get and display an EPC](https://www.mygov.scot/energy-performance-certificates/how-to-get-and-display-epc)
+- [mygov.scot: when you need an EPC](https://www.mygov.scot/energy-performance-certificates/when-you-need-epc)
+- [Scottish Government: Energy Performance Certificates guide, EPCs are changing](https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
-# Landlord Compliance Checklist Scotland: EPC, Legionella, EICR, Gas | Scotland EPC
-URL: https://www.scotlandepc.com/landlords/
+# How to Improve Your EPC Rating in Scotland | Scotland EPC
+URL: https://www.scotlandepc.com/improve-epc-rating/
 
-- Home
-- Landlord checklist
+# How to improve your EPC rating in Scotland
 
-## Landlord compliance checklist for Scotland
+Which upgrades move a Scottish EPC the most, what works in tenements and older homes, and how to make sure the assessor records every improvement.
 
-The certificates and checks a private let in Scotland needs before a tenant moves in, and how often each one is renewed. Tick them off as you go.
-Updated 18 November 2026
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
 
+## In short
+
+The measures that move a Scottish EPC most are usually loft insulation, cavity wall insulation, and an efficient boiler or heat pump with proper controls. Solar panels, an insulated hot water cylinder and better glazing add more. Start with your EPC's recommendations report, keep the paperwork for every improvement, and book a new EPC once the work is done so the rating reflects it.
+
+## How the rating is worked out
+
+A domestic EPC is calculated with the Government's standard method for existing homes. The assessor records the size of the home, how the walls, roof, floor and windows are built and insulated, the heating and hot water system, the controls and the lighting. The software then models the cost of heating and lighting the home for a typical household, and turns that into a score from 1 to 100 and a band from A to G. It does not use your actual bills.
+
+Two things follow from that. First, anything that lowers the modelled running cost raises the score. Second, the assessor can only record what they can see or what you can prove, which is why paperwork matters.
+
+## What makes the biggest difference
+
+Improvement | Typical effect on the rating | Notes for Scottish homes |
+Loft insulation | Often large if there is little or none | Topping up to around 270mm is cheap and quick. Rooms in the roof need a different approach. |
+Cavity wall insulation | Often large | Only for cavity walls, which many homes built from the 1930s onward have. Not for solid stone walls. |
+Solid wall insulation | Large, but costly | Internal or external insulation for stone and solid brick walls. Often restricted on listed buildings and in conservation areas. |
+Boiler and heating controls | Medium to large | Replacing an old non-condensing boiler, and adding a programmer, room thermostat and radiator valves. |
+Heat pump | Varies | Cuts emissions sharply. The effect on today's cost-based rating depends on what it replaces and how well the home is insulated. |
+Solar PV | Medium | Lowers the modelled running cost. Keep the installation certificate. |
+Hot water cylinder | Small to medium | A factory-insulated cylinder, or a jacket on an old one, plus a cylinder thermostat. |
+Double or secondary glazing | Small to medium | Replacing single glazing. Secondary glazing suits listed buildings and tenements. |
+Draught-proofing and lighting | Small | Low-energy bulbs throughout and sealing draughts around doors, windows and floors. |
+
+The effect of each measure depends on the starting point. Topping up a loft that already has 200mm of insulation does little, while insulating an empty loft can move a home a whole band. Your recommendations report shows the measures the software expects to matter for your home, in order.
+
+## Older Scottish homes
+
+### Sandstone and granite tenements
+
+Solid stone walls cannot take cavity insulation, and external insulation is rarely possible on a tenement. Flats in the middle of a block lose less heat than top or ground floor flats, because the flats around them are heated. The usual routes are an efficient heating system with good controls, an insulated hot water cylinder, draught-proofing and secondary glazing. Top floor flats can often add loft insulation.
+
+### Listed buildings and conservation areas
+
+Changes to windows and walls usually need consent. Secondary glazing, draught-proofing, loft insulation and heating upgrades are normally the practical options. Check with the council's planning service before you start.
+
+### Homes with electric heating
+
+Older electric storage heaters are expensive to run in the EPC model and pull ratings down. Modern high heat retention storage heaters, or a heat pump, can make a large difference.
+
+## Evidence the assessor can use
+
+Without evidence, the assessor has to use default values for the age of the home, which can understate the rating. Have these ready on the day:
+
+- Cavity wall or external wall insulation guarantees.
+- Receipts or photos showing loft insulation depth, if the loft cannot be reached.
+- The installation date for windows, and whether they are double or triple glazed.
+- Boiler model, or the commissioning certificate for a new boiler or heat pump.
+- Solar panel installation certificates showing the system size.
+- Building warrant or completion paperwork for extensions and loft conversions.
+
+## The 2028 changes and the rental standard
+
+From 30 April 2028, new-style EPCs will show a Heat Retention Rating, based only on the building fabric, alongside ratings for the heating system and energy cost. Insulation and glazing will count most towards heat retention, so fabric improvements you make now will still count under the new system. The Scottish Government has also proposed a minimum Heat Retention standard for private lets, but the timetable has not been confirmed. Our [2028 guide](https://www.scotlandepc.com/epc-changes-2028/) has the details.
+
+## Help with the cost
+
+[Home Energy Scotland](https://www.homeenergyscotland.org/) gives free, impartial advice funded by the Scottish Government, and runs grant and interest-free loan schemes for insulation, heating and renewables. What is available depends on whether you own or let the home and on your circumstances, so check with them before you commit to the work.
+
+## Questions
+
+**What is the quickest way to improve an EPC rating?**
+
+In most Scottish homes the biggest gains come from loft insulation, filling empty cavity walls, and replacing an old boiler or electric storage heaters with an efficient system and good controls. Low-energy lighting and draught-proofing help a little. Your recommendations report lists the measures that suit your home.
+
+**Does a new boiler improve an EPC rating?**
+
+Usually, if the old boiler was a non-condensing model or the controls were basic. Adding a programmer, room thermostat and thermostatic radiator valves can also lift the score.
+
+**Do solar panels improve an EPC rating?**
+
+Yes. Solar PV lowers the modelled cost of running the home, which raises the current cost-based rating. Keep the installation certificate so the assessor can record the system size.
+
+**Can a sandstone tenement flat reach band C?**
+
+Some can, but it is harder because the walls are solid stone and many tenements are in conservation areas. Efficient heating with good controls, an insulated hot water cylinder, draught-proofing and secondary glazing are the usual routes.
+
+**Do I need a new EPC after the work?**
+
+The old EPC stays valid, but it will not show the improvement. Book a new EPC once the work is finished, and keep the invoices and certificates for the assessor.
+
+## Sources
+
+- [mygov.scot: how to get and display an EPC](https://www.mygov.scot/energy-performance-certificates/how-to-get-and-display-epc)
+- [Scottish Government: Energy Performance Certificates guide, EPCs are changing](https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/)
+- [Home Energy Scotland: advice, grants and loans](https://www.homeenergyscotland.org/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
-# EPC & Legionella Questions Answered | Scotland EPC
+# EPC & Legionella Questions and Answers | Scotland EPC
 URL: https://www.scotlandepc.com/faq/
 
-- Home
-- Questions and answers
-
-## Questions and answers
+# Questions and answers
 
 Straight answers to the questions landlords, agents, sellers and homeowners ask us most.
 
-### Prices and booking
+## Prices and booking
 
-How much does an EPC cost?
+**How much does an EPC cost?**
+
 From £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, plus VAT. We confirm your price before booking.
 
-How much is a legionella risk assessment?
+**How much is a legionella risk assessment?**
+
 From £65 per property, or £120 together with an EPC at the same visit, plus VAT. HMOs and properties with shared tanks are quoted individually.
 
-Do your prices include VAT?
+**Do your prices include VAT?**
+
 No. All our prices are shown excluding VAT, which is added at the current rate.
 
-Which areas do you cover?
-The whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. See areas we cover.
+**Which areas do you cover?**
 
-How soon can you come out?
+The whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. See [areas we cover](https://www.scotlandepc.com/areas/).
+
+**How soon can you come out?**
+
 Tell us your deadline when you get in touch. We reply to quote requests the same working day where we can and will offer the earliest time that suits you or your tenant.
 
-How quickly will I get the EPC?
+**How quickly will I get the EPC?**
+
 We normally lodge the EPC on the Scottish EPC Register and email it to you within 24 hours of the visit.
 
-Can you book several properties at once?
+**Can you book several properties at once?**
+
 Yes. List the addresses in the notes on the quote form or call 07483 881889, and we will arrange them in a sensible order.
 
-### About EPCs
+## About EPCs
 
-How long does an EPC last in Scotland?
+**How long does an EPC last in Scotland?**
+
 Ten years for current EPCs. From 30 April 2028, new-style EPCs will be valid for five years. Existing EPCs can still be used during a one-year transition to 30 April 2029.
 
-What is changing with EPCs in 2028?
-New-style EPCs will show three headline ratings, for heat retention, the heating system and energy cost, instead of one. They will be valid for five years and come with a property report. See our 2028 guide.
+**What is changing with EPCs in 2028?**
 
-Do I need an EPC to sell my home in Scotland?
+New-style EPCs will show three headline ratings, for heat retention, the heating system and energy cost, instead of one. They will be valid for five years and come with a property report. See our [2028 guide](https://www.scotlandepc.com/epc-changes-2028/).
+
+**Do I need an EPC to sell my home in Scotland?**
+
 Yes. For most sales the EPC is part of the Home Report. If your sale is exempt from the Home Report, you still need an EPC before marketing the home.
 
-Where does the EPC have to be displayed?
+**Where does the EPC have to be displayed?**
+
 In Scotland the EPC must be fixed somewhere in the property, usually in the meter cupboard or next to the boiler. The rating must also appear in adverts for a sale or let.
 
-What happens if I market a property without an EPC?
+**What happens if I market a property without an EPC?**
+
 The council can issue a penalty charge notice of £500 for a home, and buyers and tenants are entitled to see one before they commit.
 
-How can I check if a property already has an EPC?
+**How can I check if a property already has an EPC?**
+
 Search the address on the Scottish EPC Register. It shows the rating, the date and when it expires.
 
-Can I improve my rating before the survey?
+**Can I improve my rating before the survey?**
+
 Yes. Fit low-energy bulbs, make sure the heating controls are working, and gather paperwork for insulation, windows, the boiler and any solar panels. Evidence lets the assessor record what is really there instead of using defaults for the age of the home.
 
-### About legionella
+## About legionella
 
-Do landlords in Scotland need a legionella risk assessment?
+**Do landlords in Scotland need a legionella risk assessment?**
+
 Yes. The Repairing Standard guidance says the water system must be assessed before the property is first let and the assessment reviewed at intervals of no more than two years.
 
-Is there a legionella certificate?
+**Is there a legionella certificate?**
+
 No. The requirement is a risk assessment. Water testing is not normally needed in a home.
 
-What temperatures should my water be?
+**What temperatures should my water be?**
+
 Stored hot water at 60°C, hot water at the taps at least 50°C within a minute, and cold water below 20°C within two minutes. Legionella can multiply between 20°C and 45°C.
 
-Do short-term lets need one?
+**Do short-term lets need one?**
+
 Yes. Short-term lets must meet the Repairing Standard, which includes the duty to assess legionella risk.
 
-### On the day
+## On the day
 
-Do I need to be there?
+**Do I need to be there?**
+
 No, as long as someone can let us in. Tenants and letting agents often arrange access.
 
-What do you need to see?
+**What do you need to see?**
+
 Every room, the boiler and heating controls, the hot water cylinder if there is one, the loft hatch if it can be reached safely, and the taps and showers if you have booked a legionella assessment.
 
-How long does the visit take?
+**How long does the visit take?**
+
 Most visits take under an hour. Larger houses, and EPC and legionella together, take a little longer.
-
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Prices and booking
-- About EPCs
-- About legionella
-- On the day
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
 
 ---
 
-# Areas We Cover: EPCs & Legionella Assessments Across Scotland | Scotland EPC
+# About Scotland EPC | Part of Scottish Energy Services
+URL: https://www.scotlandepc.com/about/
+
+# About Scotland EPC
+
+Domestic EPCs and legionella risk assessments, done properly and priced clearly, from a Glasgow team that works in building energy every day.
+
+## Your EPC assessor
+
+An accredited domestic energy assessor records the insulation, heating, hot water and construction details that determine your home's EPC rating.
+
+Your EPC is lodged on the Scottish EPC Register, normally within 24 hours of the visit. You'll also receive a report explaining which improvements could raise the rating.
+
+- Accredited domestic energy assessor
+- Glasgow based, Scotland wide
+
+## Who we are
+
+Scotland EPC is the domestic service of [Scottish Energy Services](https://www.scottishenergyservices.co.uk/), an energy and building compliance consultancy based at 272 Bath Street in Glasgow city centre. Scottish Energy Services produces SAP and SBEM calculations, commercial EPCs and other compliance work for developers, architects and businesses. Scotland EPC brings the same standards to homes, landlords and letting agents.
+
+## How we work
+
+### Accredited assessors
+
+Every EPC is produced by an accredited domestic energy assessor and lodged on the Scottish EPC Register.
+
+### Clear prices
+
+Starting prices by property type, plus VAT, confirmed before you book.
+
+### One visit for both
+
+EPC and legionella risk assessment together, so your tenant or agent only gives access once.
+
+### Quick paperwork
+
+EPCs are normally lodged within 24 hours of the visit.
+
+### All of Scotland
+
+Based in Glasgow, covering the whole country.
+
+### Straight answers
+
+If you have a question about your rating or the actions in a legionella assessment, call us.
+
+## Our group
+
+- [**Scottish Energy Services**SAP and SBEM calculations, commercial EPCs and building energy compliance for new builds, conversions and non-domestic buildings.](https://www.scottishenergyservices.co.uk/)
+- [**Fire Risk Scotland**Fire risk assessments for HMOs, short-term lets, workplaces, hotels, care homes and blocks of flats across Scotland.](https://fireriskscotland.com/)
+
+## Contact
+
+Scotland EPC, 272 Bath Street, Glasgow G2 4JR. Call 07483 881889 or use the [quote form](https://www.scotlandepc.com/contact/).
+
+---
+
+# Areas We Cover | EPCs Across Scotland | Scotland EPC
 URL: https://www.scotlandepc.com/areas/
 
-- Home
-- Areas
-
-## Areas we cover
+# Areas we cover
 
 We are based in Glasgow city centre and cover the whole of Scotland. Tell us the postcode and we will confirm the price and a date.
 
-Mainland Scotland, the islands and Orkney, plotted by latitude and longitude. Lines show travel from our Glasgow office.
+Mainland Scotland, Orkney and the Western Isles, plotted by latitude and longitude. Lines show travel from our Glasgow office. We also cover Shetland.
 
-### Local pages
+## All of Scotland, from one Glasgow team
 
-- EPC Glasgow
- 
-- EPC Edinburgh
- 
-- EPC Bearsden
- 
-- EPC Bishopbriggs
- 
-- EPC East Kilbride
- 
-- EPC Livingston
- 
-- EPC Paisley
- 
-- Legionella Glasgow
- 
-- Legionella Edinburgh
+From city-centre tenements to Highland cottages and island homes. Wherever the property is, the price is confirmed before you book.
 
-### Towns and cities we cover
+## Local pages
+
+What to expect from homes in each area, and local prices.
+
+- [**EPC Glasgow**Tenements, West End and Southside](https://www.scotlandepc.com/epc-glasgow/)
+- [**EPC Edinburgh**New Town, Leith and the suburbs](https://www.scotlandepc.com/epc-edinburgh/)
+- [**EPC Bearsden**Villas, bungalows and Milngavie](https://www.scotlandepc.com/epc-bearsden/)
+- [**EPC Bishopbriggs**And Kirkintilloch](https://www.scotlandepc.com/epc-bishopbriggs/)
+- [**EPC East Kilbride**New town homes of every era](https://www.scotlandepc.com/epc-east-kilbride/)
+- [**EPC Livingston**And West Lothian](https://www.scotlandepc.com/epc-livingston/)
+- [**EPC Paisley**Renfrew and Johnstone](https://www.scotlandepc.com/epc-paisley/)
+- [**EPC Hamilton**And the rest of Lanarkshire](https://www.scotlandepc.com/epc-hamilton/)
+- [**EPC Stirling**Bridge of Allan, Dunblane and Falkirk](https://www.scotlandepc.com/epc-stirling/)
+- [**EPC Dundee**Broughty Ferry and Angus](https://www.scotlandepc.com/epc-dundee/)
+- [**EPC Aberdeen**Granite city and Aberdeenshire](https://www.scotlandepc.com/epc-aberdeen/)
+- [**Legionella Glasgow**Rented flats and houses](https://www.scotlandepc.com/legionella-risk-assessment-glasgow/)
+- [**Legionella Edinburgh**Lets, HMOs and short-term lets](https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/)
+
+## Towns and cities we cover
 
 This is not a complete list. If your town is not here, we almost certainly still cover it.
 
-#### Glasgow and the west
+### Glasgow and the west
 
 Glasgow, Bearsden, Milngavie, Bishopbriggs, Kirkintilloch, Clydebank, Paisley, Renfrew, Johnstone, Greenock, Dumbarton, Helensburgh, Rutherglen, Cambuslang, East Kilbride, Newton Mearns
 
-#### Lanarkshire
+### Lanarkshire
 
 Hamilton, Motherwell, Wishaw, Coatbridge, Airdrie, Bellshill, Cumbernauld, Lanark, Carluke, Strathaven
 
-#### Edinburgh and the Lothians
+### Edinburgh and the Lothians
 
 Edinburgh, Leith, Musselburgh, Dalkeith, Penicuik, South Queensferry, Livingston, Bathgate, Linlithgow, Haddington, North Berwick, Dunbar
 
-#### Forth Valley and Fife
+### Forth Valley and Fife
 
 Stirling, Falkirk, Grangemouth, Alloa, Dunfermline, Kirkcaldy, Glenrothes, St Andrews, Cupar
 
-#### Tayside
+### Tayside
 
 Dundee, Perth, Arbroath, Montrose, Forfar, Crieff, Pitlochry, Blairgowrie
 
-#### Aberdeen and the north east
+### Aberdeen and the north east
 
 Aberdeen, Inverurie, Stonehaven, Peterhead, Fraserburgh, Huntly, Elgin, Banff
 
-#### Highlands and islands
+### Highlands and islands
 
 Inverness, Nairn, Dingwall, Aviemore, Fort William, Oban, Portree, Ullapool, Wick, Thurso, Stornoway, Kirkwall
 
-#### Ayrshire, Dumfries and the Borders
+### Ayrshire, Dumfries and the Borders
 
 Ayr, Kilmarnock, Irvine, Troon, Largs, Dumfries, Stranraer, Kirkcudbright, Galashiels, Hawick, Kelso, Peebles
-
-### Check your price
-
-Choose the service and property type, add the postcode, and book. All prices exclude VAT, and we confirm yours before booking.
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
 
 ---
 
 # EPC Glasgow | Domestic EPCs from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-glasgow/
 
-- Home
-- Areas
-- EPC Glasgow
-
-## EPC Glasgow
+# EPC Glasgow
 
 Domestic EPCs across every Glasgow postcode, from city-centre flats to Southside tenements and suburban houses, with your EPC normally lodged within 24 hours.
 
-### Homes in Glasgow
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Glasgow
 
 Glasgow's housing is dominated by flats. Red and blond sandstone tenements fill the West End, Partick, Dennistoun, Shawlands and Strathbungo, alongside interwar and post-war homes in the outer neighbourhoods and newer flats along the Clyde. Each brings its own EPC issues:
 
-- Sandstone tenements have thick solid walls with no cavity to fill, so the rating depends heavily on the heating, the windows and whether the flat is on a middle floor, the top floor or the ground floor.
-
-- Top-floor flats lose heat through the roof. If there is a loft above, insulation there can make a real difference, but it is often shared, so evidence of any work matters.
-
-- Flats with electric heating , common in 1960s and 1970s blocks and some conversions, often rate E or lower. High heat retention storage heaters are the usual recommendation.
-
-- Newer flats and houses built since around 2010 usually rate B or C.
+- **Sandstone tenements** have thick solid walls with no cavity to fill, so the rating depends heavily on the heating, the windows and whether the flat is on a middle floor, the top floor or the ground floor.
+- **Top-floor flats** lose heat through the roof. If there is a loft above, insulation there can make a real difference, but it is often shared, so evidence of any work matters.
+- **Flats with electric heating**, common in 1960s and 1970s blocks and some conversions, often rate E or lower. High heat retention storage heaters are the usual recommendation.
+- **Newer flats and houses** built since around 2010 usually rate B or C.
 
 We are based at 272 Bath Street in the city centre, so most Glasgow appointments are close by. We regularly work for landlords and letting agents in the West End, Southside, Merchant City and Finnieston, where the EPC and the legionella risk assessment are often booked together.
 
-### Glasgow EPC prices
+## Glasgow EPC prices
 
 EPCs in Glasgow start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-How much is an EPC in Glasgow?
+**How much is an EPC in Glasgow?**
+
 Flats start from £70 and houses from £85, plus VAT. We confirm your price before booking.
-Can you get into a tenement close?
+
+**Can you get into a tenement close?**
+
 Yes, as long as someone can let us in at the door entry or the tenant buzzes us up. We only need to see inside the flat being assessed, plus the loft if it belongs to that flat.
 
-### Nearby
+## Nearby
 
-- Bearsden 
-- Bishopbriggs 
-- East Kilbride 
-- Paisley 
-- Legionella Glasgow
+- [Bearsden](https://www.scotlandepc.com/epc-bearsden/)
+- [Bishopbriggs](https://www.scotlandepc.com/epc-bishopbriggs/)
+- [East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/)
+- [Paisley](https://www.scotlandepc.com/epc-paisley/)
+- [Legionella Glasgow](https://www.scotlandepc.com/legionella-risk-assessment-glasgow/)
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in Glasgow
-- Glasgow EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # EPC Edinburgh | Domestic EPCs from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-edinburgh/
 
-- Home
-- Areas
-- EPC Edinburgh
-
-## EPC Edinburgh
+# EPC Edinburgh
 
 Domestic EPCs across Edinburgh, from New Town and Marchmont flats to Leith, Portobello and the suburbs.
 
-### Homes in Edinburgh
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Edinburgh
 
 Much of Edinburgh's housing is older and protected, which shapes both the rating and what can be done about it:
 
-- Georgian and Victorian tenements in the New Town, Stockbridge, Marchmont and Bruntsfield have solid stone walls, large sash windows and high ceilings. They often rate D or E.
-
-- Listed buildings and conservation areas cover large parts of the city. In Scotland they still need an EPC when sold or let, but changes such as replacement windows or external insulation need consent, so secondary glazing and draught-proofing are often the practical options.
-
-- Leith and the waterfront mix older tenements with modern flats that usually rate B or C.
-
-- Suburban houses in areas like Corstorphine, Liberton and the south of the city are typically interwar or post-war, where loft and cavity insulation are the main recommendations.
+- **Georgian and Victorian tenements** in the New Town, Stockbridge, Marchmont and Bruntsfield have solid stone walls, large sash windows and high ceilings. They often rate D or E.
+- **Listed buildings and conservation areas** cover large parts of the city. In Scotland they still need an EPC when sold or let, but changes such as replacement windows or external insulation need consent, so secondary glazing and draught-proofing are often the practical options.
+- **Leith and the waterfront** mix older tenements with modern flats that usually rate B or C.
+- **Suburban houses** in areas like Corstorphine, Liberton and the south of the city are typically interwar or post-war, where loft and cavity insulation are the main recommendations.
 
 Edinburgh has a large private rented sector, student lets and HMOs. Short-term let hosts must meet the Repairing Standard too, which includes the duty to assess legionella risk. We can do the EPC and the legionella risk assessment in one visit for £120 + VAT.
 
-### Edinburgh EPC prices
+## Edinburgh EPC prices
 
 EPCs in Edinburgh start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-Do you cover Edinburgh as well as Glasgow?
+**Do you cover Edinburgh as well as Glasgow?**
+
 Yes. We cover every Edinburgh postcode, and the whole of Scotland.
-Does a listed flat in the New Town need an EPC?
+
+**Does a listed flat in the New Town need an EPC?**
+
 Yes. Listed and historic buildings in Scotland have no general exemption, so you need an EPC to sell or let.
 
-### Nearby
+## Nearby
 
-- Livingston 
-- Legionella Edinburgh 
-- EPC changes 2028
+- [Livingston](https://www.scotlandepc.com/epc-livingston/)
+- [Legionella Edinburgh](https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/)
+- [EPC changes 2028](https://www.scotlandepc.com/epc-changes-2028/)
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in Edinburgh
-- Edinburgh EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # EPC Bearsden | Houses from £85, Flats from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-bearsden/
 
-- Home
-- Areas
-- EPC Bearsden
-
-## EPC Bearsden
+# EPC Bearsden
 
 Domestic EPCs for Bearsden and Milngavie homes, from sandstone villas to interwar bungalows and family houses.
 
-### Homes in Bearsden
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Bearsden
 
 Bearsden is mostly houses rather than flats, and many are larger or older than average:
 
-- Victorian and Edwardian villas with solid stone walls, bay windows and rooms in the roof. Extensions built at different times are common, so the assessor records each part separately.
-
-- Interwar bungalows and semis , often with cavity walls. Filled cavities and good loft insulation usually lift these to C or D.
-
-- Post-war and newer detached houses , where the boiler and heating controls make the biggest difference.
+- **Victorian and Edwardian villas** with solid stone walls, bay windows and rooms in the roof. Extensions built at different times are common, so the assessor records each part separately.
+- **Interwar bungalows and semis**, often with cavity walls. Filled cavities and good loft insulation usually lift these to C or D.
+- **Post-war and newer detached houses**, where the boiler and heating controls make the biggest difference.
 
 Larger homes with several extensions take a little longer to survey. Having the dates of extensions and any insulation paperwork to hand helps the rating reflect the work you have done.
 
-### Bearsden EPC prices
+## Bearsden EPC prices
 
 EPCs in Bearsden and Milngavie start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-Do you cover Milngavie too?
+**Do you cover Milngavie too?**
+
 Yes, along with the rest of East Dunbartonshire and the whole of Scotland.
-My house has a loft conversion. Does that matter?
+
+**My house has a loft conversion. Does that matter?**
+
 Yes. A room in the roof is assessed differently from a loft, so tell us when you book and have any building warrant or insulation details to hand.
 
-### Nearby
+## Nearby
 
-- Glasgow 
-- Bishopbriggs 
-- All areas
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Bishopbriggs](https://www.scotlandepc.com/epc-bishopbriggs/)
+- [All areas](https://www.scotlandepc.com/areas/)
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in Bearsden
-- Bearsden EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # EPC Bishopbriggs | Domestic EPCs from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-bishopbriggs/
 
-- Home
-- Areas
-- EPC Bishopbriggs
-
-## EPC Bishopbriggs
+# EPC Bishopbriggs
 
 Domestic EPCs for Bishopbriggs, Torrance and Kirkintilloch, from flats to family houses.
 
-### Homes in Bishopbriggs
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Bishopbriggs
 
 Bishopbriggs grew quickly from the 1930s onwards, so most homes are semis, bungalows and terraces from the middle of the twentieth century, with newer estates on the edges:
 
-- 1930s to 1970s semis and bungalows usually have cavity walls. Whether the cavity has been filled, and how thick the loft insulation is, decide a lot of the rating.
-
-- Newer estates built since the 1990s are often timber frame with insulation built in, and usually rate C or better.
-
-- Flats around the town centre and Kirkintilloch, where the heating system is the main factor.
+- **1930s to 1970s semis and bungalows** usually have cavity walls. Whether the cavity has been filled, and how thick the loft insulation is, decide a lot of the rating.
+- **Newer estates** built since the 1990s are often timber frame with insulation built in, and usually rate C or better.
+- **Flats** around the town centre and Kirkintilloch, where the heating system is the main factor.
 
 If you have had cavity wall insulation installed, a guarantee from the installer is the best evidence, because the assessor cannot always confirm it by looking at the outside of the wall.
 
-### Bishopbriggs EPC prices
+## Bishopbriggs EPC prices
 
 EPCs in Bishopbriggs and Kirkintilloch start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-How much is an EPC in Bishopbriggs?
+**How much is an EPC in Bishopbriggs?**
+
 Flats start from £70 and houses from £85, plus VAT.
-How do I show my cavity walls are filled?
+
+**How do I show my cavity walls are filled?**
+
 A guarantee or invoice from the installer is best. The assessor may also be able to see drill marks in the outside walls.
 
-### Nearby
+## Nearby
 
-- Glasgow 
-- Bearsden 
-- All areas
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Bearsden](https://www.scotlandepc.com/epc-bearsden/)
+- [All areas](https://www.scotlandepc.com/areas/)
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in Bishopbriggs
-- Bishopbriggs EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # EPC East Kilbride | Domestic EPCs from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-east-kilbride/
 
-- Home
-- Areas
-- EPC East Kilbride
-
-## EPC East Kilbride
+# EPC East Kilbride
 
 Domestic EPCs across East Kilbride, Scotland's first new town, from 1950s terraces to newer estates.
 
-### Homes in East Kilbride
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in East Kilbride
 
 East Kilbride was designated Scotland's first new town in 1947, and most of its homes were built in planned phases from the 1950s onwards:
 
-- 1950s to 1970s terraces, semis and flats built for the new town. Some use non-traditional construction methods, which the assessor identifies and records because they affect how the walls are treated.
-
-- Former council homes that have since been improved with external wall insulation, new windows and modern boilers. Paperwork for this work helps the rating.
-
-- Newer private estates on the edges of town, usually rating B or C.
+- **1950s to 1970s terraces, semis and flats** built for the new town. Some use non-traditional construction methods, which the assessor identifies and records because they affect how the walls are treated.
+- **Former council homes** that have since been improved with external wall insulation, new windows and modern boilers. Paperwork for this work helps the rating.
+- **Newer private estates** on the edges of town, usually rating B or C.
 
 If you let several properties in the town, we can book them back to back on the same day.
 
-### East Kilbride EPC prices
+## East Kilbride EPC prices
 
 EPCs in East Kilbride start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-How much is an EPC in East Kilbride?
+**How much is an EPC in East Kilbride?**
+
 Flats start from £70 and houses from £85, plus VAT.
-My house has external wall insulation. Will that be picked up?
+
+**My house has external wall insulation. Will that be picked up?**
+
 The assessor will see it on the walls. Any guarantee or details of the scheme that installed it help record the right thickness.
 
-### Nearby
+## Nearby
 
-- Glasgow 
-- Paisley 
-- All areas
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Paisley](https://www.scotlandepc.com/epc-paisley/)
+- [All areas](https://www.scotlandepc.com/areas/)
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in East Kilbride
-- East Kilbride EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
-
----
-
-# EPC Paisley | Domestic EPCs from £70 | Scotland EPC
-URL: https://www.scotlandepc.com/epc-paisley/
-
-- Home
-- Areas
-- EPC Paisley
-
-## EPC Paisley
-
-Domestic EPCs in Paisley, Renfrew and Johnstone, from town-centre tenements to newer estates.
-
-### Homes in Paisley
-
-Paisley has a broad mix of older and newer homes:
-
-- Victorian and Edwardian sandstone tenements around the town centre, with solid walls and the same improvement limits as Glasgow tenements.
-
-- Villas and larger houses in the town's older residential streets, often with rooms in the roof and later extensions.
-
-- Interwar and post-war homes across the wider town, where loft and cavity insulation are the usual recommendations.
-
-- Newer estates in Renfrew and around the edges of Paisley, typically rating B or C.
-
-Paisley is a short drive from our Glasgow office, so we can often fit appointments in at short notice.
-
-### Paisley EPC prices
-
-EPCs in Paisley, Renfrew and Johnstone start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
-
-### What happens on the visit
-
-An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
-
-### Questions
-
-How much is an EPC in Paisley?
-Flats start from £70 and houses from £85, plus VAT.
-Do you cover Johnstone and Renfrew too?
-Yes, on the same basis as Paisley.
-
-### Nearby
-
-- Glasgow 
-- East Kilbride 
-- All areas
-
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Homes in Paisley
-- Paisley EPC prices
-- What happens on the visit
-- Questions
-- Nearby
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # EPC Livingston | Domestic EPCs from £70 | Scotland EPC
 URL: https://www.scotlandepc.com/epc-livingston/
 
-- Home
-- Areas
-- EPC Livingston
-
-## EPC Livingston
+# EPC Livingston
 
 Domestic EPCs across Livingston, Bathgate, Linlithgow and the rest of West Lothian.
 
-### Homes in Livingston
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Livingston
 
 Livingston was designated a new town in 1962, so most of its housing dates from the 1960s onwards:
 
-- 1960s and 1970s new town housing , including terraces and low-rise flats, some of non-traditional construction.
-
-- Timber-frame houses from the 1980s onwards, very common in West Lothian, usually with insulation built into the walls.
-
-- Newer estates around the town, typically rating B or C.
-
-- Older stone homes in Linlithgow and the villages, with solid walls and more limited options.
+- **1960s and 1970s new town housing**, including terraces and low-rise flats, some of non-traditional construction.
+- **Timber-frame houses** from the 1980s onwards, very common in West Lothian, usually with insulation built into the walls.
+- **Newer estates** around the town, typically rating B or C.
+- **Older stone homes** in Linlithgow and the villages, with solid walls and more limited options.
 
 EPCs start from £70 for a flat and £85 for a house, with £120 for an EPC and legionella risk assessment together, all plus VAT.
 
-### Livingston EPC prices
+## Livingston EPC prices
 
 EPCs in Livingston and West Lothian start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
-Get a price
 
-### What happens on the visit
+## What happens on the visit
 
 An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
 
-### Questions
+## Questions
 
-Do you cover the rest of West Lothian?
+**Do you cover the rest of West Lothian?**
+
 Yes, including Bathgate, Linlithgow, Broxburn and the villages, and the whole of Scotland.
-Can you tell if my house is timber frame?
+
+**Can you tell if my house is timber frame?**
+
 Usually, from the wall thickness, the construction date and what we can see. Building warrant drawings or a Home Report help if you have them.
 
-### Nearby
+## Nearby
 
-- Edinburgh 
-- All areas
+- [Edinburgh](https://www.scotlandepc.com/epc-edinburgh/)
+- [All areas](https://www.scotlandepc.com/areas/)
 
-### Prices
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
-Starting prices, excluding VAT
+---
 
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
+# EPC Paisley | Domestic EPCs from £70 | Scotland EPC
+URL: https://www.scotlandepc.com/epc-paisley/
 
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
+# EPC Paisley
 
-### On this page
+Domestic EPCs in Paisley, Renfrew and Johnstone, from town-centre tenements to newer estates.
 
-- Homes in Livingston
-- Livingston EPC prices
-- What happens on the visit
-- Questions
-- Nearby
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
 
-### Get a price for your property
+## Homes in Paisley
 
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
+Paisley has a broad mix of older and newer homes:
 
+- **Victorian and Edwardian sandstone tenements** around the town centre, with solid walls and the same improvement limits as Glasgow tenements.
+- **Villas and larger houses** in the town's older residential streets, often with rooms in the roof and later extensions.
+- **Interwar and post-war homes** across the wider town, where loft and cavity insulation are the usual recommendations.
+- **Newer estates** in Renfrew and around the edges of Paisley, typically rating B or C.
+
+Paisley is a short drive from our Glasgow office, so we can often fit appointments in at short notice.
+
+## Paisley EPC prices
+
+EPCs in Paisley, Renfrew and Johnstone start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, or £120 with an EPC. All prices plus VAT, and we confirm yours before booking.
+
+## What happens on the visit
+
+An accredited assessor surveys every room, the boiler, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours.
+
+## Questions
+
+**How much is an EPC in Paisley?**
+
+Flats start from £70 and houses from £85, plus VAT.
+
+**Do you cover Johnstone and Renfrew too?**
+
+Yes, on the same basis as Paisley.
+
+## Nearby
+
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/)
+- [All areas](https://www.scotlandepc.com/areas/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # Legionella Risk Assessment Glasgow | From £65 | Scotland EPC
 URL: https://www.scotlandepc.com/legionella-risk-assessment-glasgow/
 
-- Home
-- Areas
-- Legionella Glasgow
-
-## Legionella risk assessment Glasgow
+# Legionella risk assessment Glasgow
 
 Legionella risk assessments for rented flats and houses across every Glasgow postcode. From £65 per property, or £120 with an EPC at the same visit, plus VAT.
 
-### Glasgow water systems
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Glasgow water systems
 
 Most Glasgow rented flats have one of two systems, and the risk is quite different:
 
-- Combi boilers heat water on demand with nothing stored, so they are usually low risk. We still check outlet temperatures, showers and any little-used taps.
-
-- Hot water cylinders , often with an electric immersion heater in older tenements and 1960s to 1970s flats. Here we check the cylinder reaches 60°C and the hot water at the taps reaches 50°C. Top-floor flats sometimes have a cold water tank in the loft above.
+- **Combi boilers** heat water on demand with nothing stored, so they are usually low risk. We still check outlet temperatures, showers and any little-used taps.
+- **Hot water cylinders**, often with an electric immersion heater in older tenements and 1960s to 1970s flats. Here we check the cylinder reaches 60°C and the hot water at the taps reaches 50°C. Top-floor flats sometimes have a cold water tank in the loft above.
 
 Houses in the suburbs are more likely to have a loft tank and cylinder, which is where we most often find a missing lid, debris or warm cold water.
 
-### Empty flats and student lets
+## Empty flats and student lets
 
 Water that sits still is the biggest risk. Flats that stand empty between tenancies, and student lets over the summer, should have every outlet flushed before the next tenant moves in. We include this in the action list if it applies.
 
-### What we check
+## What we check
 
-We identify the water system, measure temperatures at the taps, cylinder and any tank, inspect tanks for lids and debris, and look for showers, dead legs and little-used outlets. You get a written assessment with the temperatures recorded, an overall risk level and a short list of actions. More about legionella risk assessments.
+We identify the water system, measure temperatures at the taps, cylinder and any tank, inspect tanks for lids and debris, and look for showers, dead legs and little-used outlets. You get a written assessment with the temperatures recorded, an overall risk level and a short list of actions. [More about legionella risk assessments](https://www.scotlandepc.com/legionella-risk-assessment/).
 
-Temperature bands from HSE guidance on legionella in hot and cold water systems.
-
-### The rules in Scotland
+## The rules in Scotland
 
 The Repairing Standard guidance says a private landlord must have the water system assessed for legionella before the property is first let, and review it at intervals of no more than two years. There is no legionella certificate and water testing is not normally needed.
 
-### Questions
+## Questions
 
-How much is a legionella risk assessment in Glasgow?
+**How much is a legionella risk assessment in Glasgow?**
+
 From £65 per property in Glasgow, or £120 with an EPC at the same visit, plus VAT.
-How long does it take?
+
+**How long does it take?**
+
 Usually well under an hour for a flat, a little longer for a house with a loft tank.
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Glasgow water systems
-- Empty flats and student lets
-- What we check
-- The rules in Scotland
-- Questions
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
 # Legionella Risk Assessment Edinburgh | From £65 | Scotland EPC
 URL: https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/
 
-- Home
-- Areas
-- Legionella Edinburgh
-
-## Legionella risk assessment Edinburgh
+# Legionella risk assessment Edinburgh
 
 Legionella risk assessments for rented homes and short-term lets across Edinburgh. From £65 per property, or £120 with an EPC, plus VAT.
 
-### Short-term lets and HMOs
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Short-term lets and HMOs
 
 Edinburgh has a large number of short-term lets and HMOs. Short-term let hosts must meet the Repairing Standard, which includes the duty to assess legionella risk. Properties that sit empty between guests are a particular risk, because water stagnates in the pipes and shower hoses.
 
 HMOs and larger flats often have shared tanks or long pipe runs. We will quote for these once we know the size of the system.
 
-### Older tenements
+## Older tenements
 
 New Town and Marchmont flats often have cylinders in cupboards and, on top floors, tanks in the roof space. Old pipework that once fed a removed bathroom or kitchen can leave dead legs, which the Repairing Standard guidance says should be removed.
 
-### What we check
+## What we check
 
-We identify the water system, measure temperatures at the taps, cylinder and any tank, inspect tanks for lids and debris, and look for showers, dead legs and little-used outlets. You get a written assessment with the temperatures recorded, an overall risk level and a short list of actions. More about legionella risk assessments.
+We identify the water system, measure temperatures at the taps, cylinder and any tank, inspect tanks for lids and debris, and look for showers, dead legs and little-used outlets. You get a written assessment with the temperatures recorded, an overall risk level and a short list of actions. [More about legionella risk assessments](https://www.scotlandepc.com/legionella-risk-assessment/).
 
-Temperature bands from HSE guidance on legionella in hot and cold water systems.
-
-### The rules in Scotland
+## The rules in Scotland
 
 The Repairing Standard guidance says a private landlord must have the water system assessed for legionella before the property is first let, and review it at intervals of no more than two years. There is no legionella certificate and water testing is not normally needed.
 
-### Questions
+## Questions
 
-Do short-term lets in Edinburgh need a legionella risk assessment?
+**Do short-term lets in Edinburgh need a legionella risk assessment?**
+
 Yes. Short-term lets must meet the Repairing Standard, which includes assessing legionella risk before letting and reviewing it at least every two years.
-Can you do the EPC at the same time?
+
+**Can you do the EPC at the same time?**
+
 Yes. Both together cost £120 + VAT.
 
-### Prices
-
-Starting prices, excluding VAT
-
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
-
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
-
-### On this page
-
-- Short-term lets and HMOs
-- Older tenements
-- What we check
-- The rules in Scotland
-- Questions
-
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
-# About Scotland EPC | Part of Scottish Energy Services, Glasgow
-URL: https://www.scotlandepc.com/about/
+# EPC Aberdeen | Domestic EPCs & Legionella | Scotland EPC
+URL: https://www.scotlandepc.com/epc-aberdeen/
 
-- Home
-- About
+# EPC Aberdeen
 
-## About Scotland EPC
+Domestic EPCs and legionella risk assessments in Aberdeen, from granite tenements in the city centre to family homes in the suburbs and Aberdeenshire towns.
 
-Domestic EPCs and legionella risk assessments, done properly and priced clearly, from a Glasgow team that works in building energy every day.
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
 
-### Who we are
+## Homes in Aberdeen
 
-Scotland EPC is the domestic service of Scottish Energy Services, an energy and building compliance consultancy based at 272 Bath Street in Glasgow city centre. Scottish Energy Services produces SAP and SBEM calculations, commercial EPCs and other compliance work for developers, architects and businesses. Scotland EPC brings the same standards to homes, landlords and letting agents.
+Aberdeen's housing is unlike anywhere else in Scotland, and that shows up in EPC ratings:
 
-### How we work
+- **Granite tenements and terraces** in the city centre, Rosemount, the West End and around the university. Granite walls are solid and very thick, so they cannot take cavity insulation, and many streets are in conservation areas.
+- **Granite villas and bungalows** in the west end and older suburbs, often with rooms in the roof, where loft and coombe insulation make a real difference.
+- **Post-war and 1970s to 1990s estates** in areas such as Bridge of Don, Dyce and Cults, mostly with cavity walls that can be filled.
+- **Newer homes** on the edges of the city and in towns such as Westhill, Inverurie and Stonehaven, which typically rate B or C.
 
-- Accredited assessors. Every EPC is produced by an accredited domestic energy assessor and lodged on the Scottish EPC Register.
- 
-- Clear prices. Starting prices by property type, plus VAT, confirmed before you book.
- 
-- One visit for both. EPC and legionella risk assessment together, so your tenant or agent only gives access once.
- 
-- Quick paperwork. EPCs are normally lodged within 24 hours of the visit.
- 
-- All of Scotland. Based in Glasgow, covering the whole country.
- 
-- Straight answers. If you have a question about your rating or the actions in a legionella assessment, call us.
+Many Aberdeen landlords let to students and to people working in the energy sector, so we often assess flats between tenancies. If you are letting, book the EPC and legionella risk assessment together so your tenant or agent only arranges access once.
 
-### Our group
+## Aberdeen EPC prices
 
-#### Scottish Energy Services
+Our starting prices are £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, with legionella risk assessments from £65, or £120 with an EPC, all plus VAT. Those prices apply to Glasgow and Edinburgh postcodes. For Aberdeen, the price depends on the trip, so tell us the postcode and we will confirm it before you book. Several properties on the same day keep the cost down.
 
-SAP and SBEM calculations, commercial EPCs and building energy compliance for new builds, conversions and non-domestic buildings.
+## What happens on the visit
 
-#### Fire Risk Scotland
+An accredited domestic energy assessor surveys every room, the boiler and heating controls, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours. Have any paperwork for insulation, windows, the boiler or solar panels ready: it lets us record what is really there. Our guide to [improving your EPC rating](https://www.scotlandepc.com/improve-epc-rating/) explains why.
 
-Fire risk assessments for HMOs, short-term lets, workplaces, hotels, care homes and blocks of flats across Scotland.
+## Questions
 
-### Contact
+**How much is an EPC in Aberdeen?**
 
-Scotland EPC, 272 Bath Street, Glasgow G2 4JR. Call 07483 881889 or use the quote form.
+Our starting prices are £70 for a flat and £85 for a house, plus VAT, for Glasgow and Edinburgh postcodes. For Aberdeen we confirm the price for your postcode before booking.
 
-### Prices
+**Do you cover Aberdeenshire?**
 
-Starting prices, excluding VAT
+Yes, including Westhill, Inverurie, Stonehaven, Ellon, Peterhead and Fraserburgh. Tell us the postcode.
 
-Flat EPC: from £70 | 
- 
-Maisonette EPC: from £75 | 
- 
-Bungalow EPC: from £80 | 
- 
-House EPC: from £85 | 
- 
-Legionella risk assessment: from £65 | 
- 
-EPC and legionella together: £120 | 
+**Can a granite flat get a good EPC rating?**
 
-All prices plus VAT. We cover the whole of Scotland and confirm your price before booking.
- Get a price
- or call 07483 881889
+Granite walls cannot be insulated in the usual way, so the rating depends more on the heating, controls, hot water and glazing. Our guide to improving your rating covers the options.
 
-### On this page
+## Nearby
 
-- Who we are
-- How we work
-- Our group
-- Contact
+- [Dundee](https://www.scotlandepc.com/epc-dundee/)
+- [Aberdeen and the north east](https://www.scotlandepc.com/areas/#aberdeen-and-the-north-east)
+- [All areas](https://www.scotlandepc.com/areas/)
 
-### Get a price for your property
-
-EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.
- Get a priceCall 07483 881889
-
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
 
 ---
 
-# Get a Price for an EPC or Legionella Risk Assessment | Scotland EPC
-URL: https://www.scotlandepc.com/contact/
+# EPC Dundee | Domestic EPCs & Legionella | Scotland EPC
+URL: https://www.scotlandepc.com/epc-dundee/
 
-- Home
-- Get a price
+# EPC Dundee
 
-## Get a price
+Domestic EPCs and legionella risk assessments in Dundee, Broughty Ferry and the surrounding towns, from West End tenements to newer homes on the edge of the city.
 
-Choose the service, property type and postcode to see your price, then add your details and we will confirm a time. Prefer to talk? Call 07483 881889.
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
 
-### Thanks, your request is in
+## Homes in Dundee
 
-We have emailed you a copy. We will be in touch shortly to confirm the price and a time for the visit. If it is urgent, call 07483 881889.
+Dundee has a large private rented sector and a wide spread of housing:
 
-### What happens next
+- **Sandstone tenements** in the West End, around the Perth Road and in Stobswell, many of them let to students. Solid stone walls limit what can be insulated, so heating, controls and glazing matter most.
+- **Victorian villas and terraces** in Broughty Ferry and the West End, often large, with rooms in the roof and later extensions.
+- **Interwar and post-war homes** across the city, where loft and cavity insulation are the usual recommendations.
+- **Newer flats and houses** on the waterfront and on the edges of the city, which typically rate B or C.
 
-- We check the details and confirm the price, normally the same working day.
- 
-- We agree a time with you, your agent or your tenant.
- 
-- The assessor visits. Most visits take under an hour.
- 
-- Your EPC is lodged and emailed, normally within 24 hours, with the legionella assessment if booked.
+For student and HMO lets, the EPC and the legionella risk assessment can be done at the same visit. Larger HMOs with shared tanks are quoted individually.
 
-### Call or visit
+## Dundee EPC prices
 
-07483 881889
- 
-Scotland EPC272 Bath StreetGlasgow G2 4JR
- 
-Part of Scottish Energy Services.
+Our starting prices are £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, with legionella risk assessments from £65, or £120 with an EPC, all plus VAT. Those prices apply to Glasgow and Edinburgh postcodes. For Dundee, the price depends on the trip, so tell us the postcode and we will confirm it before you book. Several properties on the same day keep the cost down.
+
+## What happens on the visit
+
+An accredited domestic energy assessor surveys every room, the boiler and heating controls, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours. Have any paperwork for insulation, windows, the boiler or solar panels ready: it lets us record what is really there. Our guide to [improving your EPC rating](https://www.scotlandepc.com/improve-epc-rating/) explains why.
+
+## Questions
+
+**How much is an EPC in Dundee?**
+
+Our starting prices are £70 for a flat and £85 for a house, plus VAT, for Glasgow and Edinburgh postcodes. For Dundee we confirm the price for your postcode before booking.
+
+**Do you cover Broughty Ferry and Angus?**
+
+Yes, including Broughty Ferry, Monifieth, Carnoustie, Arbroath and Forfar. Tell us the postcode.
+
+**Do student flats need a legionella risk assessment?**
+
+Yes. Every private let in Scotland needs one before the first tenancy, reviewed at least every two years.
+
+## Nearby
+
+- [Aberdeen](https://www.scotlandepc.com/epc-aberdeen/)
+- [Stirling](https://www.scotlandepc.com/epc-stirling/)
+- [All areas](https://www.scotlandepc.com/areas/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
+
+---
+
+# EPC Stirling | Domestic EPCs & Legionella | Scotland EPC
+URL: https://www.scotlandepc.com/epc-stirling/
+
+# EPC Stirling
+
+Domestic EPCs and legionella risk assessments in Stirling, Bridge of Allan, Dunblane and the wider Forth Valley.
+
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Stirling
+
+Stirling packs a lot of variety into a small area:
+
+- **Old town and Victorian stone buildings** around the castle and King's Park, many listed or in conservation areas, where secondary glazing and heating upgrades are the practical improvements.
+- **Stone villas** in Bridge of Allan and Dunblane, often large, with rooms in the roof.
+- **Post-war and later estates** across Stirling and the surrounding villages, with cavity walls that can usually be filled.
+- **Student flats and newer homes** near the university and on the edges of the town.
+
+Stirling is under an hour from our Glasgow office, and we also cover Falkirk, Alloa and Grangemouth.
+
+## Stirling EPC prices
+
+Our starting prices are £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, with legionella risk assessments from £65, or £120 with an EPC, all plus VAT. Those prices apply to Glasgow and Edinburgh postcodes. For Stirling, the price depends on the trip, so tell us the postcode and we will confirm it before you book. Several properties on the same day keep the cost down.
+
+## What happens on the visit
+
+An accredited domestic energy assessor surveys every room, the boiler and heating controls, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours. Have any paperwork for insulation, windows, the boiler or solar panels ready: it lets us record what is really there. Our guide to [improving your EPC rating](https://www.scotlandepc.com/improve-epc-rating/) explains why.
+
+## Questions
+
+**How much is an EPC in Stirling?**
+
+Our starting prices are £70 for a flat and £85 for a house, plus VAT, for Glasgow and Edinburgh postcodes. For Stirling we confirm the price for your postcode before booking.
+
+**Do you cover Falkirk too?**
+
+Yes, including Falkirk, Grangemouth, Larbert, Alloa and Dunblane.
+
+**Can I improve the rating of a listed home?**
+
+Usually yes, within the limits of listed building consent. Secondary glazing, draught-proofing, loft insulation and heating upgrades are the usual options.
+
+## Nearby
+
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Livingston](https://www.scotlandepc.com/epc-livingston/)
+- [Forth Valley and Fife](https://www.scotlandepc.com/areas/#forth-valley-and-fife)
+- [All areas](https://www.scotlandepc.com/areas/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
+
+---
+
+# EPC Hamilton & Lanarkshire | Domestic EPCs | Scotland EPC
+URL: https://www.scotlandepc.com/epc-hamilton/
+
+# EPC Hamilton and Lanarkshire
+
+Domestic EPCs and legionella risk assessments in Hamilton, Motherwell, Wishaw, Coatbridge, Airdrie and the rest of Lanarkshire.
+
+Updated 2 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## Homes in Lanarkshire
+
+Lanarkshire's towns share a similar mix of homes:
+
+- **Sandstone tenements and villas** in the older parts of Hamilton, Motherwell, Airdrie and Coatbridge, with solid walls.
+- **Former council houses and four-in-a-block flats**, many with cavity walls and loft spaces that can be insulated.
+- **1970s to 1990s private estates**, where an older boiler or poor controls are often what holds the rating back.
+- **New-build estates** on the edges of the towns, typically rating B.
+
+Lanarkshire is a short drive from our Glasgow office, so we can often fit appointments in at short notice.
+
+## Lanarkshire EPC prices
+
+Our starting prices are £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, with legionella risk assessments from £65, or £120 with an EPC, all plus VAT. Those prices apply to Glasgow and Edinburgh postcodes. For Lanarkshire, the price depends on the trip, so tell us the postcode and we will confirm it before you book. Several properties on the same day keep the cost down.
+
+## What happens on the visit
+
+An accredited domestic energy assessor surveys every room, the boiler and heating controls, the hot water and the loft if it can be reached safely, taking photos and measurements. Most visits take under an hour. Your EPC is lodged on the Scottish EPC Register and emailed to you, normally within 24 hours. Have any paperwork for insulation, windows, the boiler or solar panels ready: it lets us record what is really there. Our guide to [improving your EPC rating](https://www.scotlandepc.com/improve-epc-rating/) explains why.
+
+## Questions
+
+**How much is an EPC in Hamilton?**
+
+Our starting prices are £70 for a flat and £85 for a house, plus VAT, for Glasgow and Edinburgh postcodes. For Lanarkshire we confirm the price for your postcode before booking.
+
+**Which Lanarkshire towns do you cover?**
+
+All of them, including Hamilton, Motherwell, Wishaw, Bellshill, Coatbridge, Airdrie, Cumbernauld, Lanark, Carluke and Strathaven.
+
+**Can you do the EPC and legionella at once?**
+
+Yes, both at one visit for £120 + VAT for a typical rented home.
+
+## Nearby
+
+- [East Kilbride](https://www.scotlandepc.com/epc-east-kilbride/)
+- [Glasgow](https://www.scotlandepc.com/epc-glasgow/)
+- [Lanarkshire](https://www.scotlandepc.com/areas/#lanarkshire)
+- [All areas](https://www.scotlandepc.com/areas/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
+
+---
+
+# Privacy Notice | Scotland EPC
+URL: https://www.scotlandepc.com/privacy/
+
+# Privacy notice
+
+This notice explains how Scotland EPC, part of Scottish Energy Services, 272 Bath Street, Glasgow G2 4JR, uses your personal information.
+
+## What we collect
+
+When you ask for a price or book a visit, we collect your name, phone number, email address, the property address or postcode, and anything you tell us in your message. To produce an EPC we also record details and photos of the property.
+
+## How we use it
+
+- To reply to your enquiry, confirm the price and arrange the visit.
+- To produce your EPC or legionella risk assessment and send it to you.
+- To lodge the EPC on the Scottish EPC Register, as the law requires. The register is public and shows the property address and its energy data, but not your name or contact details.
+- To keep records we need for accounting and to meet our assessor accreditation requirements.
+
+Our legal basis is taking steps at your request before entering into a contract, performing that contract, and meeting our legal obligations.
+
+## Who we share it with
+
+We share information only where needed to provide the service: with our accreditation body and the Scottish EPC Register for EPCs, and with the email provider that sends messages from our website form. We do not sell your information or use it for marketing without your permission.
+
+## How long we keep it
+
+Enquiries that do not lead to a booking are deleted within 12 months. Records of completed work are kept for as long as we need them for accounting and accreditation, normally up to six years.
+
+## Cookies and advertising measurement
+
+We advertise on Google Search. Unless you reject it, this website loads Google Ads measurement so we can see which adverts lead to quote requests. Google may set first-party cookies such as _gcl_au and read the ad click identifier in the page address. When a quote request is accepted, we tell Google that a request was made. We never send your name, email address, phone number, postcode or message to Google.
+
+You can accept or reject this measurement in the banner, and change your mind at any time with the Cookie settings link at the bottom of every page. If you reject it, Google's code is not loaded and we remember your choice for six months in a small preference cookie and your browser's storage.
+
+The price calculator and checklist work entirely in your browser. The calculator remembers your last choice of service and property type for the current visit only, so the quote form can start with it, and nothing is sent until you submit the form.
+
+## Your rights
+
+You can ask for a copy of your information, ask us to correct or delete it, or object to how we use it. Call 07483 881889 or write to us at the address above. You can also complain to the Information Commissioner's Office at ico.org.uk.

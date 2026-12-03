@@ -130,7 +130,7 @@ def home():
     <div class="hero-grid">
       <div>
         <h1><span class="ln"><span>EPCs and</span></span> <span class="ln"><span>legionella</span></span> <span class="ln"><span>risk assessments</span></span></h1>
-        <p class="lede hero-fade">For landlords, letting agents, sellers and homeowners. An accredited assessor visits, one appointment can cover both, and your EPC is normally lodged within 24 hours.</p>
+        <p class="lede hero-fade">For landlords, letting agents, sellers, homeowners and businesses. An accredited assessor visits, one appointment can cover an EPC and a legionella check, and home EPCs are normally lodged within 24 hours.</p>
         <div class="actions hero-fade">
           <a class="btn btn-primary" href="/contact/">Get a price</a>
           <a class="btn btn-outline" href="{TEL}">Call {PHONE}</a>
@@ -143,6 +143,7 @@ def home():
             <div><dt>Both, one visit</dt><dd>£120</dd></div>
           </dl>
           <p class="vat-note">Lodgement fee included. Lodged on the Scottish EPC Register.</p>
+          <a class="hero-com" href="/commercial-epc/">{ico('building')}<span><strong>Commercial property?</strong> Commercial EPCs for shops, offices and business premises, from £170</span>{ico('arrow')}</a>
         </div>
         <div class="hero-fade">
           <div class="assessor-chip">

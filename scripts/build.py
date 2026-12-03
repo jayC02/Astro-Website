@@ -147,7 +147,7 @@ def home():
         <div class="hero-fade">
           <div class="assessor-chip">
             {assessor_photo('eager')}
-            <p><strong>Your EPC assessor</strong><br>Accredited domestic energy assessor. Book your EPC and legionella assessment in one visit.</p>
+            <p><strong>Your EPC and legionella assessor</strong><br>Accredited for both EPCs and legionella risk assessments. Book both in one visit.</p>
           </div>
         </div>
       </div>
@@ -272,10 +272,10 @@ def home():
   <div class="wrap profile v2">
     <div class="profile-ring" data-reveal="zoom">{assessor_photo()}</div>
     <div data-reveal>
-      <h2 id="your-epc-assessor">Meet your EPC assessor</h2>
-      <p class="lede">An accredited domestic energy assessor visits your property, lodges your EPC on the Scottish EPC Register and emails you the certificate and recommendations.</p>
-      <p>If you book a legionella risk assessment too, both checks can be done in one visit.</p>
-      <ul class="creds"><li>Accredited domestic energy assessor</li><li>Glasgow based, Scotland wide</li></ul>
+      <h2 id="your-epc-assessor">Meet your EPC and legionella assessor</h2>
+      <p class="lede">Your assessor is accredited for both domestic EPCs and legionella risk assessments. They visit your property, lodge your EPC on the Scottish EPC Register and email you the certificate and recommendations.</p>
+      <p>If you book a legionella risk assessment too, the same assessor does both checks in one visit.</p>
+      <ul class="creds"><li>Accredited EPC assessor</li><li>Accredited legionella risk assessor</li><li>Glasgow based, Scotland wide</li></ul>
       <div class="actions"><a href="/about/#your-epc-assessor">More about your assessor and how we work</a></div>
     </div>
   </div>
@@ -833,13 +833,13 @@ def faq_page():
 
 # =========================================================== About
 def about():
-    prose = f'''<h2 id="your-epc-assessor">Your EPC assessor</h2>
+    prose = f'''<h2 id="your-epc-assessor">Your EPC and legionella assessor</h2>
 <div class="profile v2">
   <div class="profile-ring" data-reveal="zoom">{assessor_photo('eager')}</div>
   <div>
-    <p class="lede">An accredited domestic energy assessor records the insulation, heating, hot water and construction details that determine your home's EPC rating.</p>
+    <p class="lede">Your assessor is accredited for both domestic EPCs and legionella risk assessments, so one visit can cover both. For the EPC they record the insulation, heating, hot water and construction details that determine your home's rating.</p>
     <p>Your EPC is lodged on the Scottish EPC Register, normally within 24 hours of the visit. You'll also receive a report explaining which improvements could raise the rating.</p>
-    <ul class="creds"><li>Accredited domestic energy assessor</li><li>Glasgow based, Scotland wide</li></ul>
+    <ul class="creds"><li>Accredited EPC assessor</li><li>Accredited legionella risk assessor</li><li>Glasgow based, Scotland wide</li></ul>
   </div>
 </div>
 <h2>Who we are</h2>

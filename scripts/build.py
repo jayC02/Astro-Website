@@ -75,7 +75,7 @@ def service_ld(path, name, desc, offers):
 
 # =========================================================== Home
 HOME_FAQ = [
-    ('How much does an EPC cost?', 'Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices are, and we confirm yours before booking.'),
+    ('How much does an EPC cost?', 'Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices include the lodgement fee, and we confirm yours before booking. Commercial EPCs start from £170.'),
     ('Do you cover my area?', 'We cover the whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. Tell us the postcode and we will confirm the price and a date.'),
     ('How long does an EPC last in Scotland?', 'A current Scottish EPC is valid for 10 years. From 30 April 2028 new-style EPCs will be valid for five years. Existing EPCs can still be used during a one-year transition to 30 April 2029, with some limits.'),
     ('Do I need an EPC to rent out a property in Scotland?', 'Yes. You need a valid EPC before the property is advertised, the rating must appear in adverts, and you must give a copy to the tenant. In Scotland the EPC must also be fixed somewhere in the property, such as the meter cupboard or beside the boiler. Councils can issue a £500 penalty for a home without one.'),
@@ -129,7 +129,7 @@ def home():
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1><span class="ln"><span>EPCs and legionella</span></span> <span class="ln"><span>risk assessments</span></span> <span class="ln"><span>across Scotland</span></span></h1>
+        <h1><span class="ln"><span>EPCs and</span></span> <span class="ln"><span>legionella</span></span> <span class="ln"><span>risk assessments</span></span></h1>
         <p class="lede hero-fade">For landlords, letting agents, sellers and homeowners. An accredited assessor visits, one appointment can cover both, and your EPC is normally lodged within 24 hours.</p>
         <div class="actions hero-fade">
           <a class="btn btn-primary" href="/contact/">Get a price</a>
@@ -187,6 +187,29 @@ def home():
     <div class="bundle" data-reveal>
       <div><h3>Both in one visit for £120</h3><p>An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once.</p></div>
       <a class="btn btn-primary" href="/contact/">Book both</a>
+    </div>
+  </div>
+</section>
+
+<section class="section blueprint" id="commercial">
+  <div class="wrap two-col">
+    <div data-reveal="left">
+      <h2 id="commercial-epcs">Commercial EPCs for shops, offices and business premises</h2>
+      <p class="lede">Selling or letting a commercial property in Scotland needs a non-domestic EPC. We survey the building, run the SBEM energy calculation and lodge the certificate on the Scottish EPC Register, normally within 48 hours of the visit.</p>
+      {ticks(['Needed when a building is sold, let to a new tenant or completed', 'Survey and SBEM calculation by an accredited non-domestic energy assessor', 'Lodged on the Scottish EPC Register with its recommendations report', 'Section 63 action plans for buildings over 1,000 m²'])}
+      <p class="com-price"><b>from £170</b><span>lodgement fee included. Larger or more complex buildings are quoted individually.</span></p>
+      <div class="actions"><a class="btn btn-primary" href="/contact/?service=Commercial">Get a commercial EPC price</a> <a class="btn btn-outline" href="/commercial-epc/">About commercial EPCs</a></div>
+      <p class="com-note">Commercial EPCs are carried out with our sister company <a href="https://www.scottishenergyservices.co.uk/services/commercial-epcs">Scottish Energy Services</a>.</p>
+    </div>
+    <div data-reveal="right">
+      <ul class="btypes">
+        <li>{ico('building')}<div><h3>Offices</h3><p>From a single suite to a whole building</p></div></li>
+        <li>{ico('sign')}<div><h3>Shops</h3><p>High-street units and retail parks</p></div></li>
+        <li>{ico('flame')}<div><h3>Cafés and restaurants</h3><p>Including takeaways</p></div></li>
+        <li>{ico('users')}<div><h3>Pubs and bars</h3><p>Bars, clubs and function rooms</p></div></li>
+        <li>{ico('layers')}<div><h3>Industrial and warehouses</h3><p>Units, workshops and storage</p></div></li>
+        <li>{ico('key')}<div><h3>Hotels and guest houses</h3><p>And other non-domestic lets</p></div></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -343,7 +366,7 @@ def home():
   </div></div>
 </section>
 ''' + cta_band()
-    desc = 'Domestic EPCs from £70 and legionella risk assessments from £65 anywhere in Scotland, or both in one visit for £120. EPCs normally lodged within 24 hours.'
+    desc = 'Domestic EPCs from £70, commercial EPCs from £170 and legionella risk assessments from £65 anywhere in Scotland, or a home EPC and legionella check in one visit for £120.'
     write('', 'EPC & Legionella Risk Assessments Across Scotland | Scotland EPC', desc, body,
           ld=[webpage('', 'EPC and legionella risk assessments across Scotland', desc), faq_ld(HOME_FAQ, '')],
           og_title='Scotland EPC: domestic EPCs and legionella risk assessments')
@@ -409,6 +432,76 @@ def domestic():
     write('domestic-epc', 'Domestic EPC Scotland | From £70 | Scotland EPC', desc, body, 'domestic-epc',
           ld=[webpage('domestic-epc', 'Domestic EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(EPC_FAQ, 'domestic-epc'),
               service_ld('domestic-epc', 'Domestic Energy Performance Certificate', desc, EPC_OFFERS)])
+
+
+# =========================================================== Commercial EPC
+COM_OFFERS = [('Commercial EPC', 170)]
+COM_FAQ = [
+    ('How much does a commercial EPC cost in Scotland?', 'Our commercial EPCs start from £170 with the lodgement fee included. Larger or more complex buildings are quoted individually once we know the floor area and how the building is used.'),
+    ('How long does a commercial EPC last?', 'A Scottish EPC is valid for 10 years. One valid EPC covers every sale or new let during that time, so you only need a new one once it has expired.'),
+    ('Do listed buildings and churches need a commercial EPC?', 'Yes. In Scotland, places of worship and listed or historic buildings are not exempt, so they need an EPC when they are sold or let to a new tenant.'),
+    ('What about a flat above a shop?', 'The shop and the flat are assessed separately: a non-domestic EPC for the shop and a domestic EPC for the flat. We can survey both at the same visit.'),
+    ('What is a Section 63 action plan?', 'When a non-domestic building over 1,000 m² is sold or let to a new tenant, the owner must commission an Action Plan from a Section 63 advisor. The owner then either carries out the improvements or defers them by producing a Display Energy Certificate every year. Buildings that already meet the 2002 building standards for energy are exempt.'),
+    ('How quickly will I get the certificate?', 'We normally lodge the EPC on the Scottish EPC Register and email it to you within 48 hours of the visit.'),
+]
+
+
+def commercial():
+    prose = f"""<div class="answer-box"><h2 data-notoc>In short</h2><p>You need a non-domestic EPC when a commercial building in Scotland is sold, let to a new tenant or completed. It rates the building from A+ to G, lasts 10 years, and comes with a recommendations report. Ours start from £170 with the lodgement fee included, and are normally lodged within 48 hours of the visit.</p></div>
+<h2>What a commercial EPC is</h2>
+<p>A commercial or non-domestic Energy Performance Certificate rates the energy performance of a building that is not a home, such as a shop, office, restaurant, pub, hotel or industrial unit. The rating runs from A+, the most efficient, to G, the least. It is calculated with approved software called SBEM, the Simplified Building Energy Model, from the building's size, construction, heating, cooling, ventilation, hot water and lighting, and how each part of it is used.</p>
+<p>Every commercial EPC comes with a recommendations report listing improvements that would raise the rating, such as better lighting and controls, insulation or more efficient heating. You are not obliged to carry them out, but buildings over 1,000 m² have extra duties under Section 63, explained below.</p>
+<h2>When you need a commercial EPC in Scotland</h2>
+<ul class="features">
+<li>{ico('key')}<h3>Letting to a new tenant</h3><p>Before a commercial property is let to a new tenant. Short-term and holiday lets need one too.</p></li>
+<li>{ico('sign')}<h3>Selling a building</h3><p>Before a non-domestic building is sold, so buyers can see the rating.</p></li>
+<li>{ico('building')}<h3>New buildings</h3><p>When applying for a completion certificate for a new building.</p></li>
+</ul>
+<p>An EPC is valid for 10 years, and one valid EPC covers every sale or new let in that time. You can get a fine of at least £500 if you do not get an EPC when you need one. In Scotland, places of worship and listed or historic buildings are included.</p>
+<h3>Buildings that do not need one</h3>
+{ticks(['standalone buildings, other than homes, with a useful floor area under 50 m²;', 'temporary buildings planned to be used for two years or less;', 'buildings with low energy demand, such as non-residential agricultural buildings or workshops;', 'buildings sold to be demolished.'])}
+<h2>Displaying the EPC</h2>
+<p>Where a building has to display its EPC, it must be shown inside the building in a prominent place visible to visiting members of the public, such as the main entrance lobby or reception. This applies to:</p>
+<ul>
+<li>buildings occupied by a public authority with a floor area over 250 m², visited by the public at least weekly;</li>
+<li>other buildings over 500 m² that members of the public visit at least weekly, where the owner already has a valid EPC from a sale, let or construction.</li>
+</ul>
+<h2>Buildings over 1,000 m²: Section 63</h2>
+<p>The Assessment of Energy Performance of Non-domestic Buildings (Scotland) Regulations 2016 apply when a non-domestic building over 1,000 m² is sold or let to a new tenant. Alongside the EPC, the owner must commission an Action Plan from a Section 63 advisor, setting out improvements to cut energy use and emissions. The owner then either carries out the improvements or defers them by producing a Display Energy Certificate every year. Buildings that already meet the 2002 building standards for energy are exempt.</p>
+<p>Section 63 assessments are carried out by our sister company, <a href="https://www.scottishenergyservices.co.uk/services/section-63-assessments">Scottish Energy Services</a>. Mention the floor area when you ask for a price and we will tell you whether it applies.</p>
+<h2>Buildings we assess</h2>
+<ul class="features">
+<li>{ico('building')}<h3>Offices</h3><p>Single suites, whole floors and office buildings.</p></li>
+<li>{ico('sign')}<h3>Shops</h3><p>High-street units, retail parks and showrooms.</p></li>
+<li>{ico('flame')}<h3>Cafés and restaurants</h3><p>Including takeaways and kitchens.</p></li>
+<li>{ico('users')}<h3>Pubs and bars</h3><p>Bars, clubs and function rooms.</p></li>
+<li>{ico('layers')}<h3>Industrial units and warehouses</h3><p>Workshops, storage and light industrial.</p></li>
+<li>{ico('key')}<h3>Hotels and guest houses</h3><p>And other buildings let on a non-domestic basis.</p></li>
+</ul>
+<h2>What happens on the visit</h2>
+<p>An accredited non-domestic energy assessor visits, measures the floor areas and records how each space is used, how the building is constructed, and the heating, cooling, ventilation, hot water and lighting systems. We then build the SBEM model, produce the EPC and recommendations report, and lodge them on the Scottish EPC Register.</p>
+<h3>Things that help on the day</h3>
+{ticks(['Access to every area, including plant rooms, stores and the roof space if it can be reached safely.', 'Floor plans or drawings, if you have them.', 'Details of the heating, air conditioning and ventilation, such as service records or installation paperwork.', 'Someone on site who knows how the building is used.'])}
+<h2>Price</h2>
+<div class="statrow"><div><b>£170</b><span>starting price, lodgement fee included</span></div><div><b>48 hrs</b><span>normal time to lodge after the visit</span></div><div><b>Quoted</b><span>larger and more complex buildings</span></div></div>
+<p>The price depends on the floor area, the number of different uses in the building and how complex its heating and ventilation are. Tell us the building type, the postcode and roughly how big it is, and we confirm the price before booking. <a href="/contact/?service=Commercial">Get a commercial EPC price</a>.</p>
+<div class="callout info">{ico('info')}<p><strong>Done with Scottish Energy Services.</strong> Commercial EPCs are carried out with our sister company <a href="https://www.scottishenergyservices.co.uk/services/commercial-epcs">Scottish Energy Services</a> in Glasgow, who also produce SBEM calculations for new buildings and Section 63 action plans.</p></div>
+<h2>Commercial EPC questions</h2>
+{faq_list(COM_FAQ)}
+<div class="sources"><h2 data-notoc>Sources</h2><ol>
+<li><a href="https://www.mygov.scot/energy-performance-certificates/when-you-need-epc">mygov.scot: when you need an EPC</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-certificates-guide/pages/display-requirements/">Scottish Government: EPC display requirements</a></li>
+<li><a href="https://www.gov.scot/publications/energy-performance-of-existing-non-domestic-buildings-information/">Scottish Government: energy performance of existing non-domestic buildings</a></li>
+</ol></div>
+{written_by()}"""
+    desc = 'Commercial EPCs anywhere in Scotland from £170, lodgement fee included. When a non-domestic building needs one, display rules, exemptions and Section 63 for buildings over 1,000 m².'
+    crumbs = [('Commercial EPC', '/commercial-epc/')]
+    body = page_head(crumbs, 'Commercial EPCs in Scotland', 'A non-domestic EPC is needed when a shop, office or other business premises is sold, let to a new tenant or completed. Here is what it covers, what Scottish law requires, and what happens when we visit.', 'building') + article(prose) + \
+        cta_band('Get a price for your commercial EPC', 'Commercial EPCs from £170 with the lodgement fee included, and larger buildings quoted individually. Anywhere in Scotland: tell us the building type, the postcode and roughly how big it is.')
+    write('commercial-epc', 'Commercial EPC Scotland | From £170 | Scotland EPC', desc, body, 'commercial-epc',
+          ld=[webpage('commercial-epc', 'Commercial EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(COM_FAQ, 'commercial-epc'),
+              service_ld('commercial-epc', 'Commercial Energy Performance Certificate', desc, COM_OFFERS)],
+          og_title='Commercial EPCs in Scotland from £170')
 
 
 # =========================================================== Legionella
@@ -478,14 +571,15 @@ PRICE_FAQ = [
     ('What counts as a house?', 'Any terraced, semi-detached or detached house over more than one floor. Single-storey homes are priced as bungalows, and flats with their own front door over two floors as maisonettes.'),
     ('Is a large house more expensive?', 'The house price covers typical family homes. If a home is unusually large or complicated, we confirm the price with you before booking.'),
     ('Why is the bundle cheaper?', 'Both checks happen at the same visit, so your tenant only gives access once and we pass the saving on.'),
+    ('How much is a commercial EPC?', 'Commercial EPCs start from £170 with the lodgement fee included. Larger or more complex buildings are quoted individually once we know the floor area and use. See <a href="/commercial-epc/">commercial EPCs</a>.'),
 ]
 
 
 def prices():
     rows = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'), ('House EPC', 'from £85'),
-            ('Legionella risk assessment', 'from £65'), ('EPC and legionella, one visit', '£120')]
+            ('Legionella risk assessment', 'from £65'), ('EPC and legionella, one visit', '£120'), ('Commercial EPC', 'from £170')]
     table = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
-    desc = 'Domestic EPC prices in Scotland: flats from £70, maisonettes £75, bungalows £80, houses £85. Legionella from £65, or both for £120. All lodgement fees included.'
+    desc = 'EPC prices in Scotland: flats from £70, maisonettes £75, bungalows £80, houses £85, commercial from £170. Legionella from £65, or both for £120. All lodgement fees included.'
     crumbs = [('Prices', '/prices/')]
     body = page_head(crumbs, 'Prices', 'Clear starting prices by property type, wherever you are in Scotland. Lodgement fees are included, and we confirm yours before booking.', 'pound', meta=False) + f'''
 <section class="section">
@@ -522,23 +616,24 @@ def prices():
     write('prices', 'EPC Prices Scotland | Flats from £70 | Scotland EPC', desc, body, 'prices',
           ld=[webpage('prices', 'Prices', desc), crumbs_ld(crumbs), faq_ld(PRICE_FAQ, 'prices'),
              {'@type': 'OfferCatalog', '@id': SITE + '/prices/#catalog', 'name': 'Scotland EPC prices, lodgement fees included',
-              'itemListElement': [{'@id': SITE + '/domestic-epc/#service'}, {'@id': SITE + '/legionella-risk-assessment/#service'}]}])
+              'itemListElement': [{'@id': SITE + '/domestic-epc/#service'}, {'@id': SITE + '/commercial-epc/#service'}, {'@id': SITE + '/legionella-risk-assessment/#service'}]}])
 
 
 # =========================================================== Contact
 def contact():
-    desc = 'Get a price for an EPC or legionella risk assessment anywhere in Scotland. Choose the service and property type, add the postcode, and we confirm a time.'
+    desc = 'Get a price for a home or commercial EPC or a legionella risk assessment anywhere in Scotland. Choose the service and property type, add the postcode, and we confirm a time.'
     crumbs = [('Get a price', '/contact/')]
     form = f'''<div class="form-card">
   <form class="form calc" id="quote-form" data-calc data-restore data-endpoint="/api/quote/" method="post" action="/api/quote/" novalidate>
     <div>{calc_fields()}</div>
     <div class="field"><label for="q-postcode">Property postcode</label><input id="q-postcode" name="postcode" autocomplete="postal-code" maxlength="9" required placeholder="For example G12 8QQ"><span class="field-msg" aria-live="polite"></span></div>
+    <div class="field" data-commercial-only hidden><label for="q-area">Approximate floor area <span class="opt">(optional)</span></label><input id="q-area" name="floor_area" maxlength="60" placeholder="For example 120 m² or 1,300 sq ft"></div>
     {calc_total()}
     <div class="field-grid">
       <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required maxlength="80"><span class="field-msg" aria-live="polite"></span></div>
       <div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"><span class="field-msg" aria-live="polite"></span></div>
       <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required maxlength="120"><span class="field-msg" aria-live="polite"></span></div>
-      <div class="field"><label for="q-who">You are</label><select id="q-who" name="customer_type"><option>Landlord</option><option>Letting agent</option><option>Homeowner</option><option>Selling a property</option><option>Property manager</option><option>Other</option></select></div>
+      <div class="field"><label for="q-who">You are</label><select id="q-who" name="customer_type"><option>Landlord</option><option>Letting agent</option><option>Homeowner</option><option>Selling a property</option><option>Property manager</option><option>Business owner or tenant</option><option>Commercial agent</option><option>Other</option></select></div>
     </div>
     <div class="field"><label for="q-address">Property address <span class="opt">(optional)</span></label><input id="q-address" name="address" autocomplete="street-address" maxlength="200"></div>
     <div class="field"><label for="q-notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="q-notes" name="notes" rows="4" maxlength="1000" placeholder="Access arrangements, tenants in, deadlines, several properties"></textarea></div>
@@ -573,7 +668,7 @@ def contact():
 </div>'''
     body = page_head(crumbs, 'Get a price', f'Choose the service, property type and postcode to see your price, then add your details and we will confirm a time. Prefer to talk? Call {PHONE}.', 'pound', meta=False) + \
         f'<div class="wrap contact-grid">{form}{side}</div>'
-    write('contact', 'Get a Price | EPC & Legionella Quote | Scotland EPC', desc, body, ld=[webpage('contact', 'Get a price', desc), crumbs_ld(crumbs)])
+    write('contact', 'Get a Price | EPC, Commercial EPC & Legionella Quote | Scotland EPC', desc, body, ld=[webpage('contact', 'Get a price', desc), crumbs_ld(crumbs)])
 
 
 # =========================================================== Landlords
@@ -805,6 +900,7 @@ FAQ_GROUPS = [
         ('Do I need an EPC to sell my home in Scotland?', 'Yes. For most sales the EPC is part of the Home Report. If your sale is exempt from the Home Report, you still need an EPC before marketing the home.'),
         ('Where does the EPC have to be displayed?', 'In Scotland the EPC must be fixed somewhere in the property, usually in the meter cupboard or next to the boiler. The rating must also appear in adverts for a sale or let.'),
         ('What happens if I market a property without an EPC?', 'The council can issue a penalty charge notice of £500 for a home, and buyers and tenants are entitled to see one before they commit.'),
+        ('Do you do commercial EPCs?', 'Yes. We produce non-domestic EPCs for shops, offices, cafés, pubs, industrial units, warehouses and hotels across Scotland, from £170 with the lodgement fee included, together with our sister company Scottish Energy Services. See <a href="/commercial-epc/">commercial EPCs</a>.'),
         ('How can I check if a property already has an EPC?', 'Search the address on the Scottish EPC Register. It shows the rating, the date and when it expires.'),
         ('Can I improve my rating before the survey?', 'Yes. Fit low-energy bulbs, make sure the heating controls are working, and gather paperwork for insulation, windows, the boiler and any solar panels. Evidence lets the assessor record what is really there instead of using defaults for the age of the home.'),
     ]),
@@ -1002,7 +1098,7 @@ def sitemap():
 
 
 if __name__ == '__main__':
-    home(); domestic(); legionella(); prices(); contact(); landlords(); changes(); find_epc(); improve(); faq_page(); about(); areas(); cities()
+    home(); domestic(); commercial(); legionella(); prices(); contact(); landlords(); changes(); find_epc(); improve(); faq_page(); about(); areas(); cities()
     privacy(); quote_sent(); not_found(); sitemap()
     import llms_full
     llms_full.main(SITE)

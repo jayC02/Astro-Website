@@ -14,6 +14,7 @@ Key facts:
 
 ## Services
 - [Domestic EPC Scotland](https://www.scotlandepc.com/domestic-epc/): Domestic Energy Performance Certificates for flats and houses anywhere in Scotland. What an EPC shows, when you need one in Scotland, what happens on the survey, and prices from £70.
+- [Commercial EPC Scotland](https://www.scotlandepc.com/commercial-epc/): Non-domestic Energy Performance Certificates for offices, shops, cafés, pubs, industrial units, warehouses and hotels across Scotland. When you need one, display rules, Section 63 action plans for buildings over 1,000 m², and prices from £170 with the lodgement fee included.
 - [Legionella Risk Assessment for Landlords in Scotland](https://www.scotlandepc.com/legionella-risk-assessment/): Legionella risk assessments for private landlords, letting agents and short-term let hosts across Scotland. What Scottish law requires, what we check, and what you get. From £65, or £120 with an EPC.
 - [EPC Prices Glasgow & Edinburgh](https://www.scotlandepc.com/prices/): Clear prices for domestic EPCs and legionella risk assessments: EPCs from £70 for a flat and £85 for a house, legionella from £65, both together £120. All lodgement fees included. Check your price by postcode.
 
@@ -49,7 +50,7 @@ Key facts:
 # EPC & Legionella Risk Assessments Across Scotland | Scotland EPC
 URL: https://www.scotlandepc.com/
 
-# EPCs and legionella risk assessments across Scotland
+# EPCs and legionella risk assessments
 
 For landlords, letting agents, sellers and homeowners. An accredited assessor visits, one appointment can cover both, and your EPC is normally lodged within 24 hours.
 
@@ -173,6 +174,43 @@ from £65per property[About legionella assessments](https://www.scotlandepc.com/
 ### Both in one visit for £120
 
 An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once. [Book both](https://www.scotlandepc.com/contact/)
+
+## Commercial EPCs for shops, offices and business premises
+
+Selling or letting a commercial property in Scotland needs a non-domestic EPC. We survey the building, run the SBEM energy calculation and lodge the certificate on the Scottish EPC Register, normally within 48 hours of the visit.
+
+- Needed when a building is sold, let to a new tenant or completed
+- Survey and SBEM calculation by an accredited non-domestic energy assessor
+- Lodged on the Scottish EPC Register with its recommendations report
+- Section 63 action plans for buildings over 1,000 m²
+
+**from £170**lodgement fee included. Larger or more complex buildings are quoted individually.
+
+Commercial EPCs are carried out with our sister company [Scottish Energy Services](https://www.scottishenergyservices.co.uk/services/commercial-epcs).
+
+### Offices
+
+From a single suite to a whole building
+
+### Shops
+
+High-street units and retail parks
+
+### Cafés and restaurants
+
+Including takeaways
+
+### Pubs and bars
+
+Bars, clubs and function rooms
+
+### Industrial and warehouses
+
+Units, workshops and storage
+
+### Hotels and guest houses
+
+And other non-domestic lets
 
 ## Every EPC ends with a band from A to G
 
@@ -419,7 +457,7 @@ From the Central Belt to the Highlands, the north east, the Borders and the isla
 
 **How much does an EPC cost?**
 
-Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices are, and we confirm yours before booking.
+Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices include the lodgement fee, and we confirm yours before booking. Commercial EPCs start from £170.
 
 **Do you cover my area?**
 
@@ -631,6 +669,146 @@ Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last chec
 
 ---
 
+# Commercial EPC Scotland | From £170 | Scotland EPC
+URL: https://www.scotlandepc.com/commercial-epc/
+
+# Commercial EPCs in Scotland
+
+A non-domestic EPC is needed when a shop, office or other business premises is sold, let to a new tenant or completed. Here is what it covers, what Scottish law requires, and what happens when we visit.
+
+Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+
+## In short
+
+You need a non-domestic EPC when a commercial building in Scotland is sold, let to a new tenant or completed. It rates the building from A+ to G, lasts 10 years, and comes with a recommendations report. Ours start from £170 with the lodgement fee included, and are normally lodged within 48 hours of the visit.
+
+## What a commercial EPC is
+
+A commercial or non-domestic Energy Performance Certificate rates the energy performance of a building that is not a home, such as a shop, office, restaurant, pub, hotel or industrial unit. The rating runs from A+, the most efficient, to G, the least. It is calculated with approved software called SBEM, the Simplified Building Energy Model, from the building's size, construction, heating, cooling, ventilation, hot water and lighting, and how each part of it is used.
+
+Every commercial EPC comes with a recommendations report listing improvements that would raise the rating, such as better lighting and controls, insulation or more efficient heating. You are not obliged to carry them out, but buildings over 1,000 m² have extra duties under Section 63, explained below.
+
+## When you need a commercial EPC in Scotland
+
+### Letting to a new tenant
+
+Before a commercial property is let to a new tenant. Short-term and holiday lets need one too.
+
+### Selling a building
+
+Before a non-domestic building is sold, so buyers can see the rating.
+
+### New buildings
+
+When applying for a completion certificate for a new building.
+
+An EPC is valid for 10 years, and one valid EPC covers every sale or new let in that time. You can get a fine of at least £500 if you do not get an EPC when you need one. In Scotland, places of worship and listed or historic buildings are included.
+
+### Buildings that do not need one
+
+- standalone buildings, other than homes, with a useful floor area under 50 m²;
+- temporary buildings planned to be used for two years or less;
+- buildings with low energy demand, such as non-residential agricultural buildings or workshops;
+- buildings sold to be demolished.
+
+## Displaying the EPC
+
+Where a building has to display its EPC, it must be shown inside the building in a prominent place visible to visiting members of the public, such as the main entrance lobby or reception. This applies to:
+
+- buildings occupied by a public authority with a floor area over 250 m², visited by the public at least weekly;
+- other buildings over 500 m² that members of the public visit at least weekly, where the owner already has a valid EPC from a sale, let or construction.
+
+## Buildings over 1,000 m²: Section 63
+
+The Assessment of Energy Performance of Non-domestic Buildings (Scotland) Regulations 2016 apply when a non-domestic building over 1,000 m² is sold or let to a new tenant. Alongside the EPC, the owner must commission an Action Plan from a Section 63 advisor, setting out improvements to cut energy use and emissions. The owner then either carries out the improvements or defers them by producing a Display Energy Certificate every year. Buildings that already meet the 2002 building standards for energy are exempt.
+
+Section 63 assessments are carried out by our sister company, [Scottish Energy Services](https://www.scottishenergyservices.co.uk/services/section-63-assessments). Mention the floor area when you ask for a price and we will tell you whether it applies.
+
+## Buildings we assess
+
+### Offices
+
+Single suites, whole floors and office buildings.
+
+### Shops
+
+High-street units, retail parks and showrooms.
+
+### Cafés and restaurants
+
+Including takeaways and kitchens.
+
+### Pubs and bars
+
+Bars, clubs and function rooms.
+
+### Industrial units and warehouses
+
+Workshops, storage and light industrial.
+
+### Hotels and guest houses
+
+And other buildings let on a non-domestic basis.
+
+## What happens on the visit
+
+An accredited non-domestic energy assessor visits, measures the floor areas and records how each space is used, how the building is constructed, and the heating, cooling, ventilation, hot water and lighting systems. We then build the SBEM model, produce the EPC and recommendations report, and lodge them on the Scottish EPC Register.
+
+### Things that help on the day
+
+- Access to every area, including plant rooms, stores and the roof space if it can be reached safely.
+- Floor plans or drawings, if you have them.
+- Details of the heating, air conditioning and ventilation, such as service records or installation paperwork.
+- Someone on site who knows how the building is used.
+
+## Price
+
+**£170**starting price, lodgement fee included
+
+**48 hrs**normal time to lodge after the visit
+
+**Quoted**larger and more complex buildings
+
+The price depends on the floor area, the number of different uses in the building and how complex its heating and ventilation are. Tell us the building type, the postcode and roughly how big it is, and we confirm the price before booking. [Get a commercial EPC price](https://www.scotlandepc.com/contact/?service=Commercial).
+
+**Done with Scottish Energy Services.** Commercial EPCs are carried out with our sister company [Scottish Energy Services](https://www.scottishenergyservices.co.uk/services/commercial-epcs) in Glasgow, who also produce SBEM calculations for new buildings and Section 63 action plans.
+
+## Commercial EPC questions
+
+**How much does a commercial EPC cost in Scotland?**
+
+Our commercial EPCs start from £170 with the lodgement fee included. Larger or more complex buildings are quoted individually once we know the floor area and how the building is used.
+
+**How long does a commercial EPC last?**
+
+A Scottish EPC is valid for 10 years. One valid EPC covers every sale or new let during that time, so you only need a new one once it has expired.
+
+**Do listed buildings and churches need a commercial EPC?**
+
+Yes. In Scotland, places of worship and listed or historic buildings are not exempt, so they need an EPC when they are sold or let to a new tenant.
+
+**What about a flat above a shop?**
+
+The shop and the flat are assessed separately: a non-domestic EPC for the shop and a domestic EPC for the flat. We can survey both at the same visit.
+
+**What is a Section 63 action plan?**
+
+When a non-domestic building over 1,000 m² is sold or let to a new tenant, the owner must commission an Action Plan from a Section 63 advisor. The owner then either carries out the improvements or defers them by producing a Display Energy Certificate every year. Buildings that already meet the 2002 building standards for energy are exempt.
+
+**How quickly will I get the certificate?**
+
+We normally lodge the EPC on the Scottish EPC Register and email it to you within 48 hours of the visit.
+
+## Sources
+
+- [mygov.scot: when you need an EPC](https://www.mygov.scot/energy-performance-certificates/when-you-need-epc)
+- [Scottish Government: EPC display requirements](https://www.gov.scot/publications/energy-performance-certificates-guide/pages/display-requirements/)
+- [Scottish Government: energy performance of existing non-domestic buildings](https://www.gov.scot/publications/energy-performance-of-existing-non-domestic-buildings-information/)
+
+Written by the Scotland EPC team at Scottish Energy Services, Glasgow. Last checked against Scottish Government and HSE guidance on 18 November 2026. This page is general guidance, not legal advice.
+
+---
+
 # Legionella Risk Assessment Scotland | From £65 | Scotland EPC
 URL: https://www.scotlandepc.com/legionella-risk-assessment/
 
@@ -831,6 +1009,7 @@ Bungalow EPC | from £80 |
 House EPC | from £85 |
 Legionella risk assessment | from £65 |
 EPC and legionella, one visit | £120 |
+Commercial EPC | from £170 |
 
 Every EPC price includes the Scottish EPC Register lodgement fee. We cover the whole of Scotland. Tell us the postcode and we confirm the final price before booking, so there are no surprises on the day.
 
@@ -864,9 +1043,13 @@ The house price covers typical family homes. If a home is unusually large or com
 
 Both checks happen at the same visit, so your tenant only gives access once and we pass the saving on.
 
+**How much is a commercial EPC?**
+
+Commercial EPCs start from £170 with the lodgement fee included. Larger or more complex buildings are quoted individually once we know the floor area and use. See [commercial EPCs](https://www.scotlandepc.com/commercial-epc/).
+
 ---
 
-# Get a Price | EPC & Legionella Quote | Scotland EPC
+# Get a Price | EPC, Commercial EPC & Legionella Quote | Scotland EPC
 URL: https://www.scotlandepc.com/contact/
 
 # Get a price
@@ -1355,6 +1538,10 @@ In Scotland the EPC must be fixed somewhere in the property, usually in the mete
 **What happens if I market a property without an EPC?**
 
 The council can issue a penalty charge notice of £500 for a home, and buyers and tenants are entitled to see one before they commit.
+
+**Do you do commercial EPCs?**
+
+Yes. We produce non-domestic EPCs for shops, offices, cafés, pubs, industrial units, warehouses and hotels across Scotland, from £170 with the lodgement fee included, together with our sister company Scottish Energy Services. See [commercial EPCs](https://www.scotlandepc.com/commercial-epc/).
 
 **How can I check if a property already has an EPC?**
 

@@ -20,17 +20,18 @@ const NOTIFY_FROM = process.env.QUOTE_NOTIFY_FROM || 'Scotland EPC Website <info
 const PHONE = '07483 881889';
 const SITE = 'https://www.scotlandepc.com';
 
-const SERVICES = { EPC: 'EPC', Legionella: 'Legionella risk assessment', Both: 'EPC and legionella risk assessment' };
+const SERVICES = { EPC: 'EPC', Legionella: 'Legionella risk assessment', Both: 'EPC and legionella risk assessment', Commercial: 'Commercial EPC' };
 const TYPES = ['Flat', 'Maisonette', 'Bungalow', 'House'];
-const WHO = ['Landlord', 'Letting agent', 'Homeowner', 'Selling a property', 'Property manager', 'Other'];
+const BUILDING_TYPES = ['Office', 'Shop', 'Café or restaurant', 'Pub or bar', 'Industrial or warehouse', 'Hotel or guest house', 'Other'];
+const WHO = ['Landlord', 'Letting agent', 'Homeowner', 'Selling a property', 'Property manager', 'Business owner or tenant', 'Commercial agent', 'Other'];
 const PRICE = { Flat: 70, Maisonette: 75, Bungalow: 80, House: 85 };
-const LEG = 65, BOTH = 120;
-const LIMITS = { name: 100, email: 200, phone: 40, service: 20, property_type: 20, postcode: 10, customer_type: 40, address: 200, notes: 1000 };
+const LEG = 65, BOTH = 120, COM = 170;
+const LIMITS = { name: 100, email: 200, phone: 40, service: 20, property_type: 20, building_type: 40, floor_area: 60, postcode: 10, customer_type: 40, address: 200, notes: 1000 };
 const EMAIL_RE = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]{2,}$/;
 const PC_RE = /^[A-Z]{1,2}[0-9][A-Z0-9]? ?[0-9][A-Z]{2}$/;
 
 function priceFor(service, type) {
-  return service === 'Both' ? BOTH : service === 'Legionella' ? LEG : PRICE[type];
+  return service === 'Commercial' ? COM : service === 'Both' ? BOTH : service === 'Legionella' ? LEG : PRICE[type];
 }
 // Internal only: flags postcodes outside Glasgow and Edinburgh so travel can be priced.
 function areaNote(postcode) {
@@ -110,7 +111,7 @@ module.exports = async function handler(req, res) {
 
   const d = {};
   for (const k of Object.keys(LIMITS)) d[k] = clean(b[k], LIMITS[k]);
-  for (const k of ['name', 'email', 'phone', 'service', 'property_type', 'postcode', 'customer_type', 'address']) d[k] = oneLine(d[k]);
+  for (const k of ['name', 'email', 'phone', 'service', 'property_type', 'building_type', 'floor_area', 'postcode', 'customer_type', 'address']) d[k] = oneLine(d[k]);
   d.postcode = d.postcode.toUpperCase().replace(/\s+/g, '');
   if (d.postcode.length > 4) d.postcode = d.postcode.slice(0, -3) + ' ' + d.postcode.slice(-3);
 
@@ -118,13 +119,16 @@ module.exports = async function handler(req, res) {
   if (!EMAIL_RE.test(d.email)) return respond(req, res, 400, { ok: false, error: 'Please enter a valid email address.' });
   if (d.phone.replace(/[^0-9]/g, '').length < 10) return respond(req, res, 400, { ok: false, error: 'Please enter a phone number.' });
   if (!SERVICES[d.service]) return respond(req, res, 400, { ok: false, error: 'Please choose a service.' });
-  if (!TYPES.includes(d.property_type)) return respond(req, res, 400, { ok: false, error: 'Please choose the property type.' });
+  const commercial = d.service === 'Commercial';
+  if (commercial && !BUILDING_TYPES.includes(d.building_type)) return respond(req, res, 400, { ok: false, error: 'Please choose the building type.' });
+  if (!commercial && !TYPES.includes(d.property_type)) return respond(req, res, 400, { ok: false, error: 'Please choose the property type.' });
   if (!PC_RE.test(d.postcode)) return respond(req, res, 400, { ok: false, error: 'Please enter the property postcode, for example G12 8QQ.' });
   if (d.customer_type && !WHO.includes(d.customer_type)) d.customer_type = 'Other';
 
   const p = priceFor(d.service, d.property_type);
   const priceText = `${d.service === 'Both' ? '' : 'from '}£${p}`;
-  const serviceText = d.service === 'Legionella' ? SERVICES.Legionella : `${SERVICES[d.service]}, ${d.property_type.toLowerCase()}`;
+  const serviceText = commercial ? `${SERVICES.Commercial}, ${d.building_type.toLowerCase()}`
+    : d.service === 'Legionella' ? SERVICES.Legionella : `${SERVICES[d.service]}, ${d.property_type.toLowerCase()}`;
 
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
@@ -133,7 +137,7 @@ module.exports = async function handler(req, res) {
   }
 
   const fields = [
-    ['Name', d.name], ['Email', d.email], ['Phone', d.phone], ['Service', serviceText], ['Price shown', priceText], ['Area', areaNote(d.postcode)],
+    ['Name', d.name], ['Email', d.email], ['Phone', d.phone], ['Service', serviceText], ['Price shown', priceText], ...(commercial ? [['Floor area', d.floor_area || 'Not given']] : []), ['Area', areaNote(d.postcode)],
     ['Postcode', d.postcode], ['Address', d.address], ['Customer', d.customer_type], ['Notes', d.notes]
   ];
   const submitted = new Date().toLocaleString('en-GB', { timeZone: 'Europe/London', dateStyle: 'full', timeStyle: 'short' });
@@ -145,7 +149,7 @@ module.exports = async function handler(req, res) {
       to: [TO_EMAIL],
       reply_to: [d.email],
       subject: `New request: ${serviceText}, ${d.postcode}, ${priceText}`,
-      html: shell('New EPC / legionella request', `
+      html: shell(commercial ? 'New commercial EPC request' : 'New EPC / legionella request', `
 <p style="margin:0 0 16px;color:#44535f;font-size:15px;line-height:1.6">Sent from the quote form on scotlandepc.com on ${esc(submitted)}. Reply to this email to answer ${esc(d.name)} directly.</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:14px">${rows(fields)}</table>`),
       text: `New Scotland EPC request (${submitted})\n\n${textRows(fields)}\n\nReply to this email to answer ${d.name} directly.`

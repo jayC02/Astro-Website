@@ -189,10 +189,11 @@
   });
 
   /* Price calculator. Prices include lodgement fees and match /api/quote.js */
-  var PRICES = { Flat: 70, Maisonette: 75, Bungalow: 80, House: 85 }, LEG = 65, BOTH = 120;
+  var PRICES = { Flat: 70, Maisonette: 75, Bungalow: 80, House: 85 }, LEG = 65, BOTH = 120, COM = 170;
   var calcPrice = function (svc, type) {
     if (svc === 'Both') return { amount: BOTH, label: 'EPC and legionella, one visit', from: false, save: PRICES[type] + LEG - BOTH };
     if (svc === 'Legionella') return { amount: LEG, label: 'Legionella risk assessment, per property', from: true };
+    if (svc === 'Commercial') return { amount: COM, label: 'Commercial EPC, larger buildings quoted individually', from: true };
     return { amount: PRICES[type], label: type + ' EPC', from: true };
   };
   var STORE = 'scotlandepc-calc';
@@ -200,15 +201,21 @@
   try { saved = JSON.parse(sessionStorage.getItem(STORE) || 'null'); } catch (e) { saved = null; }
   $$('[data-calc]').forEach(function (c) {
     var out = c.querySelector('.ct-val'), detail = c.querySelector('.ct-detail'), estimate = c.querySelector('input[name="estimate"]');
-    var typeSet = c.querySelector('.calc-type');
+    var typeSet = c.querySelector('.calc-type'), btypeSet = c.querySelector('.calc-btype');
+    var comOnly = $$('[data-commercial-only]', c.closest('form') || c);
     var get = function (n) { var el = c.querySelector('input[name="' + n + '"]:checked'); return el ? el.value : ''; };
     var setRadio = function (n, v) { var el = c.querySelector('input[name="' + n + '"][value="' + v + '"]'); if (el) el.checked = true; };
     if (saved && c.hasAttribute('data-restore')) { setRadio('service', saved.service); setRadio('property_type', saved.type); }
+    var want = /[?&]service=(EPC|Legionella|Both|Commercial)(&|$)/.exec(location.search);
+    if (want && c.hasAttribute('data-restore')) setRadio('service', want[1]);
     var shown = null;
     var render = function () {
       var svc = get('service'), type = get('property_type') || 'Flat', p = calcPrice(svc, type);
       var note = typeSet && typeSet.querySelector('.type-note');
       if (note) note.hidden = svc !== 'Legionella';
+      if (typeSet) typeSet.hidden = svc === 'Commercial';
+      if (btypeSet) btypeSet.hidden = svc !== 'Commercial';
+      comOnly.forEach(function (el) { el.hidden = svc !== 'Commercial'; });
       var txt = (p.from ? 'from ' : '') + '£' + p.amount;
       if (shown !== null && shown !== p.amount && !reduce && !document.hidden) {
         var from = shown, to = p.amount, t0 = null;

@@ -17,10 +17,10 @@ CHECKED = '18 November 2026'
 # Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
 # Add each URL once it exists; they are published in the Organization structured data as sameAs.
 SAME_AS = []
-V = '9'  # bump to refresh cached CSS and JS
+V = '10'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
-          ('House EPC', 'from £85'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
+          ('House EPC', 'from £85'), ('Commercial EPC', 'from £170'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
 
 # ---------------------------------------------------------------- icons
 ICONS = {
@@ -100,13 +100,13 @@ def org_ld():
         '@type': ['LocalBusiness', 'ProfessionalService'], '@id': SITE + '/#organization', 'name': 'Scotland EPC', 'url': SITE + '/',
         'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/img/logo-512.png', 'width': 512, 'height': 512},
         'image': SITE + '/assets/img/og-scotland-epc.png',
-        'description': 'Domestic Energy Performance Certificates and legionella risk assessments for landlords, letting agents, sellers and homeowners across Scotland.',
+        'description': 'Domestic and commercial Energy Performance Certificates and legionella risk assessments for landlords, letting agents, sellers, homeowners and businesses across Scotland.',
         'telephone': '+44 7483 881889',
         'address': {'@type': 'PostalAddress', 'streetAddress': '272 Bath Street', 'addressLocality': 'Glasgow', 'postalCode': 'G2 4JR',
                     'addressRegion': 'Scotland', 'addressCountry': 'GB'},
         'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'}, 'priceRange': 'From £65', 'currenciesAccepted': 'GBP',
         'parentOrganization': {'@type': 'Organization', 'name': 'Scottish Energy Services', 'url': 'https://www.scottishenergyservices.co.uk/'},
-        'knowsAbout': ['Domestic Energy Performance Certificates', 'Scottish EPC Register', 'RdSAP', 'Legionella risk assessment',
+        'knowsAbout': ['Domestic Energy Performance Certificates', 'Non-domestic Energy Performance Certificates', 'SBEM', 'Section 63 action plans', 'Scottish EPC Register', 'RdSAP', 'Legionella risk assessment',
                        'Repairing Standard', 'EPC reform in Scotland 2028'],
     } | ({'sameAs': SAME_AS} if SAME_AS else {})
 
@@ -158,7 +158,7 @@ def head(path, title, desc, ld_nodes=(), og_title=None, noindex=False):
 '''
 
 
-NAV = [('domestic-epc', 'Domestic EPC'), ('legionella-risk-assessment', 'Legionella'), ('prices', 'Prices')]
+NAV = [('domestic-epc', 'Domestic EPC'), ('commercial-epc', 'Commercial EPC'), ('legionella-risk-assessment', 'Legionella'), ('prices', 'Prices')]
 GUIDES = [('epc-changes-2028', 'EPC changes in 2028', 'New ratings and five-year validity'),
           ('find-an-epc', 'Find an EPC', 'Check a property on the register'),
           ('improve-epc-rating', 'Improve your EPC rating', 'What makes the biggest difference'),
@@ -207,7 +207,7 @@ def footer():
         <a class="brand" href="/" aria-label="Scotland EPC home">{MARK}<span class="brand-name">Scotland EPC<small>EPCs and legionella risk assessments</small></span></a>
         <address>272 Bath Street<br>Glasgow G2 4JR<br><a href="{TEL}">{PHONE}</a></address>
       </div>
-      <div><h2>Services</h2><ul><li><a href="/domestic-epc/">Domestic EPCs</a></li><li><a href="/legionella-risk-assessment/">Legionella risk assessments</a></li><li><a href="/prices/">Prices</a></li><li><a href="/contact/">Get a price</a></li></ul></div>
+      <div><h2>Services</h2><ul><li><a href="/domestic-epc/">Domestic EPCs</a></li><li><a href="/commercial-epc/">Commercial EPCs</a></li><li><a href="/legionella-risk-assessment/">Legionella risk assessments</a></li><li><a href="/prices/">Prices</a></li><li><a href="/contact/">Get a price</a></li></ul></div>
       <div><h2>Guides</h2><ul><li><a href="/epc-changes-2028/">EPC changes in 2028</a></li><li><a href="/find-an-epc/">Find an EPC</a></li><li><a href="/improve-epc-rating/">Improve your EPC rating</a></li><li><a href="/landlords/">Landlord compliance checklist</a></li><li><a href="/faq/">Questions and answers</a></li><li><a href="/about/">About us</a></li></ul></div>
       <div><h2>Areas</h2><ul><li><a href="/epc-glasgow/">Glasgow</a></li><li><a href="/epc-edinburgh/">Edinburgh</a></li><li><a href="/epc-paisley/">Paisley</a></li><li><a href="/epc-east-kilbride/">East Kilbride</a></li><li><a href="/epc-livingston/">Livingston</a></li><li><a href="/areas/">All areas we cover</a></li></ul></div>
     </div>
@@ -377,14 +377,21 @@ def thermo(start=38):
 </div>'''
 
 
+BUILDING_TYPES = ['Office', 'Shop', 'Café or restaurant', 'Pub or bar', 'Industrial or warehouse', 'Hotel or guest house', 'Other']
+
+
 def calc_fields(restore=False):
     svc = ''.join(f'<label class="chip"><input type="radio" name="service" value="{v}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
-                  for i, (v, n) in enumerate([('EPC', 'EPC'), ('Legionella', 'Legionella risk assessment'), ('Both', 'Both, one visit')]))
+                  for i, (v, n) in enumerate([('EPC', 'Home EPC'), ('Legionella', 'Legionella risk assessment'), ('Both', 'Both, one visit'),
+                                              ('Commercial', 'Commercial EPC')]))
     typ = ''.join(f'<label class="chip"><input type="radio" name="property_type" value="{v}"{" checked" if i == 0 else ""}><span>{v}</span></label>'
                   for i, v in enumerate(['Flat', 'Maisonette', 'Bungalow', 'House']))
+    btyp = ''.join(f'<label class="chip"><input type="radio" name="building_type" value="{v}"{" checked" if i == 0 else ""}><span>{v}</span></label>'
+                   for i, v in enumerate(BUILDING_TYPES))
     return (f'<fieldset class="chips calc-svc"><legend>What do you need?</legend><div>{svc}</div></fieldset>'
             f'<fieldset class="chips calc-type"><legend>Property type <span class="type-note" hidden>(legionella is the same price for every type)</span></legend>'
-            f'<div>{typ}</div></fieldset>')
+            f'<div>{typ}</div></fieldset>'
+            f'<fieldset class="chips calc-btype" hidden><legend>Building type</legend><div>{btyp}</div></fieldset>')
 
 
 def calc_total():

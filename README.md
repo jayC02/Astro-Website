@@ -12,4 +12,4 @@ It shares its design system with fireriskscotland.com.
 - Assets in `/assets/` are cached for a year. When you change `site.css` or `site.js`, bump `V` in
   `scripts/parts.py` and rebuild.
 - Prices: EPC from £70 (flat), £75 (maisonette), £80 (bungalow), £85 (house); legionella from £65;
-  both £120; all plus VAT.
+  both £120; all lodgement fees included.

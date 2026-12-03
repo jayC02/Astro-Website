@@ -123,7 +123,7 @@ module.exports = async function handler(req, res) {
   if (d.customer_type && !WHO.includes(d.customer_type)) d.customer_type = 'Other';
 
   const p = priceFor(d.service, d.property_type);
-  const priceText = `${d.service === 'Both' ? '' : 'from '}£${p} + VAT`;
+  const priceText = `${d.service === 'Both' ? '' : 'from '}£${p}`;
   const serviceText = d.service === 'Legionella' ? SERVICES.Legionella : `${SERVICES[d.service]}, ${d.property_type.toLowerCase()}`;
 
   const apiKey = process.env.RESEND_API_KEY;

@@ -17,7 +17,7 @@ CHECKED = '18 November 2026'
 # Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
 # Add each URL once it exists; they are published in the Organization structured data as sameAs.
 SAME_AS = []
-V = '8'  # bump to refresh cached CSS and JS
+V = '9'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
           ('House EPC', 'from £85'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
@@ -104,7 +104,7 @@ def org_ld():
         'telephone': '+44 7483 881889',
         'address': {'@type': 'PostalAddress', 'streetAddress': '272 Bath Street', 'addressLocality': 'Glasgow', 'postalCode': 'G2 4JR',
                     'addressRegion': 'Scotland', 'addressCountry': 'GB'},
-        'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'}, 'priceRange': 'From £65 + VAT', 'currenciesAccepted': 'GBP',
+        'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'}, 'priceRange': 'From £65', 'currenciesAccepted': 'GBP',
         'parentOrganization': {'@type': 'Organization', 'name': 'Scottish Energy Services', 'url': 'https://www.scottishenergyservices.co.uk/'},
         'knowsAbout': ['Domestic Energy Performance Certificates', 'Scottish EPC Register', 'RdSAP', 'Legionella risk assessment',
                        'Repairing Standard', 'EPC reform in Scotland 2028'],
@@ -189,7 +189,7 @@ def header(current=''):
 
 
 def cta_band(title='Get a price for your property',
-             text='EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120, all plus VAT. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.'):
+             text='EPCs from £70 for a flat and £85 for a house, legionella from £65, or both together for £120. All lodgement fees included. Anywhere in Scotland: tell us the postcode and we will confirm the price and a time that suits.'):
     return f'''<section class="cta-band" aria-label="Get a price">
   <div class="wrap">
     <div><h2>{title}</h2><p>{text}</p></div>
@@ -266,7 +266,7 @@ def quote_box(title='Prices'):
     rows = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in PRICES)
     return f'''<div class="quote-box">
   <h2>{title}</h2>
-  <p class="vat">Starting prices, excluding VAT</p>
+  <p class="vat">Starting prices, lodgement fees included</p>
   <dl>{rows}</dl>
   <a class="btn btn-primary" href="/contact/">Get a price</a>
   <a class="phone" href="{TEL}">or call {PHONE}</a>
@@ -388,8 +388,8 @@ def calc_fields(restore=False):
 
 
 def calc_total():
-    return ('<div class="calc-total" aria-live="polite"><span class="ct-label">Your price, excluding VAT</span>'
-            '<b class="ct-val">from £70</b><span class="ct-detail">Flat EPC, plus VAT</span></div>')
+    return ('<div class="calc-total" aria-live="polite"><span class="ct-label">Your price, lodgement fee included</span>'
+            '<b class="ct-val">from £70</b><span class="ct-detail">Flat EPC</span></div>')
 
 
 def calc(button='Book at this price'):

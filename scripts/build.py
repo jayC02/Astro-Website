@@ -65,17 +65,17 @@ LEG_OFFERS = [('Legionella risk assessment', 65), ('EPC and legionella risk asse
 
 
 def service_ld(path, name, desc, offers):
-    """A Service with its starting prices (excluding VAT), so search engines and AI tools can quote them."""
+    """A Service with its starting prices (lodgement fees included), so search engines and AI tools can quote them."""
     return {'@type': 'Service', '@id': SITE + '/' + path + '/#service', 'name': name, 'serviceType': name, 'description': desc,
             'provider': {'@id': SITE + '/#organization'}, 'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'},
             'offers': [{'@type': 'Offer', 'name': n, 'url': SITE + '/prices/', 'priceCurrency': 'GBP',
-                        'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': v, 'priceCurrency': 'GBP', 'valueAddedTaxIncluded': False}}
+                        'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': v, 'priceCurrency': 'GBP'}}
                        for n, v in offers]}
 
 
 # =========================================================== Home
 HOME_FAQ = [
-    ('How much does an EPC cost?', 'Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices are plus VAT, and we confirm yours before booking.'),
+    ('How much does an EPC cost?', 'Our domestic EPCs start from £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. A legionella risk assessment starts from £65, and both together are £120. All prices are, and we confirm yours before booking.'),
     ('Do you cover my area?', 'We cover the whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. Tell us the postcode and we will confirm the price and a date.'),
     ('How long does an EPC last in Scotland?', 'A current Scottish EPC is valid for 10 years. From 30 April 2028 new-style EPCs will be valid for five years. Existing EPCs can still be used during a one-year transition to 30 April 2029, with some limits.'),
     ('Do I need an EPC to rent out a property in Scotland?', 'Yes. You need a valid EPC before the property is advertised, the rating must appear in adverts, and you must give a copy to the tenant. In Scotland the EPC must also be fixed somewhere in the property, such as the meter cupboard or beside the boiler. Councils can issue a £500 penalty for a home without one.'),
@@ -101,7 +101,7 @@ def home():
         ('landlords', 'key', 'Landlords', 'Private lets and HMOs', 'For landlords',
          ['An EPC before you advertise and a legionella assessment before the tenancy starts, booked together and sent to you in one email.',
           'Every private let must meet the Repairing Standard, which includes the legionella duty, and in Scotland the EPC has to be fixed somewhere in the property.'],
-         [('EPC needed', 'Yes, before advertising'), ('Legionella assessment', 'Yes, before the first let'), ('Renewal', 'EPC 10 years, legionella 2'), ('Both, one visit', '£120 + VAT')],
+         [('EPC needed', 'Yes, before advertising'), ('Legionella assessment', 'Yes, before the first let'), ('Renewal', 'EPC 10 years, legionella 2'), ('Both, one visit', '£120')],
          [('Book both', '/contact/', 'btn-primary'), ('Landlord checklist', '/landlords/', 'btn-outline')]),
         ('agents', 'users', 'Letting agents', 'Several properties at once', 'For letting agents',
          ['We arrange access with your office or the tenant and send paperwork straight to you.',
@@ -111,12 +111,12 @@ def home():
         ('sellers', 'sign', 'Selling a home', 'Home Report or EPC only', 'For sellers',
          ['Most sales in Scotland need a Home Report, which includes the EPC. If your sale does not, or you only need the EPC, we can help.',
           'The EPC rating must appear in any advert for the sale, including online listings.'],
-         [('EPC needed', 'Yes, before marketing'), ('Home Report', 'Usually includes the EPC'), ('Rating in adverts', 'Required'), ('Price', 'From £70 + VAT')],
+         [('EPC needed', 'Yes, before marketing'), ('Home Report', 'Usually includes the EPC'), ('Rating in adverts', 'Required'), ('Price', 'From £70')],
          [('Get a price', '/contact/', 'btn-primary'), ('About domestic EPCs', '/domestic-epc/', 'btn-outline')]),
         ('owners', 'home', 'Homeowners', 'Improving, funding, 2028', 'For homeowners',
          ['Find out your rating before you improve, apply for funding or plan for the changes to EPCs in 2028.',
           'Your recommendations report lists the improvements that would raise the rating, with an idea of cost and how much each could help.'],
-         [('Recommendations', 'Included'), ('Bring', 'Insulation paperwork'), ('From 2028', 'Three ratings, 5 years'), ('Price', 'From £70 + VAT')],
+         [('Recommendations', 'Included'), ('Bring', 'Insulation paperwork'), ('From 2028', 'Three ratings, 5 years'), ('Price', 'From £70')],
          [('Get a price', '/contact/', 'btn-primary'), ('EPC changes in 2028', '/epc-changes-2028/', 'btn-outline')]),
     ]
     tab_html, panel_html = '', ''
@@ -142,7 +142,7 @@ def home():
             <div><dt>Legionella</dt><dd><small>from </small>£65</dd></div>
             <div><dt>Both, one visit</dt><dd>£120</dd></div>
           </dl>
-          <p class="vat-note">All prices plus VAT. Lodged on the Scottish EPC Register.</p>
+          <p class="vat-note">Lodgement fee included. Lodged on the Scottish EPC Register.</p>
         </div>
         <div class="hero-fade">
           <div class="assessor-chip">
@@ -157,7 +157,7 @@ def home():
       <div class="stat"><b data-count="24" data-suffix=" hrs">24 hrs</b><span>to lodge your EPC on the register, normally, after the visit</span></div>
       <div class="stat"><b data-count="10" data-suffix=" yrs">10 yrs</b><span>a current Scottish EPC stays valid</span></div>
       <div class="stat"><b data-count="2" data-suffix=" yrs">2 yrs</b><span>maximum between legionella risk assessment reviews</span></div>
-      <div class="stat"><b data-count="120" data-prefix="£">£120</b><span>for both checks at one visit, plus VAT</span></div>
+      <div class="stat"><b data-count="120" data-prefix="£">£120</b><span>for both checks at one visit</span></div>
     </div>
   </div>
 </section>
@@ -174,18 +174,18 @@ def home():
         <div class="svc-top">{ico('bands')}<h3>Domestic EPC</h3></div>
         <p>An Energy Performance Certificate rates a home from A to G and lists the improvements that would raise it. You need one before a home is marketed for sale or let, and it currently lasts 10 years.</p>
         {ticks(['Survey by an accredited domestic energy assessor', 'Lodged on the Scottish EPC Register, so buyers, tenants and agents can find it', 'Recommendations report with typical costs and savings', 'Advice on where to fix it in the property, as Scottish rules require'])}
-        <div class="svc-foot"><span class="from">from £70<small>flats, from £85 houses, plus VAT</small></span><a class="btn btn-outline btn-sm" href="/domestic-epc/">About domestic EPCs</a></div>
+        <div class="svc-foot"><span class="from">from £70<small>flats, from £85 houses</small></span><a class="btn btn-outline btn-sm" href="/domestic-epc/">About domestic EPCs</a></div>
       </div>
       <div class="svc water" data-reveal style="--rd:.1s">
         <svg class="svc-drop" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8s6.5 7 6.5 11.4a6.5 6.5 0 0 1-13 0C5.5 9.8 12 2.8 12 2.8z"/></svg>
         <div class="svc-top">{ico('drop')}<h3>Legionella risk assessment</h3></div>
         <p>Scottish landlords must have the hot and cold water system assessed before a property is first let, then reviewed at least every two years.</p>
         {ticks(['Temperatures measured at the taps, cylinder and tank', 'Tank, shower, dead legs and little-used outlets checked', 'Written assessment with a clear, short action list', 'Plain-English guidance you can hand to tenants'])}
-        <div class="svc-foot"><span class="from">from £65<small>per property, plus VAT</small></span><a class="btn btn-outline btn-sm" href="/legionella-risk-assessment/">About legionella assessments</a></div>
+        <div class="svc-foot"><span class="from">from £65<small>per property</small></span><a class="btn btn-outline btn-sm" href="/legionella-risk-assessment/">About legionella assessments</a></div>
       </div>
     </div>
     <div class="bundle" data-reveal>
-      <div><h3>Both in one visit for £120 + VAT</h3><p>An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once.</p></div>
+      <div><h3>Both in one visit for £120</h3><p>An EPC and a legionella risk assessment at the same appointment, so your tenant or agent only has to give access once.</p></div>
       <a class="btn btn-primary" href="/contact/">Book both</a>
     </div>
   </div>
@@ -343,7 +343,7 @@ def home():
   </div></div>
 </section>
 ''' + cta_band()
-    desc = 'Domestic EPCs from £70 and legionella risk assessments from £65 anywhere in Scotland, or both in one visit for £120, plus VAT. EPCs normally lodged within 24 hours.'
+    desc = 'Domestic EPCs from £70 and legionella risk assessments from £65 anywhere in Scotland, or both in one visit for £120. EPCs normally lodged within 24 hours.'
     write('', 'EPC & Legionella Risk Assessments Across Scotland | Scotland EPC', desc, body,
           ld=[webpage('', 'EPC and legionella risk assessments across Scotland', desc), faq_ld(HOME_FAQ, '')],
           og_title='Scotland EPC: domestic EPCs and legionella risk assessments')
@@ -361,12 +361,12 @@ EPC_FAQ = [
 def price_table():
     rows = [('Flat', '£70'), ('Maisonette', '£75'), ('Bungalow', '£80'), ('House', '£85')]
     body = ''.join(f'<tr><th scope="row">{a}</th><td>from {b}</td><td>£120</td></tr>' for a, b in rows)
-    return ('<div class="table-wrap"><table><caption class="sr-only">Starting prices, excluding VAT</caption><thead><tr><th scope="col">Property</th>'
+    return ('<div class="table-wrap"><table><caption class="sr-only">Starting prices, lodgement fees included</caption><thead><tr><th scope="col">Property</th>'
             f'<th scope="col">EPC</th><th scope="col">EPC and legionella</th></tr></thead><tbody>{body}</tbody></table></div>')
 
 
 def domestic():
-    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>You need a valid EPC before you advertise a home for sale or let in Scotland. It rates the home from A to G, currently lasts 10 years, and must be fixed somewhere in the property. Ours start from £70 + VAT and are normally lodged within 24 hours of the visit.</p></div>
+    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>You need a valid EPC before you advertise a home for sale or let in Scotland. It rates the home from A to G, currently lasts 10 years, and must be fixed somewhere in the property. Ours start from £70 and are normally lodged within 24 hours of the visit.</p></div>
 <h2>What an EPC shows</h2>
 <p>A domestic EPC rates a home's energy efficiency on a scale from A, the most efficient, to G, the least. The band comes from a score between 1 and 100, worked out from the size of the home, how it is built and insulated, how it is heated and how hot water is provided. The certificate also gives an environmental impact rating based on carbon dioxide emissions, estimated energy costs and a potential rating if the recommended improvements were made.</p>
 {band_table()}
@@ -399,14 +399,14 @@ def domestic():
 <p>The quickest wins in a Scottish home are usually loft insulation, filling empty cavity walls, upgrading an old boiler, adding heating controls and low-energy lighting. Older sandstone tenements are harder to improve because the walls are solid and many sit in conservation areas. Your recommendations report lists the changes that apply to your home.</p>
 <h2>EPC prices</h2>
 {price_table()}
-<p>All prices are plus VAT. We cover the whole of Scotland and confirm your price before booking. See <a href="/prices/">all prices</a>.</p>
+<p>All lodgement fees are included. We cover the whole of Scotland and confirm your price before booking. See <a href="/prices/">all prices</a>.</p>
 <h2>Domestic EPC questions</h2>
 {faq_list(EPC_FAQ)}
 {written_by()}'''
-    desc = 'Domestic EPCs anywhere in Scotland from £70 + VAT. What an EPC shows, when you need one, how long it lasts and what happens on the survey.'
+    desc = 'Domestic EPCs anywhere in Scotland from £70. What an EPC shows, when you need one, how long it lasts and what happens on the survey.'
     crumbs = [('Domestic EPC', '/domestic-epc/')]
     body = page_head(crumbs, 'Domestic EPCs in Scotland', 'An Energy Performance Certificate shows how efficient a home is and what would improve it. Here is what it covers, when Scottish law requires one, and what happens when we visit.', 'bands') + article(prose) + cta_band()
-    write('domestic-epc', 'Domestic EPC Scotland | From £70 + VAT | Scotland EPC', desc, body, 'domestic-epc',
+    write('domestic-epc', 'Domestic EPC Scotland | From £70 | Scotland EPC', desc, body, 'domestic-epc',
           ld=[webpage('domestic-epc', 'Domestic EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(EPC_FAQ, 'domestic-epc'),
               service_ld('domestic-epc', 'Domestic Energy Performance Certificate', desc, EPC_OFFERS)])
 
@@ -421,7 +421,7 @@ LEG_FAQ = [
 
 
 def legionella():
-    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>Every private let in Scotland needs its water system assessed for legionella before the first tenancy, then reviewed at least every two years. There is no "legionella certificate": what you need is a written risk assessment. Ours start from £65 + VAT, or £120 with an EPC at the same visit.</p></div>
+    prose = f'''<div class="answer-box"><h2 data-notoc>In short</h2><p>Every private let in Scotland needs its water system assessed for legionella before the first tenancy, then reviewed at least every two years. There is no "legionella certificate": what you need is a written risk assessment. Ours start from £65, or £120 with an EPC at the same visit.</p></div>
 <h2>What the law requires in Scotland</h2>
 <p>Landlords have a duty under health and safety law to assess and control the risk of tenants being exposed to legionella. In Scotland this is spelled out in the Scottish Government's statutory guidance on the Repairing Standard, which private landlords must have regard to. It says:</p>
 <ul>
@@ -459,22 +459,22 @@ def legionella():
 <li>{ico('pipe')}<h3>Remove dead legs</h3><p>Have redundant pipework removed when other plumbing work is being done.</p></li>
 </ul>
 <h2>Price</h2>
-<div class="statrow"><div><b>£65</b><span>per property, plus VAT</span></div><div><b>£120</b><span>with an EPC at the same visit, plus VAT</span></div><div><b>Quoted</b><span>HMOs and blocks with shared tanks</span></div></div>
+<div class="statrow"><div><b>£65</b><span>per property</span></div><div><b>£120</b><span>with an EPC at the same visit</span></div><div><b>Quoted</b><span>HMOs and blocks with shared tanks</span></div></div>
 <p>Larger shared systems, such as in HMOs or blocks with communal tanks, are quoted individually. <a href="/contact/">Get a price</a>.</p>
 <h2>Legionella questions</h2>
 {faq_list(LEG_FAQ)}
 {written_by()}'''
-    desc = 'Legionella risk assessments for Scottish landlords from £65 + VAT, or £120 with an EPC. Before the first let, reviewed at least every two years.'
+    desc = 'Legionella risk assessments for Scottish landlords from £65, or £120 with an EPC. Before the first let, reviewed at least every two years.'
     crumbs = [('Legionella risk assessment', '/legionella-risk-assessment/')]
     body = page_head(crumbs, 'Legionella risk assessments for Scottish landlords', 'Every private let in Scotland needs its water system assessed for legionella before the first tenancy, and reviewed at least every two years. We do it in one short visit and send you a clear written assessment.', 'drop', icon_cls='ph-icon-water') + article(prose) + cta_band()
-    write('legionella-risk-assessment', 'Legionella Risk Assessment Scotland | From £65 + VAT | Scotland EPC', desc, body, 'legionella-risk-assessment',
+    write('legionella-risk-assessment', 'Legionella Risk Assessment Scotland | From £65 | Scotland EPC', desc, body, 'legionella-risk-assessment',
           ld=[webpage('legionella-risk-assessment', 'Legionella risk assessments for Scottish landlords', desc), crumbs_ld(crumbs), faq_ld(LEG_FAQ, 'legionella-risk-assessment'),
               service_ld('legionella-risk-assessment', 'Legionella risk assessment', desc, LEG_OFFERS)])
 
 
 # =========================================================== Prices
 PRICE_FAQ = [
-    ('Is there a cheaper EPC for a studio flat?', 'No. Flat EPCs start from £70 + VAT. The survey still has to cover the heating, hot water, walls, windows and lighting, however small the home.'),
+    ('Is there a cheaper EPC for a studio flat?', 'No. Flat EPCs start from £70. The survey still has to cover the heating, hot water, walls, windows and lighting, however small the home.'),
     ('What counts as a house?', 'Any terraced, semi-detached or detached house over more than one floor. Single-storey homes are priced as bungalows, and flats with their own front door over two floors as maisonettes.'),
     ('Is a large house more expensive?', 'The house price covers typical family homes. If a home is unusually large or complicated, we confirm the price with you before booking.'),
     ('Why is the bundle cheaper?', 'Both checks happen at the same visit, so your tenant only gives access once and we pass the saving on.'),
@@ -485,15 +485,15 @@ def prices():
     rows = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'), ('House EPC', 'from £85'),
             ('Legionella risk assessment', 'from £65'), ('EPC and legionella, one visit', '£120')]
     table = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
-    desc = 'Domestic EPC prices in Scotland: flats from £70, maisonettes £75, bungalows £80, houses £85. Legionella from £65, or both for £120. All plus VAT.'
+    desc = 'Domestic EPC prices in Scotland: flats from £70, maisonettes £75, bungalows £80, houses £85. Legionella from £65, or both for £120. All lodgement fees included.'
     crumbs = [('Prices', '/prices/')]
-    body = page_head(crumbs, 'Prices', 'Clear starting prices by property type, wherever you are in Scotland. All prices exclude VAT, and we confirm yours before booking.', 'pound', meta=False) + f'''
+    body = page_head(crumbs, 'Prices', 'Clear starting prices by property type, wherever you are in Scotland. Lodgement fees are included, and we confirm yours before booking.', 'pound', meta=False) + f'''
 <section class="section">
   <div class="wrap two-col">
     <div data-reveal="left">
       <h2 id="price-list">Price list</h2>
-      <div class="table-wrap"><table><caption class="sr-only">Starting prices, excluding VAT</caption><thead><tr><th scope="col">Service</th><th scope="col">Price, plus VAT</th></tr></thead><tbody>{table}</tbody></table></div>
-      <p>VAT is added to all prices. We cover the whole of Scotland. Tell us the postcode and we confirm the final price before booking, so there are no surprises on the day.</p>
+      <div class="table-wrap"><table><caption class="sr-only">Starting prices, lodgement fees included</caption><thead><tr><th scope="col">Service</th><th scope="col">Price</th></tr></thead><tbody>{table}</tbody></table></div>
+      <p>Every EPC price includes the Scottish EPC Register lodgement fee. We cover the whole of Scotland. Tell us the postcode and we confirm the final price before booking, so there are no surprises on the day.</p>
       <h2 id="what-every-price-includes" style="margin-top:2.5rem">What every price includes</h2>
       {ticks(['The visit by an accredited assessor, at a time that suits you or your tenant', 'EPC lodged on the Scottish EPC Register, normally within 24 hours', 'EPC certificate and recommendations report by email', 'Written legionella risk assessment with temperatures, findings and actions, if booked', 'A call or email if you have questions about the results'])}
     </div>
@@ -519,9 +519,9 @@ def prices():
   </div>
 </section>
 ''' + cta_band()
-    write('prices', 'EPC Prices Scotland | Flats from £70 + VAT | Scotland EPC', desc, body, 'prices',
+    write('prices', 'EPC Prices Scotland | Flats from £70 | Scotland EPC', desc, body, 'prices',
           ld=[webpage('prices', 'Prices', desc), crumbs_ld(crumbs), faq_ld(PRICE_FAQ, 'prices'),
-             {'@type': 'OfferCatalog', '@id': SITE + '/prices/#catalog', 'name': 'Scotland EPC prices, excluding VAT',
+             {'@type': 'OfferCatalog', '@id': SITE + '/prices/#catalog', 'name': 'Scotland EPC prices, lodgement fees included',
               'itemListElement': [{'@id': SITE + '/domestic-epc/#service'}, {'@id': SITE + '/legionella-risk-assessment/#service'}]}])
 
 
@@ -579,8 +579,8 @@ def contact():
 # =========================================================== Landlords
 CHECKLIST = [
     ('Landlord registration', 'Register with the council for the area the property is in before you let it. Registration lasts three years.', None),
-    ('Energy Performance Certificate', 'A valid EPC before you advertise, with the rating in the advert and a copy fixed in the property. Valid for 10 years.', ('We do this, from £70 + VAT', '/domestic-epc/')),
-    ('Legionella risk assessment', 'Before the first let, reviewed at least every two years under the Repairing Standard guidance.', ('We do this, from £65 + VAT', '/legionella-risk-assessment/')),
+    ('Energy Performance Certificate', 'A valid EPC before you advertise, with the rating in the advert and a copy fixed in the property. Valid for 10 years.', ('We do this, from £70', '/domestic-epc/')),
+    ('Legionella risk assessment', 'Before the first let, reviewed at least every two years under the Repairing Standard guidance.', ('We do this, from £65', '/legionella-risk-assessment/')),
     ('Gas safety check', 'Every 12 months by a Gas Safe registered engineer, with a copy of the record for the tenant.', None),
     ('Electrical Installation Condition Report and PAT', 'An EICR at least every five years, and portable appliance tests on any appliances you provide.', None),
     ('Smoke, heat and carbon monoxide alarms', 'Interlinked smoke alarms in the living room and every hall and landing, a heat alarm in the kitchen, and a carbon monoxide alarm wherever there is a fuel-burning appliance or flue.', None),
@@ -604,7 +604,7 @@ def landlords():
 <h2>The Repairing Standard</h2>
 <p>Every privately let home in Scotland must meet the Repairing Standard at the start of a tenancy and throughout it. The Scottish Government's statutory guidance, updated from 1 March 2024, sets out what landlords should do for each part of it, including water safety, electrical safety, heating and alarms. Tenants can apply to the First-tier Tribunal if they think a home falls short.</p>
 <h2>Book the EPC and legionella together</h2>
-<div class="bundle"><div><h3>Both in one visit for £120 + VAT</h3><p>The two checks on this list that need a visit before you advertise. Your tenant or agent only gives access once.</p></div><a class="btn btn-primary" href="/contact/">Book both</a></div>
+<div class="bundle"><div><h3>Both in one visit for £120</h3><p>The two checks on this list that need a visit before you advertise. Your tenant or agent only gives access once.</p></div><a class="btn btn-primary" href="/contact/">Book both</a></div>
 <h2>Renewal dates at a glance</h2>
 <div class="table-wrap"><table><thead><tr><th scope="col">Check</th><th scope="col">How often</th></tr></thead><tbody>
 <tr><th scope="row">EPC</th><td>Every 10 years, or five years for new-style EPCs from 30 April 2028</td></tr>
@@ -791,9 +791,9 @@ def improve():
 # =========================================================== FAQ
 FAQ_GROUPS = [
     ('Prices and booking', [
-        ('How much does an EPC cost?', 'From £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house, plus VAT. We confirm your price before booking.'),
-        ('How much is a legionella risk assessment?', 'From £65 per property, or £120 together with an EPC at the same visit, plus VAT. HMOs and properties with shared tanks are quoted individually.'),
-        ('Do your prices include VAT?', 'No. All our prices are shown excluding VAT, which is added at the current rate.'),
+        ('How much does an EPC cost?', 'From £70 for a flat, £75 for a maisonette, £80 for a bungalow and £85 for a house. We confirm your price before booking.'),
+        ('How much is a legionella risk assessment?', 'From £65 per property, or £120 together with an EPC at the same visit. HMOs and properties with shared tanks are quoted individually.'),
+        ('Are there any extra fees?', 'No. Every EPC price includes the Scottish EPC Register lodgement fee, and we confirm your price before booking.'),
         ('Which areas do you cover?', 'The whole of Scotland, from Glasgow and Edinburgh to Aberdeen, Dundee, Inverness, the Borders and the islands. See <a href="/areas/">areas we cover</a>.'),
         ('How soon can you come out?', 'Tell us your deadline when you get in touch. We reply to quote requests the same working day where we can and will offer the earliest time that suits you or your tenant.'),
         ('How quickly will I get the EPC?', 'We normally lodge the EPC on the Scottish EPC Register and email it to you within 24 hours of the visit.'),
@@ -847,7 +847,7 @@ def about():
 <h2>How we work</h2>
 <ul class="features">
 <li>{ico('shield')}<h3>Accredited assessors</h3><p>Every EPC is produced by an accredited domestic energy assessor and lodged on the Scottish EPC Register.</p></li>
-<li>{ico('pound')}<h3>Clear prices</h3><p>Starting prices by property type, plus VAT, confirmed before you book.</p></li>
+<li>{ico('pound')}<h3>Clear prices</h3><p>Starting prices by property type, confirmed before you book.</p></li>
 <li>{ico('key')}<h3>One visit for both</h3><p>EPC and legionella risk assessment together, so your tenant or agent only gives access once.</p></li>
 <li>{ico('clock')}<h3>Quick paperwork</h3><p>EPCs are normally lodged within 24 hours of the visit.</p></li>
 <li>{ico('pin')}<h3>All of Scotland</h3><p>Based in Glasgow, covering the whole country.</p></li>

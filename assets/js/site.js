@@ -188,7 +188,7 @@
     render();
   });
 
-  /* Price calculator. Prices exclude VAT and match /api/quote.js */
+  /* Price calculator. Prices include lodgement fees and match /api/quote.js */
   var PRICES = { Flat: 70, Maisonette: 75, Bungalow: 80, House: 85 }, LEG = 65, BOTH = 120;
   var calcPrice = function (svc, type) {
     if (svc === 'Both') return { amount: BOTH, label: 'EPC and legionella, one visit', from: false, save: PRICES[type] + LEG - BOTH };
@@ -221,8 +221,8 @@
         requestAnimationFrame(step);
       } else { out.textContent = txt; }
       shown = p.amount;
-      detail.innerHTML = p.label + ', plus VAT' + (p.save > 0 ? ' <span class="ct-save">Save £' + p.save + '</span>' : '');
-      if (estimate) estimate.value = txt + ' + VAT';
+      detail.innerHTML = p.label + (p.save > 0 ? ' <span class="ct-save">Save £' + p.save + '</span>' : '');
+      if (estimate) estimate.value = txt;
       try { sessionStorage.setItem(STORE, JSON.stringify({ service: svc, type: type })); } catch (e) { /* storage blocked */ }
     };
     $$('input[type="radio"]', c).forEach(function (r) { r.addEventListener('change', render); });

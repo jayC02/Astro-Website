@@ -494,7 +494,7 @@ URL: https://www.scotlandepc.com/domestic-epc/
 
 An Energy Performance Certificate shows how efficient a home is and what would improve it. Here is what it covers, when Scottish law requires one, and what happens when we visit.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## In short
 
@@ -676,7 +676,7 @@ URL: https://www.scotlandepc.com/commercial-epc/
 
 A non-domestic EPC is needed when a shop, office or other business premises is sold, let to a new tenant or completed. Here is what it covers, what Scottish law requires, and what happens when we visit.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## In short
 
@@ -816,7 +816,7 @@ URL: https://www.scotlandepc.com/legionella-risk-assessment/
 
 Every private let in Scotland needs its water system assessed for legionella before the first tenancy, and reviewed at least every two years. We do it in one short visit and send you a clear written assessment.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## In short
 
@@ -1101,7 +1101,7 @@ URL: https://www.scotlandepc.com/landlords/
 
 The certificates and checks a private let in Scotland needs before a tenant moves in, and how often each one is renewed. Tick them off as you go.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 **0 of 10 done**
 
@@ -1154,7 +1154,7 @@ URL: https://www.scotlandepc.com/epc-changes-2028/
 
 Scotland is replacing the EPC with a new certificate that has three headline ratings and lasts five years. The start date has moved to 30 April 2028. Here is what changes, what stays the same, and what to do now.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## The short version
 
@@ -1295,7 +1295,7 @@ URL: https://www.scotlandepc.com/find-an-epc/
 
 Every Scottish EPC is lodged on the Scottish EPC Register. Here is how to find one, check it is still valid, and what to do if there is none.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## In short
 
@@ -1388,7 +1388,7 @@ URL: https://www.scotlandepc.com/improve-epc-rating/
 
 Which upgrades move a Scottish EPC the most, what works in tenements and older homes, and how to make sure the assessor records every improvement.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## In short
 
@@ -1719,7 +1719,7 @@ URL: https://www.scotlandepc.com/epc-glasgow/
 
 Domestic EPCs across every Glasgow postcode, from city-centre flats to Southside tenements and suburban houses, with your EPC normally lodged within 24 hours.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Glasgow
 
@@ -1769,7 +1769,7 @@ URL: https://www.scotlandepc.com/epc-edinburgh/
 
 Domestic EPCs across Edinburgh, from New Town and Marchmont flats to Leith, Portobello and the suburbs.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Edinburgh
 
@@ -1817,7 +1817,7 @@ URL: https://www.scotlandepc.com/epc-bearsden/
 
 Domestic EPCs for Bearsden and Milngavie homes, from sandstone villas to interwar bungalows and family houses.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Bearsden
 
@@ -1864,7 +1864,7 @@ URL: https://www.scotlandepc.com/epc-bishopbriggs/
 
 Domestic EPCs for Bishopbriggs, Torrance and Kirkintilloch, from flats to family houses.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Bishopbriggs
 
@@ -1911,7 +1911,7 @@ URL: https://www.scotlandepc.com/epc-east-kilbride/
 
 Domestic EPCs across East Kilbride, Scotland's first new town, from 1950s terraces to newer estates.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in East Kilbride
 
@@ -1958,7 +1958,7 @@ URL: https://www.scotlandepc.com/epc-livingston/
 
 Domestic EPCs across Livingston, Bathgate, Linlithgow and the rest of West Lothian.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Livingston
 
@@ -2005,7 +2005,7 @@ URL: https://www.scotlandepc.com/epc-paisley/
 
 Domestic EPCs in Paisley, Renfrew and Johnstone, from town-centre tenements to newer estates.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Paisley
 
@@ -2053,7 +2053,7 @@ URL: https://www.scotlandepc.com/legionella-risk-assessment-glasgow/
 
 Legionella risk assessments for rented flats and houses across every Glasgow postcode. From £65 per property, or £120 with an EPC at the same visit.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Glasgow water systems
 
@@ -2097,7 +2097,7 @@ URL: https://www.scotlandepc.com/legionella-risk-assessment-edinburgh/
 
 Legionella risk assessments for rented homes and short-term lets across Edinburgh. From £65 per property, or £120 with an EPC.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Short-term lets and HMOs
 
@@ -2138,7 +2138,7 @@ URL: https://www.scotlandepc.com/epc-aberdeen/
 
 Domestic EPCs and legionella risk assessments in Aberdeen, from granite tenements in the city centre to family homes in the suburbs and Aberdeenshire towns.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Aberdeen
 
@@ -2190,7 +2190,7 @@ URL: https://www.scotlandepc.com/epc-dundee/
 
 Domestic EPCs and legionella risk assessments in Dundee, Broughty Ferry and the surrounding towns, from West End tenements to newer homes on the edge of the city.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Dundee
 
@@ -2242,7 +2242,7 @@ URL: https://www.scotlandepc.com/epc-stirling/
 
 Domestic EPCs and legionella risk assessments in Stirling, Bridge of Allan, Dunblane and the wider Forth Valley.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Stirling
 
@@ -2295,7 +2295,7 @@ URL: https://www.scotlandepc.com/epc-hamilton/
 
 Domestic EPCs and legionella risk assessments in Hamilton, Motherwell, Wishaw, Coatbridge, Airdrie and the rest of Lanarkshire.
 
-Updated 3 December 2026 by the Scotland EPC team at Scottish Energy Services
+Updated 8 December 2026 by the Scotland EPC team at Scottish Energy Services
 
 ## Homes in Lanarkshire
 
@@ -2369,9 +2369,9 @@ We share information only where needed to provide the service: with our accredit
 
 Enquiries that do not lead to a booking are deleted within 12 months. Records of completed work are kept for as long as we need them for accounting and accreditation, normally up to six years.
 
-## Cookies and advertising measurement
+## Cookies, analytics and advertising measurement
 
-We advertise on Google Search. Unless you reject it, this website loads Google Ads measurement so we can see which adverts lead to quote requests. Google may set first-party cookies such as _gcl_au and read the ad click identifier in the page address. When a quote request is accepted, we tell Google that a request was made. We never send your name, email address, phone number, postcode or message to Google.
+We advertise on Google Search. Unless you reject it, this website loads Google Ads measurement and Google Analytics so we can see which adverts lead to quote requests and how the site is used. Google may set first-party cookies such as _gcl_au, _ga and _ga_YL8BX0TB0H, and read the ad click identifier in the page address. Google Analytics records the pages viewed, the device type and approximate area, and taps on our phone and email links. Google signals and ad personalisation are switched off. When a quote request is accepted, we tell Google that a request was made. We never send your name, email address, phone number, postcode or message to Google.
 
 You can accept or reject this measurement in the banner, and change your mind at any time with the Cookie settings link at the bottom of every page. If you reject it, Google's code is not loaded and we remember your choice for six months in a small preference cookie and your browser's storage.
 

@@ -17,7 +17,7 @@ CHECKED = '18 November 2026'
 # Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
 # Add each URL once it exists; they are published in the Organization structured data as sameAs.
 SAME_AS = []
-V = '11'  # bump to refresh cached CSS and JS
+V = '12'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
           ('House EPC', 'from £85'), ('Commercial EPC', 'from £170'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
@@ -219,7 +219,7 @@ def footer():
 </footer>
 <section class="cookie-notice" data-cookie-notice aria-label="Cookie preferences" hidden>
   <div class="wrap">
-    <p><strong>Your privacy choices</strong> We use Google Ads measurement to see which adverts lead to quote requests. It never receives the details you type into our forms. <a href="/privacy/#cookies">Privacy notice</a>.</p>
+    <p><strong>Your privacy choices</strong> We use Google Analytics and Google Ads measurement to see how the site is used and which adverts lead to quote requests. Neither receives the details you type into our forms. <a href="/privacy/#cookies">Privacy notice</a>.</p>
     <div class="cookie-actions"><button class="btn btn-outline btn-sm" type="button" data-cookie-choice="none">Reject</button><button class="btn btn-primary btn-sm" type="button" data-cookie-choice="all">Accept</button></div>
   </div>
 </section>

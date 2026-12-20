@@ -17,7 +17,7 @@ CHECKED = '18 November 2026'
 # Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
 # Add each URL once it exists; they are published in the Organization structured data as sameAs.
 SAME_AS = []
-V = '13'  # bump to refresh cached CSS and JS
+V = '14'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
           ('House EPC', 'from £85'), ('Commercial EPC', 'from £170'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
@@ -262,6 +262,19 @@ def page_head(crumbs, h1, lede, icon='bands', meta=True, icon_cls=''):
 '''
 
 
+ACCREDITATIONS = [('accred-elmhurst', 'Elmhurst Energy', 162, 71, 26),
+                  ('accred-elmhurst-quality-promise', 'Elmhurst Energy Quality Promise accredited member', 96, 96, 34),
+                  ('accred-ecmk', 'ECMK accredited member', 257, 96, 30),
+                  ('accred-city-guilds', 'City &amp; Guilds accredited', 124, 96, 34)]
+
+
+def accreditations():
+    """Small accreditation badges on white tiles, for the dark page heads."""
+    items = ''.join(f'<li><img src="/assets/img/{f}.webp" alt="{alt}" width="{round(w * dh / h)}" height="{dh}" style="height:{dh}px" loading="lazy" decoding="async"></li>'
+                    for f, alt, w, h, dh in ACCREDITATIONS)
+    return f'<ul class="accred" aria-label="Accreditations">{items}</ul>'
+
+
 def offer_head(crumbs, h1, lede, points, also=''):
     """Page head for pages people land on from adverts: the price, the buttons and the price checker come first."""
     types = ''.join(f'<label class="chip"><input type="radio" name="property_type" value="{v}"{" checked" if i == 0 else ""}><span>{v}</span></label>'
@@ -291,6 +304,7 @@ def offer_head(crumbs, h1, lede, points, also=''):
         <p><strong>Your assessor</strong><br>Accredited for domestic EPCs and legionella risk assessments, so one visit can cover both.</p>
       </div>
       <p class="page-meta">Updated {UPDATED} by the Scotland EPC team at Scottish Energy Services</p>
+      {accreditations()}
     </div>
   </div>
 </header>

@@ -13,7 +13,7 @@ from pathlib import Path
 
 from parts import (PHONE, TEL, SITE, UPDATED, UPDATED_ISO, TICK, MARK, ico, ticks, head, header, footer, cta_band, page_head, offer_head, article,
                    crumbs_ld, faq_list, faq_ld, faqs_from_html, bands_card, band_table, thermo, calc, calc_fields, calc_total,
-                   explorer, dates_list, report_mock, coverage_map, written_by, quote_box, strip_tags, assessor_photo)
+                   explorer, dates_list, report_mock, coverage_map, written_by, quote_box, strip_tags, assessor_photo, accreditations)
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = Path(__file__).resolve().parent / 'content'
@@ -150,6 +150,7 @@ def home():
             {assessor_photo('eager')}
             <p><strong>Your EPC and legionella assessor</strong><br>Accredited for both EPCs and legionella risk assessments. Book both in one visit.</p>
           </div>
+          {accreditations()}
         </div>
       </div>
       <div class="hero-fade">{explorer('epc')}</div>

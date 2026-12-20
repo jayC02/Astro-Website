@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKIP = {'script', 'style', 'svg', 'button', 'form', 'select', 'input', 'textarea', 'label', 'noscript', 'template'}
 SKIP_CLASSES = {'toc', 'aside', 'crumbs', 'cta-band', 'mobile-bar', 'cookie-notice', 'ph-art', 'calc', 'calc-card', 'price-card',
-                'explorer', 'thermo', 'map', 'coverage-map', 'sr-only', 'actions'}
+                'explorer', 'thermo', 'map', 'coverage-map', 'sr-only', 'actions', 'accred'}
 VOID = {'br', 'img', 'hr', 'meta', 'link', 'input', 'source', 'wbr'}
 
 

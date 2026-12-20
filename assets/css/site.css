@@ -1128,3 +1128,8 @@ html, body { overflow-x: clip; }
   .offer-head .oh-copy .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
   .offer-head .oh-copy .actions .btn { padding: .9rem .4rem; font-size: .95rem; white-space: nowrap; }
 }
+
+/* Accreditation badges: small logos on white tiles so they read on the dark page heads. */
+.accred { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.1rem 0 0; padding: 0; }
+.accred li { display: flex; align-items: center; height: 2.9rem; margin: 0; padding: 0 .5rem; background: #fff; border-radius: var(--radius); }
+.accred img { display: block; width: auto; max-width: none; }

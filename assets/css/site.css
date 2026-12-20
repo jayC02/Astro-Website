@@ -1098,3 +1098,33 @@ html, body { overflow-x: clip; }
 .hero-com strong { color: #fff; }
 .hero-com .ico:last-child { width: 1.1rem; height: 1.1rem; margin-left: auto; color: #fff; transition: transform .2s; }
 .hero-com:hover .ico:last-child { transform: translateX(3px); }
+
+/* Offer head: the page head for pages people land on from adverts. Price, buttons and price checker come first. */
+.offer-head .oh-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); grid-template-areas: "copy card" "proof card"; column-gap: clamp(2rem, 1rem + 4vw, 4.5rem); align-items: start; }
+.oh-copy { grid-area: copy; }
+.oh-proof { grid-area: proof; }
+.oh-card { grid-area: card; align-self: center; color: var(--ink); }
+.offer-head h1 { max-width: 15ch; margin-bottom: .45em; }
+.offer-head h1 em { font-style: normal; color: var(--hi); white-space: nowrap; }
+.offer-head .oh-copy .actions { margin-top: 1.4rem; }
+.offer-head .oh-copy .btn-outline { border-color: rgba(255,255,255,.8); color: #fff; }
+.offer-head .oh-copy .btn-outline:hover { background: #fff; color: var(--ink); }
+.oh-points { margin: 1.75rem 0 0; color: #c3d2d1; font-size: .97rem; }
+.oh-points li { margin-bottom: .5em; }
+.oh-points .tick { color: var(--hi); }
+.offer-head .assessor-chip { margin-top: 1.5rem; padding-top: 1.25rem; border-top-color: rgba(255,255,255,.14); }
+.offer-head .assessor-chip p { color: #c3d2d1; }
+.offer-head .assessor-chip strong { color: #fff; }
+.oh-card h2 { color: var(--ink); margin-bottom: .9rem; }
+.oh-card .calc .actions .btn { width: 100%; }
+.oh-also { margin: 1rem 0 0; font-size: .9rem; line-height: 1.45; color: var(--ink-2); }
+@media (max-width: 980px) {
+  .offer-head .oh-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "card" "proof"; row-gap: 1.6rem; }
+  .offer-head h1 { max-width: 18ch; }
+  .oh-points { margin-top: 0; }
+}
+@media (max-width: 520px) {
+  .offer-head .lede { font-size: 1.08rem; }
+  .offer-head .oh-copy .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .offer-head .oh-copy .actions .btn { padding: .9rem .4rem; font-size: .95rem; white-space: nowrap; }
+}

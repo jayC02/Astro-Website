@@ -17,7 +17,7 @@ CHECKED = '18 November 2026'
 # Profiles that describe this business elsewhere (Google Business Profile, Companies House, LinkedIn).
 # Add each URL once it exists; they are published in the Organization structured data as sameAs.
 SAME_AS = []
-V = '12'  # bump to refresh cached CSS and JS
+V = '13'  # bump to refresh cached CSS and JS
 
 PRICES = [('Flat EPC', 'from £70'), ('Maisonette EPC', 'from £75'), ('Bungalow EPC', 'from £80'),
           ('House EPC', 'from £85'), ('Commercial EPC', 'from £170'), ('Legionella risk assessment', 'from £65'), ('EPC and legionella together', '£120')]
@@ -257,6 +257,41 @@ def page_head(crumbs, h1, lede, icon='bands', meta=True, icon_cls=''):
       {m}
     </div>
     <div class="ph-art" aria-hidden="true">{ico(icon, 'ph-ico ' + icon_cls)}</div>
+  </div>
+</header>
+'''
+
+
+def offer_head(crumbs, h1, lede, points, also=''):
+    """Page head for pages people land on from adverts: the price, the buttons and the price checker come first."""
+    types = ''.join(f'<label class="chip"><input type="radio" name="property_type" value="{v}"{" checked" if i == 0 else ""}><span>{v}</span></label>'
+                    for i, v in enumerate(['Flat', 'Maisonette', 'Bungalow', 'House']))
+    also_html = f'<p class="oh-also">{also}</p>' if also else ''
+    return f'''<header class="page-head offer-head">
+  <div class="wrap oh-grid">
+    <div class="oh-copy">
+      {crumbs_html(crumbs)}
+      <h1>{h1}</h1>
+      <p class="lede">{lede}</p>
+      <div class="actions"><a class="btn btn-primary" href="/contact/">Get a price</a><a class="btn btn-outline" href="{TEL}">Call {PHONE}</a></div>
+    </div>
+    <div class="calc-card oh-card">
+      <h2>Check your price</h2>
+      <div class="calc" data-calc>
+        <fieldset class="chips calc-type"><legend>Property type</legend><div>{types}</div></fieldset>
+        {calc_total()}
+        <div class="actions"><a class="btn btn-primary" href="/contact/">Book at this price</a></div>
+      </div>
+      {also_html}
+    </div>
+    <div class="oh-proof">
+      {ticks(points, 'ticks oh-points')}
+      <div class="assessor-chip">
+        {assessor_photo('eager')}
+        <p><strong>Your assessor</strong><br>Accredited for domestic EPCs and legionella risk assessments, so one visit can cover both.</p>
+      </div>
+      <p class="page-meta">Updated {UPDATED} by the Scotland EPC team at Scottish Energy Services</p>
+    </div>
   </div>
 </header>
 '''

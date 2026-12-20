@@ -11,7 +11,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-from parts import (PHONE, TEL, SITE, UPDATED, UPDATED_ISO, TICK, MARK, ico, ticks, head, header, footer, cta_band, page_head, article,
+from parts import (PHONE, TEL, SITE, UPDATED, UPDATED_ISO, TICK, MARK, ico, ticks, head, header, footer, cta_band, page_head, offer_head, article,
                    crumbs_ld, faq_list, faq_ld, faqs_from_html, bands_card, band_table, thermo, calc, calc_fields, calc_total,
                    explorer, dates_list, report_mock, coverage_map, written_by, quote_box, strip_tags, assessor_photo)
 
@@ -429,7 +429,11 @@ def domestic():
 {written_by()}'''
     desc = 'Domestic EPCs anywhere in Scotland from £70. What an EPC shows, when you need one, how long it lasts and what happens on the survey.'
     crumbs = [('Domestic EPC', '/domestic-epc/')]
-    body = page_head(crumbs, 'Domestic EPCs in Scotland', 'An Energy Performance Certificate shows how efficient a home is and what would improve it. Here is what it covers, when Scottish law requires one, and what happens when we visit.', 'bands') + article(prose) + cta_band()
+    body = offer_head(
+        crumbs, 'Domestic EPCs in Scotland <em>from £70</em>',
+        'For landlords, sellers and homeowners. An accredited assessor visits, most visits take under an hour, and your EPC is normally lodged on the Scottish EPC Register within 24 hours.',
+        ['Lodgement fee included in every price', 'Your price confirmed before you book', 'A reply the same working day where we can', 'Glasgow, Edinburgh and the whole of Scotland'],
+        also='Letting the property? <a href="/contact/?service=Both">Add a legionella risk assessment</a> at the same visit: £120 for both.') + article(prose) + cta_band()
     write('domestic-epc', 'Domestic EPC Scotland | From £70 | Scotland EPC', desc, body, 'domestic-epc',
           ld=[webpage('domestic-epc', 'Domestic EPCs in Scotland', desc), crumbs_ld(crumbs), faq_ld(EPC_FAQ, 'domestic-epc'),
               service_ld('domestic-epc', 'Domestic Energy Performance Certificate', desc, EPC_OFFERS)])

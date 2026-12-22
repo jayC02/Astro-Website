@@ -64,10 +64,11 @@ EPC_OFFERS = [('Flat EPC', 70), ('Maisonette EPC', 75), ('Bungalow EPC', 80), ('
 LEG_OFFERS = [('Legionella risk assessment', 65), ('EPC and legionella risk assessment at one visit', 120)]
 
 
-def service_ld(path, name, desc, offers):
+def service_ld(path, name, desc, offers, service_type=None, city=None):
     """A Service with its starting prices (lodgement fees included), so search engines and AI tools can quote them."""
-    return {'@type': 'Service', '@id': SITE + '/' + path + '/#service', 'name': name, 'serviceType': name, 'description': desc,
-            'provider': {'@id': SITE + '/#organization'}, 'areaServed': {'@type': 'AdministrativeArea', 'name': 'Scotland'},
+    area = {'@type': 'City', 'name': city} if city else {'@type': 'AdministrativeArea', 'name': 'Scotland'}
+    return {'@type': 'Service', '@id': SITE + '/' + path + '/#service', 'name': name, 'serviceType': service_type or name, 'description': desc,
+            'provider': {'@id': SITE + '/#organization'}, 'areaServed': area,
             'offers': [{'@type': 'Offer', 'name': n, 'url': SITE + '/prices/', 'priceCurrency': 'GBP',
                         'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': v, 'priceCurrency': 'GBP'}}
                        for n, v in offers]}
@@ -1043,12 +1044,19 @@ def cities():
         prose = prose.replace('{{THERMO}}', thermo() if had else '')
         prose = prose.replace('<div class="faqs">', '<div class="faq-list">').replace('<ul class="area-list">', '<ul class="area-links">')
         prose = prose.replace('<a class="btn btn-primary" href="/contact/">Get a price</a>', '<p class="actions" style="margin-top:0"><a class="btn btn-primary" href="/contact/">Get a price</a></p>')
+        # Optional in cities.json: {{PRICE_TABLE}} and {{PHONE}} placeholders, "crumb" (short breadcrumb name)
+        # and "service" (a Service with the EPC starting prices for that city).
+        prose = prose.replace('{{PRICE_TABLE}}', price_table()).replace('{{PHONE}}', PHONE)
+        lede = c['lede'].replace('{{PHONE}}', PHONE)
         prose += written_by()
         leg = path.startswith('legionella')
-        crumbs = [('Areas', '/areas/'), (c['h1'].replace('Legionella risk assessment', 'Legionella'), f'/{path}/')]
+        crumbs = [('Areas', '/areas/'), (c.get('crumb') or c['h1'].replace('Legionella risk assessment', 'Legionella'), f'/{path}/')]
         qs = faqs_from_html(prose)
-        body = page_head(crumbs, c['h1'], c['lede'], 'drop' if leg else 'pin', icon_cls='ph-icon-water' if leg else '') + article(prose) + cta_band()
+        body = page_head(crumbs, c['h1'], lede, 'drop' if leg else 'pin', icon_cls='ph-icon-water' if leg else '') + article(prose) + cta_band()
         ld = [webpage(path, c['h1'], c['desc']), crumbs_ld(crumbs)] + ([faq_ld(qs, path)] if qs else [])
+        if c.get('service'):
+            sv = c['service']
+            ld.append(service_ld(path, sv['name'], c['desc'], EPC_OFFERS, sv.get('type'), sv.get('area')))
         write(path, c['title'], c['desc'], body, 'areas', ld=ld)
 
 
